@@ -1465,7 +1465,31 @@ Interactive views of the study space. Pick a sub-tab below.
   <span class="pill maps-tab" data-mtab="nulls">Null findings</span>
   <span class="pill maps-tab" data-mtab="frontier">Research frontier</span>
 </div>
-<div class="maps-pane" id="maps-pane-network"><h2 style="margin-top: 0;">Study Frequency Map</h2>
+<div class="maps-pane" id="maps-pane-network">
+<h2 style="margin-top: 0;">Full-Text Term Map</h2>
+<div class="howto"><b>How to read this.</b> Each circle is a term from the papers' full texts, sized by the number
+of studies that use it. Lines join terms that tend to occur in the same studies.
+Type one or more terms, separated by commas, to see them with the terms that most often occur alongside them.
+Click a term to list its studies in the Papers tab.</div>
+<div style="display:flex; gap:0.6rem; flex-wrap:wrap; align-items:center; margin:0.6rem 0;">
+  <input id="ft-input" type="text" placeholder="e.g. prediction error, theory of mind" autocomplete="off"
+         style="flex:1; min-width:260px; padding:0.45rem 0.6rem; border:1px solid var(--border); border-radius:var(--radius);">
+  <button id="ft-go" class="pill" style="cursor:pointer;">Show</button>
+  <button id="ft-reset" class="pill" style="cursor:pointer;">Default terms</button>
+  <label style="font-size:0.9rem; color:var(--text-muted);"><input type="checkbox" id="ft-disc"> Include discussion sections</label>
+</div>
+<div id="ft-suggest" style="font-size:0.85rem; color:var(--text-muted); min-height:1.2em;"></div>
+<div id="ft-status" style="font-size:0.9rem; margin:0.3rem 0;"></div>
+<div style="background:white; border:1px solid var(--border); border-radius:var(--radius-lg); position:relative; margin-bottom:0.6rem;">
+  <svg id="ft-svg" style="width:100%; height:560px; display:block;"></svg>
+  <div id="ft-tip" style="position:absolute; pointer-events:none; opacity:0; background:rgba(45,42,38,0.95); color:white; padding:0.4rem 0.6rem; border-radius:var(--radius); font-size:0.82rem; max-width:300px;"></div>
+</div>
+<p class="prose" style="color:var(--text-muted); font-size:0.85rem; margin-bottom:2rem;">Terms were counted in the
+abstract, methods, results and supplement of <span id="ft-npapers"></span> papers (<span id="ft-nstudies"></span> studies
+with a readable full text). Introductions and reference lists are left out. Common English words are removed, a term
+has to appear in at least three papers, and terms used in more than half of the papers are not used to draw lines.
+Studies from one paper share its text.</p>
+<h2>Study Frequency Map</h2>
 <div class="howto"><b>How to read this.</b> Each dot is a study, placed by similarity on the
 chosen attribute, with no underlying measurement. Only cluster membership is meaningful, distance is
 not. A study with several values sits where their combination puts it.</div>
@@ -6454,6 +6478,146 @@ function initWilka() {
 }
 // WILKAJSEND
 
+
+// ---------- Full-text term map (2026-11-29). Data: fulltext_terms.json from scripts/build_fulltext_terms.py ----------
+const FT = {data: null, loading: false, inv: null, invD: null, n: 0, sel: [], disc: false};
+const FT_DEFAULT = ['prediction error', 'learning rate', 'volatility', 'uncertainty', 'theory of mind', 'mentalizing',
+  'reputation', 'trust', 'conformity', 'advice', 'imitation', 'emulation', 'empathy', 'prosocial', 'social norm',
+  'fairness', 'cooperation', 'competition', 'stereotype', 'self esteem', 'prior', 'bayesian', 'reinforcement learning',
+  'hierarchical gaussian filter', 'inverse reinforcement learning', 'oxytocin', 'observational learning', 'ingroup'];
+function ftNorm(t) {
+  return t.toLowerCase().replace(/[-‐‑–]/g, ' ').replace(/[^a-z' ]/g, ' ').trim().split(/\s+/)
+    .map(w => (w.length > 4 && w.endsWith('ies')) ? w.slice(0, -3) + 'y'
+      : (w.length > 3 && w.endsWith('s') && !/(ss|us|is|ys|as|ves)$/.test(w)) ? w.slice(0, -1) : w).join(' ');
+}
+async function initFulltextMap() {
+  if (FT.data || FT.loading) return;
+  FT.loading = true;
+  document.getElementById('ft-status').textContent = 'Loading the term index...';
+  try { FT.data = await (await fetch('fulltext_terms.json')).json(); }
+  catch (e) { document.getElementById('ft-status').textContent = 'The term index could not be loaded.'; return; }
+  const d = FT.data; FT.n = d.studies.length;
+  FT.vi = new Map(d.vocab.map((t, i) => [t, i]));
+  FT.inv = new Map(); FT.invD = new Map();
+  d.studies.forEach((s, si) => {
+    s.c.forEach(([t]) => { if (!FT.inv.has(t)) FT.inv.set(t, []); FT.inv.get(t).push(si); });
+    s.d.forEach(([t]) => { if (!FT.invD.has(t)) FT.invD.set(t, []); FT.invD.get(t).push(si); });
+  });
+  document.getElementById('ft-npapers').textContent = d.n_papers;
+  document.getElementById('ft-nstudies').textContent = FT.n;
+  const inp = document.getElementById('ft-input');
+  document.getElementById('ft-go').onclick = () => ftSearch(inp.value);
+  inp.addEventListener('keydown', e => { if (e.key === 'Enter') ftSearch(inp.value); });
+  inp.addEventListener('input', ftSuggest);
+  document.getElementById('ft-reset').onclick = () => { inp.value = ''; ftSearch(''); };
+  document.getElementById('ft-disc').onchange = e => { FT.disc = e.target.checked; ftSearch(inp.value); };
+  ftSearch('');
+}
+function ftStudies(t) {
+  const a = FT.inv.get(t) || [];
+  if (!FT.disc) return a;
+  return [...new Set(a.concat(FT.invD.get(t) || []))];
+}
+function ftSuggest() {
+  const v = document.getElementById('ft-input').value.split(',').pop().trim();
+  const box = document.getElementById('ft-suggest');
+  if (v.length < 3) { box.textContent = ''; return; }
+  const q = ftNorm(v), d = FT.data, hits = [];
+  for (let i = 0; i < d.vocab.length && hits.length < 400; i++) if (d.vocab[i].startsWith(q) || d.vocab[i].includes(' ' + q)) hits.push(i);
+  hits.sort((a, b) => d.df[b] - d.df[a]);
+  box.innerHTML = hits.length ? 'Terms in the index: ' + hits.slice(0, 10).map(i =>
+    `<a href="#" data-ft="${d.vocab[i]}">${d.vocab[i]}</a> (${d.df[i]})`).join(', ') : 'No term in the index starts with this.';
+  box.querySelectorAll('a[data-ft]').forEach(a => a.onclick = e => {
+    e.preventDefault(); const inp = document.getElementById('ft-input');
+    const parts = inp.value.split(','); parts[parts.length - 1] = ' ' + a.dataset.ft; inp.value = parts.join(',').replace(/^\s*,?\s*/, '');
+    box.textContent = ''; ftSearch(inp.value);
+  });
+}
+function ftSearch(text) {
+  if (!FT.data) return;
+  const d = FT.data, N = FT.n, maxLink = d.max_df_for_links * d.n_papers;
+  const asked = text.split(',').map(x => x.trim()).filter(Boolean);
+  const terms = asked.length ? asked : FT_DEFAULT;
+  const sel = [], missing = [];
+  terms.forEach(t => { const i = FT.vi.get(ftNorm(t)); (i === undefined || !ftStudies(i).length) ? missing.push(t) : sel.push(i); });
+  const st = document.getElementById('ft-status');
+  if (!sel.length) { st.textContent = 'None of these terms is in the index: ' + missing.join(', ') + '.'; return; }
+  // neighbors: terms that co-occur with a selected term more often than chance (lift), at least 3 studies together
+  const nodes = new Set(sel);
+  if (asked.length) {
+    sel.forEach(s => {
+      const S = new Set(ftStudies(s)), cnt = new Map();
+      S.forEach(si => { const st2 = d.studies[si]; st2.c.forEach(([t]) => cnt.set(t, (cnt.get(t) || 0) + 1));
+        if (FT.disc) st2.d.forEach(([t]) => cnt.set(t, (cnt.get(t) || 0) + 1)); });
+      const scored = [];
+      const minLift = Math.min(1.5, 0.5 + 0.5 * N / S.size);  // a term in most studies cannot reach a lift of 1.5
+      const words = t => new Set(d.vocab[t].split(' '));
+      const overlaps = (t, u) => { const a = words(t), b = words(u); return [...a].every(w => b.has(w)) || [...b].every(w => a.has(w)); };
+      const generic = new Set(['require', 'required', 'acquired', 'resulted', 'presentation', 'post hoc', 'presented', 'obtained',
+        'performed', 'conducted', 'provided', 'included', 'described', 'reported', 'observed', 'yielded', 'revealed', 'indicated',
+        'extant literature', 'electronic supplementary', 'comparison indicated', 'benefit associated', 'consequential', 'kept', 'evolve']);
+      cnt.forEach((c, t) => { if (t === s || c < 3 || d.df[t] > maxLink || generic.has(d.vocab[t])) return;
+        if (!d.vocab[t].includes(' ') && d.df[t] > 0.25 * d.n_papers) return;  // common single words say little about a topic
+        const lift = c / (S.size * ftStudies(t).length / N); if (lift > minLift) scored.push([t, c * Math.log2(lift)]); });
+      scored.sort((a, b) => b[1] - a[1]);
+      const keep = Math.max(6, Math.round(24 / sel.length)); let k = 0;
+      for (const [t] of scored) {
+        if (k >= keep) break;
+        if (sel.some(x => overlaps(t, x)) || [...nodes].some(x => overlaps(t, x))) continue;  // drop fragments such as "mind" next to "theory of mind"
+        nodes.add(t); k++;
+      }
+    });
+  }
+  const ids = [...nodes], sets = new Map(ids.map(t => [t, new Set(ftStudies(t))]));
+  let links = [];
+  for (let a = 0; a < ids.length; a++) for (let b = a + 1; b < ids.length; b++) {
+    const A = sets.get(ids[a]), B = sets.get(ids[b]); let inter = 0; A.forEach(x => { if (B.has(x)) inter++; });
+    const jac = inter / (A.size + B.size - inter);
+    if (inter >= 3 && jac >= (asked.length ? 0.12 : 0.08)) links.push({source: ids[a], target: ids[b], w: jac, n: inter});
+  }
+  // keep each term's four strongest links so tight clusters stay readable
+  const byNode = new Map(); links.forEach(l => [l.source, l.target].forEach(n => { if (!byNode.has(n)) byNode.set(n, []); byNode.get(n).push(l); }));
+  const kept = new Set(); byNode.forEach(ls => ls.sort((a, b) => b.w - a.w).slice(0, 4).forEach(l => kept.add(l)));
+  links = links.filter(l => kept.has(l));
+  let all = null; sel.forEach(s => { const S = sets.get(s); all = all ? new Set([...all].filter(x => S.has(x))) : new Set(S); });
+  st.innerHTML = (asked.length ? `${sel.length} term${sel.length > 1 ? 's' : ''} found` : 'Default terms') +
+    (missing.length ? `; not in the index: ${missing.join(', ')}` : '') +
+    (asked.length && sel.length > 1 ? `. <a href="#" id="ft-all">${all.size} studies use all of them</a>.` : '.');
+  const la = document.getElementById('ft-all');
+  if (la) la.onclick = e => { e.preventDefault(); openStudiesInPapers([...all].map(si => d.studies[si].id), 'Full text: ' + sel.map(i => d.vocab[i]).join(' + ')); };
+  ftDraw(ids.map(t => ({id: t, term: d.vocab[t], n: sets.get(t).size, sel: asked.length > 0 && sel.includes(t)})), links);
+}
+function ftDraw(nodes, links) {
+  const svg = d3.select('#ft-svg'); svg.selectAll('*').remove();
+  const W = svg.node().clientWidth || 900, H = 560, tip = document.getElementById('ft-tip');
+  const r = d3.scaleSqrt().domain([1, d3.max(nodes, n => n.n)]).range([4, 26]);
+  const g = svg.append('g');
+  svg.call(d3.zoom().scaleExtent([0.4, 4]).on('zoom', e => g.attr('transform', e.transform)));
+  const sim = d3.forceSimulation(nodes)
+    .force('link', d3.forceLink(links).id(n => n.id).distance(l => 200 - 200 * l.w).strength(l => 0.05 + 0.6 * l.w))
+    .force('charge', d3.forceManyBody().strength(-420)).force('center', d3.forceCenter(W / 2, H / 2))
+    .force('collide', d3.forceCollide(n => r(n.n) + 14)).force('x', d3.forceX(W / 2).strength(0.04)).force('y', d3.forceY(H / 2).strength(0.06));
+  const link = g.append('g').selectAll('line').data(links).join('line')
+    .attr('stroke', '#a9a59c').attr('stroke-opacity', 0.55).attr('stroke-width', l => 0.6 + 6 * l.w);
+  const node = g.append('g').selectAll('g').data(nodes).join('g').style('cursor', 'pointer')
+    .call(d3.drag().on('start', (e, n) => { if (!e.active) sim.alphaTarget(0.3).restart(); n.fx = n.x; n.fy = n.y; })
+      .on('drag', (e, n) => { n.fx = e.x; n.fy = e.y; }).on('end', (e, n) => { if (!e.active) sim.alphaTarget(0); n.fx = null; n.fy = null; }));
+  node.append('circle').attr('r', n => r(n.n)).attr('fill', n => n.sel ? '#c0582e' : '#4f7ca8')
+    .attr('fill-opacity', n => n.sel ? 0.9 : 0.7).attr('stroke', 'white').attr('stroke-width', 1.5);
+  node.append('text').text(n => n.term).attr('x', n => r(n.n) + 3).attr('y', 4)
+    .style('font-size', n => n.sel ? '13px' : '11px').style('font-weight', n => n.sel ? 600 : 400).style('fill', '#2d2a26')
+    .style('paint-order', 'stroke').style('stroke', 'white').style('stroke-width', '3px');
+  node.on('mousemove', (e, n) => { const b = svg.node().getBoundingClientRect();
+      tip.style.opacity = 1; tip.style.left = (e.clientX - b.left + 12) + 'px'; tip.style.top = (e.clientY - b.top + 12) + 'px';
+      tip.innerHTML = `<b>${n.term}</b><br>${n.n} studies. Click to list them in Papers.`; })
+    .on('mouseleave', () => { tip.style.opacity = 0; })
+    .on('click', (e, n) => openStudiesInPapers(ftStudies(n.id).map(si => FT.data.studies[si].id), 'Full text: ' + n.term));
+  sim.on('tick', () => {
+    link.attr('x1', l => l.source.x).attr('y1', l => l.source.y).attr('x2', l => l.target.x).attr('y2', l => l.target.y);
+    node.attr('transform', n => `translate(${n.x},${n.y})`);
+  });
+}
+
 function switchMapsTab(name, push = true) {
   document.querySelectorAll('.maps-tab').forEach(t => t.classList.toggle('active', t.dataset.mtab === name));
   if (push) pushViewState({page: 'maps', mtab: name});
@@ -6469,6 +6633,7 @@ function switchMapsTab(name, push = true) {
     p.style.display = show ? '' : 'none';
   });
   // Trigger resize-sensitive renders
+  if (name === 'network') setTimeout(() => { try { initFulltextMap(); } catch (e) { console.error('full-text map:', e); } }, 60);
   if (name === 'network') setTimeout(() => { try { initFexp(); } catch (e) { console.error('path explorer:', e); } initNetwork(); netRender(); renderAtlas(); try { renderSelfOther(); } catch (e) { console.error('self versus other:', e); } }, 50);
   if (name === 'tasks') setTimeout(() => { try { initToolbox(); } catch (e) { console.error('toolbox:', e); } try { renderTaskDesignSpace(); } catch (e) { console.error('design space:', e); } renderTasksHeatmap(); try { renderDesignPanel(); } catch (e) {} }, 50);
   if (name === 'models') setTimeout(() => { try { initWilka(); } catch (e) { console.error('wilka:', e); } renderModelsPane(); ensureSandbox(); try { renderModelComparisonStats(); } catch (e) {} try { renderDomainModelHeatmap(); } catch (e) {} }, 50);
