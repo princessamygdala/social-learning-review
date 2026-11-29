@@ -1,0 +1,2336 @@
+[
+{
+"study_id": "0c1e0172bd1f4ffac_s1",
+"citation": "Jin et al., 2026, Experiment 1",
+"keep": true,
+"prior_source_h": "Own preference or value",
+"prior_source": "Own preference or value",
+"prior_target": "A group",
+"implemented_as_h": "Weighted mix of self and others, weight fitted",
+"what_happened_h": [
+"Own preference or self-view moved toward the other's",
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {}
+},
+{
+"study_id": "0c1e0172bd1f4ffac_s2",
+"citation": "Jin et al., 2026, Experiment 2",
+"keep": true,
+"prior_source_h": "Own preference or value",
+"prior_source": "Own preference or value",
+"prior_target": "A group",
+"implemented_as_h": "Weighted mix of self and others, weight fitted",
+"what_happened_h": [
+"Own preference or self-view moved toward the other's",
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {}
+},
+{
+"study_id": "0c1e0172bd1f4ffac_s3",
+"citation": "Jin et al., 2026, Experiment 3",
+"keep": true,
+"prior_source_h": "Own preference or value",
+"prior_source": "Own preference or value",
+"prior_target": "A group",
+"implemented_as_h": "Weighted mix of self and others, weight fitted",
+"what_happened_h": [
+"Own preference or self-view moved toward the other's",
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {}
+},
+{
+"study_id": "0c1e0172bd1f4ffac_s4",
+"citation": "Jin et al., 2026, Experiment 4",
+"keep": true,
+"prior_source_h": "Own preference or value",
+"prior_source": "Own preference or value",
+"prior_target": "A group",
+"implemented_as_h": "Weighted mix of self and others, weight fitted",
+"what_happened_h": [
+"Own preference or self-view moved toward the other's",
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {}
+},
+{
+"study_id": "0c51f4d7579d435f0_s1",
+"citation": "Fareri et al., 2012, Day 1 (Cyberball experience)",
+"keep": true,
+"prior_source_h": "Earlier partner or task phase",
+"prior_source": "Earlier partner or task phase",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior persisted or changed little"
+],
+"outcome_h": {
+"prior_pointed": "wrong",
+"persisted": "Persisted",
+"updating": "More updating from outcomes that fit the impression"
+}
+},
+{
+"study_id": "0c51f4d7579d435f0_s2",
+"citation": "Fareri et al., 2012, Day 2 (instructed vignettes)",
+"keep": true,
+"prior_source_h": "Description, role or reputation given by the experimenter",
+"prior_source": "Description or reputation given by the experimenter",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior persisted or changed little"
+],
+"outcome_h": {
+"prior_pointed": "wrong",
+"persisted": "Persisted",
+"updating": "More updating from outcomes that fit the impression"
+}
+},
+{
+"study_id": "0d578295c13a21f19_s1",
+"citation": "Hein et al., 2016",
+"keep": true,
+"prior_source_h": "Stereotype or group label",
+"prior_source": "Stereotype or group label",
+"prior_target": "Another person",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "1baecaf934233538e_s2",
+"citation": "Cahalan et al., 2026, Experiment 2",
+"keep": true,
+"prior_source_h": "Average of other people",
+"prior_source": "Average of other people",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Belief about the other stayed tilted toward the self",
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "1baecaf934233538e_s3",
+"citation": "Cahalan et al., 2026, Experiment 3",
+"keep": true,
+"prior_source_h": "Average of other people",
+"prior_source": "Average of other people",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Belief about the other stayed tilted toward the self"
+],
+"outcome_h": {}
+},
+{
+"study_id": "231514c7371a9ca2c_s1",
+"citation": "Rebholz et al., 2023",
+"keep": true,
+"prior_source_h": "Own opinion or estimate",
+"prior_source": "Own initial judgment and confidence",
+"prior_target": "An option or the task",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"Prior gave way as evidence accumulated",
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "2a9d424297cfbc342_s1",
+"citation": "Jiménez et al., 2026, Study 1 (UK sample)",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "An option or the task",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "2a9d424297cfbc342_s2",
+"citation": "Jiménez et al., 2026, Study 1 (China sample)",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "An option or the task",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "2a9d424297cfbc342_s3",
+"citation": "Jiménez et al., 2026, Study 2a",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "An option or the task",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition",
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "2a9d424297cfbc342_s4",
+"citation": "Jiménez et al., 2026, Study 2b",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "An option or the task",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "2a9d424297cfbc342_s7",
+"citation": "Jiménez et al., 2026, Study 4a",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "An option or the task",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "2a9d424297cfbc342_s8",
+"citation": "Jiménez et al., 2026, Study 4b",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "An option or the task",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "2e41ac55a79b0cb68_s3",
+"citation": "Alister et al., 2026, Experiment 3",
+"keep": true,
+"prior_source_h": "Own opinion or estimate",
+"prior_source": "Own pre-evidence guesses, pooled at group level",
+"prior_target": "An option or the task",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"Prior differed by group or condition",
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "2e660c439c2520746_s1",
+"citation": "Huang et al., 2026, Experiment 1",
+"keep": false,
+"prior_source": "",
+"prior_target": ""
+},
+{
+"study_id": "2e660c439c2520746_s2",
+"citation": "Huang et al., 2026, Experiment 2",
+"keep": false,
+"prior_source": "",
+"prior_target": ""
+},
+{
+"study_id": "2e660c439c2520746_s3",
+"citation": "Huang et al., 2026, Experiment 3a, intention-first (IOV)",
+"keep": false,
+"prior_source": "",
+"prior_target": ""
+},
+{
+"study_id": "2e660c439c2520746_s4",
+"citation": "Huang et al., 2026, Experiment 3a, outcome-first (OIV)",
+"keep": false,
+"prior_source": "",
+"prior_target": ""
+},
+{
+"study_id": "2e660c439c2520746_s5",
+"citation": "Huang et al., 2026, Experiment 3b",
+"keep": false,
+"prior_source": "",
+"prior_target": ""
+},
+{
+"study_id": "403260e7c8702aba1_s1",
+"citation": "Stanley, 2025, Chapter 2 (human-bot Experiment 1)",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {}
+},
+{
+"study_id": "403260e7c8702aba1_s2",
+"citation": "Stanley, 2025, Chapter 3 (human-human Experiment 2)",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Belief about the other stayed tilted toward the self",
+"Prior misjudged others' actual behavior"
+],
+"outcome_h": {}
+},
+{
+"study_id": "407cae5b025d530cb_s1",
+"citation": "Wang & Warneken, 2026",
+"keep": true,
+"prior_source_h": "Expectation of others reported before the task",
+"prior_source": "Participant's stated baseline expectation of partners",
+"prior_target": "Another person",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis"
+],
+"outcome_h": {}
+},
+{
+"study_id": "4a9e780e639531b96_s1",
+"citation": "Horita et al., 2017",
+"keep": false,
+"prior_source": "",
+"prior_target": ""
+},
+{
+"study_id": "4b2109273a80034e7_s1",
+"citation": "Jiang et al., 2023",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "An option or the task",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis"
+],
+"outcome_h": {}
+},
+{
+"study_id": "4db0b92dfea43e4a7_s1",
+"citation": "Sohail et al., 2026",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis"
+],
+"outcome_h": {}
+},
+{
+"study_id": "65f3a39273d83569b_s1",
+"citation": "Traast et al., 2025, Study 1",
+"keep": true,
+"prior_source_h": "Stereotype or group label",
+"prior_source": "Stereotype or group label",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "65f3a39273d83569b_s2",
+"citation": "Traast et al., 2025, Study 2",
+"keep": true,
+"prior_source_h": "Stereotype or group label",
+"prior_source": "Stereotype or group label",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "65f3a39273d83569b_s3",
+"citation": "Traast et al., 2025, Study 3",
+"keep": true,
+"prior_source_h": "Stereotype or group label",
+"prior_source": "Stereotype or group label",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "6ff9dc196e38f8c18_s1",
+"citation": "Biele et al., 2009, Experiment 1",
+"keep": true,
+"prior_source_h": "Advice or instruction",
+"prior_source": "Advice or instruction",
+"prior_target": "An option or the task",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "6ff9dc196e38f8c18_s2",
+"citation": "Biele et al., 2009, Experiment 2",
+"keep": true,
+"prior_source_h": "Advice or instruction",
+"prior_source": "Advice or instruction",
+"prior_target": "An option or the task",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "7270520f90e7bdb67_s1",
+"citation": "Gutzeit et al., 2026",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis"
+],
+"outcome_h": {}
+},
+{
+"study_id": "75e9a8aefbec06087_s1",
+"citation": "Hawthorne-Madell & Goodman, 2019, Experiment 1",
+"keep": true,
+"prior_source_h": "Average of other people",
+"prior_source": "Participants' reported attribution of the actor's reliability (sample proportion)",
+"prior_target": "Another person's advice or reliability",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "75e9a8aefbec06087_s2",
+"citation": "Hawthorne-Madell & Goodman, 2019, Experiment 2",
+"keep": true,
+"prior_source_h": "Average of other people",
+"prior_source": "Participants' reported attribution of the actor's reliability (sample proportion)",
+"prior_target": "Another person's advice or reliability",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "75e9a8aefbec06087_s3",
+"citation": "Hawthorne-Madell & Goodman, 2019, Experiment 3",
+"keep": true,
+"prior_source_h": "Average of other people",
+"prior_source": "Participants' reported attribution of the actor's reliability (sample proportion)",
+"prior_target": "Another person's advice or reliability",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "75e9a8aefbec06087_s4",
+"citation": "Hawthorne-Madell & Goodman, 2019, Experiment 4",
+"keep": true,
+"prior_source_h": "Average of other people",
+"prior_source": "Average of other people",
+"prior_target": "Another person's advice or reliability",
+"implemented_as_h": "Set from other participants' ratings",
+"what_happened_h": [
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {}
+},
+{
+"study_id": "7a275d851894a5b25_s1",
+"citation": "Shakeri & Khodabakhsh Pirkalani, 2026",
+"keep": true,
+"prior_source_h": "Neutral or uninformative start",
+"prior_source": "Neutral or uninformative start",
+"prior_target": "Another person",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis"
+],
+"outcome_h": {}
+},
+{
+"study_id": "83ee1d52240b7ace8_s1",
+"citation": "Bischofberger et al., 2025, Study 1 (social conflict study)",
+"keep": true,
+"prior_source_h": "Stereotype or group label",
+"prior_source": "Stereotype or group label",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition",
+"Prior gave way as evidence accumulated",
+"Prior persisted or changed little"
+],
+"outcome_h": {
+"prior_pointed": "wrong",
+"early": "Lower",
+"late": "No reliable difference",
+"persisted": "Persisted in ratings, faded in choices"
+}
+},
+{
+"study_id": "9b428ed741d0b321c_s1",
+"citation": "Doll et al., 2009",
+"keep": true,
+"prior_source_h": "Advice or instruction",
+"prior_source": "Advice or instruction",
+"prior_target": "An option or the task",
+"implemented_as_h": "Fixed by the experimenter",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior persisted or changed little"
+],
+"outcome_h": {
+"prior_pointed": "wrong",
+"early": "Lower",
+"late": "Lower",
+"persisted": "Persisted",
+"updating": "Less updating from outcomes against the instruction"
+}
+},
+{
+"study_id": "9b4bd9526d846dd01_s1",
+"citation": "García-Arch et al., 2026",
+"keep": true,
+"prior_source_h": "Own opinion or estimate",
+"prior_source": "Own opinion or belief",
+"prior_target": "An option or the task",
+"implemented_as_h": "Weighted mix of self and others, weight fitted",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Own preference or self-view moved toward the other's",
+"Prior persisted or changed little"
+],
+"outcome_h": {
+"persisted": "Persisted",
+"updating": "More updating from feedback that fit the expectation"
+}
+},
+{
+"study_id": "a00e7bc280f881edb_s1",
+"citation": "Zhang et al., 2025, Experiment 1",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis",
+"Own preference or self-view moved toward the other's"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a00e7bc280f881edb_s2",
+"citation": "Zhang et al., 2025, Experiment 2",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis",
+"Own preference or self-view moved toward the other's"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a019a3130cd2a8cbe_s1",
+"citation": "Gregorova et al., 2024",
+"keep": true,
+"prior_source_h": "Earlier partner or task phase",
+"prior_source": "Earlier partner or task phase",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition",
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a026a5057e5c402fa_s1",
+"citation": "Devaine & Daunizeau, 2017",
+"keep": true,
+"prior_source_h": "Own preference or value",
+"prior_source": "Own preference or value",
+"prior_target": "Another person",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"Own preference or self-view moved toward the other's",
+"Prior differed by group or condition",
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {
+"prior_pointed": "mixed",
+"early": "Higher when the other resembled the self, lower when not",
+"late": "No reliable difference"
+}
+},
+{
+"study_id": "a045db0b5ed502025_s1",
+"citation": "Suthaharan & Corlett, 2023",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "An option or the task",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition",
+"Prior related to traits, symptoms, genes or brain"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a057516ab87b79a81_s1",
+"citation": "Ciranka & van den Bos, 2025",
+"keep": true,
+"prior_source_h": "Information about the option",
+"prior_source": "Task information about the option (described or sampled)",
+"prior_target": "An option or the task",
+"implemented_as_h": "Set from task information",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior differed by group or condition"
+],
+"outcome_h": {
+"updating": "Less updating with a more precise prior"
+}
+},
+{
+"study_id": "a0a3915bf66efa3e5_s1",
+"citation": "Rodriguez Buritica et al., 2019",
+"keep": true,
+"prior_source_h": "Advice or instruction",
+"prior_source": "Advice or instruction",
+"prior_target": "An option or the task",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition",
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {
+"persisted": "Faded"
+}
+},
+{
+"study_id": "a0af831aedaa9655c_s1",
+"citation": "Rösler et al., 2025, Study 1",
+"keep": true,
+"prior_source_h": "Stereotype or group label",
+"prior_source": "Stereotype or group label",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition",
+"Prior gave way as evidence accumulated",
+"Prior persisted or changed little"
+],
+"outcome_h": {
+"prior_pointed": "wrong",
+"late": "Lower",
+"persisted": "Persisted",
+"updating": "No reliable difference in learning rate"
+}
+},
+{
+"study_id": "a0af831aedaa9655c_s2",
+"citation": "Rösler et al., 2025, Study 2",
+"keep": true,
+"prior_source_h": "Stereotype or group label",
+"prior_source": "Stereotype or group label",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior carried over to new partners, members or people",
+"Prior differed by group or condition",
+"Prior gave way as evidence accumulated",
+"Prior persisted or changed little"
+],
+"outcome_h": {
+"prior_pointed": "wrong",
+"late": "Lower",
+"persisted": "Persisted",
+"updating": "No reliable difference in learning rate"
+}
+},
+{
+"study_id": "a0c8ea17d52248403_s1",
+"citation": "Bellucci & Park, 2023",
+"keep": false,
+"prior_source": "",
+"prior_target": ""
+},
+{
+"study_id": "a0ce362f529aa5f00_s1",
+"citation": "Pärnamets & Olsson, 2020",
+"keep": true,
+"prior_source_h": "Earlier partner or task phase",
+"prior_source": "Earlier partner or task phase",
+"prior_target": "An option or the task",
+"implemented_as_h": "Carried over from earlier partners",
+"what_happened_h": [
+"Available social prior not used"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a19d005cbfacf5616_s1",
+"citation": "Thomas et al., 2022, Study 1",
+"keep": true,
+"prior_source_h": "Own preference or value",
+"prior_source": "Own preference or value",
+"prior_target": "Another person",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"Own preference or self-view moved toward the other's"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a19d005cbfacf5616_s2",
+"citation": "Thomas et al., 2022, Study 2",
+"keep": true,
+"prior_source_h": "Own preference or value",
+"prior_source": "Own preference or value",
+"prior_target": "Another person",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"Own preference or self-view moved toward the other's"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a19d005cbfacf5616_s3",
+"citation": "Thomas et al., 2022, Study 3",
+"keep": true,
+"prior_source_h": "Own preference or value",
+"prior_source": "Own preference or value",
+"prior_target": "Another person",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"Own preference or self-view moved toward the other's"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a1a7bf1b4dc8e94bb_s1",
+"citation": "Moutoussis et al., 2016",
+"keep": true,
+"prior_source_h": "Own earlier choices or behavior",
+"prior_source": "Own earlier choices or behavior",
+"prior_target": "The self",
+"implemented_as_h": "Weighted mix of self and others, weight fitted",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Own preference or self-view moved toward the other's",
+"Prior differed by group or condition"
+],
+"outcome_h": {
+"updating": "Less updating with a more precise prior"
+}
+},
+{
+"study_id": "a1e22fa6e997143f8_s1",
+"citation": "Zhang et al., 2024",
+"keep": true,
+"prior_source_h": "Own earlier choices or behavior",
+"prior_source": "Own earlier choices or behavior",
+"prior_target": "Another person",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"Prior differed by group or condition",
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a224dcce611192bff_s2",
+"citation": "Li et al., 2023, Experiment 2",
+"keep": false,
+"prior_source": "",
+"prior_target": ""
+},
+{
+"study_id": "a224dcce611192bff_s3",
+"citation": "Li et al., 2023, Experiment 3a",
+"keep": false,
+"prior_source": "",
+"prior_target": ""
+},
+{
+"study_id": "a224dcce611192bff_s4",
+"citation": "Li et al., 2023, Experiment 3b",
+"keep": false,
+"prior_source": "",
+"prior_target": ""
+},
+{
+"study_id": "a22a39917d0dd8ed8_s1",
+"citation": "Barnby et al., 2024",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person",
+"implemented_as_h": "Carried over from earlier partners",
+"what_happened_h": [
+"Prior carried over to new partners, members or people",
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a26945158028580df_s1",
+"citation": "Wittmann et al., 2021",
+"keep": false,
+"prior_source": "",
+"prior_target": ""
+},
+{
+"study_id": "a29f8f737795fdfad_s2",
+"citation": "Vélez & Gweon, 2019, Experiment 2",
+"keep": true,
+"prior_source_h": "Expectation of others reported before the task",
+"prior_source": "Default assumption that an advisor is helpful",
+"prior_target": "Another person's advice or reliability",
+"implemented_as_h": "Not in the model or not reported",
+"what_happened_h": [
+"Prior gave way as evidence accumulated",
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a2b27883579d6f342_s1",
+"citation": "Barnby et al., 2020",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person",
+"implemented_as_h": "Carried over from earlier partners",
+"what_happened_h": [
+"Prior carried over to new partners, members or people",
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a2f1bdf3bb71d19ad_s1",
+"citation": "Schultner et al., 2025, Experiment 1",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person's advice or reliability",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a2f1bdf3bb71d19ad_s2",
+"citation": "Schultner et al., 2025, Experiment 2",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person's advice or reliability",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a2f1bdf3bb71d19ad_s3",
+"citation": "Schultner et al., 2025, Experiment 3",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person's advice or reliability",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a2f1bdf3bb71d19ad_s4",
+"citation": "Schultner et al., 2025, Experiment 4",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person's advice or reliability",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a2f1bdf3bb71d19ad_s5",
+"citation": "Schultner et al., 2025, Experiment 5",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person's advice or reliability",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a2f1bdf3bb71d19ad_s6",
+"citation": "Schultner et al., 2025, Experiment 6",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person's advice or reliability",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a3e50173a79c7cd03_s1",
+"citation": "Benistant et al., 2024",
+"keep": true,
+"prior_source_h": "Own preference or value",
+"prior_source": "Own preference or value",
+"prior_target": "A group",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"Own preference or self-view moved toward the other's",
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a46912a9be5d7171a_s1",
+"citation": "Karvelis et al., 2024",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person's advice or reliability",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior compared across sessions",
+"Prior differed by group or condition",
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a4af8527b1cc684fd_s1",
+"citation": "Hertz et al., 2021",
+"keep": true,
+"prior_source_h": "Advice or instruction",
+"prior_source": "Advice or instruction",
+"prior_target": "An option or the task",
+"implemented_as_h": "Reset when social information arrives",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis",
+"Prior differed by group or condition",
+"Prior persisted or changed little"
+],
+"outcome_h": {
+"prior_pointed": "right",
+"late": "Higher",
+"persisted": "Persisted"
+}
+},
+{
+"study_id": "a4b676be68b05d63f_s1",
+"citation": "Ereira et al., 2020",
+"keep": false
+},
+{
+"study_id": "a4e38a51c7a61c0bf_s1",
+"citation": "Suzuki et al., 2016",
+"keep": true,
+"prior_source_h": "Own risk attitude",
+"prior_source": "Own risk attitude",
+"prior_target": "Another person",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Own preference or self-view moved toward the other's",
+"Prior carried over to new partners, members or people"
+],
+"outcome_h": {
+"prior_pointed": "mixed",
+"early": "Higher when the other resembled the self"
+}
+},
+{
+"study_id": "a5025a357ec0cf23b_s1",
+"citation": "Story et al., 2024",
+"keep": false
+},
+{
+"study_id": "a522a4a6c2827b1e8_s1",
+"citation": "Falben et al., 2023",
+"keep": true,
+"prior_source_h": "Stereotype or group label",
+"prior_source": "Stereotype or group label",
+"prior_target": "Another person",
+"implemented_as_h": "Fixed by the experimenter",
+"what_happened_h": [
+"How much people updated depended on the prior"
+],
+"outcome_h": {
+"prior_pointed": "wrong",
+"late": "No reliable difference",
+"updating": "More updating from outcomes against the stereotype"
+}
+},
+{
+"study_id": "a595d96a627a0d6c7_s1",
+"citation": "Guigon, 2022 (Chapter II)",
+"keep": true,
+"prior_source_h": "Description, role or reputation given by the experimenter",
+"prior_source": "Description or reputation given by the experimenter",
+"prior_target": "Another person",
+"implemented_as_h": "Set from task information",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis",
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a5b2c0aa182d22e77_s1",
+"citation": "Atlas et al., 2016",
+"keep": true,
+"prior_source_h": "Advice or instruction",
+"prior_source": "Advice or instruction",
+"prior_target": "An option or the task",
+"implemented_as_h": "Fixed by the experimenter",
+"what_happened_h": [
+"Belief returned to the prior when the partner or task changed",
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a631236efa231f350_s1",
+"citation": "Hawkins et al., 2023 (network experiment)",
+"keep": true,
+"prior_source_h": "Earlier partner or task phase",
+"prior_source": "Earlier partner or task phase",
+"prior_target": "Another person",
+"implemented_as_h": "Carried over from earlier partners",
+"what_happened_h": [
+"Prior carried over to new partners, members or people",
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a631236efa231f350_s2",
+"citation": "Hawkins et al., 2023 (context-sensitivity experiment)",
+"keep": false
+},
+{
+"study_id": "a635c02bbe34f52fb_s1",
+"citation": "Rosenblau et al., 2018",
+"keep": true,
+"prior_source_h": "Own preference or value",
+"prior_source": "Own preference or value",
+"prior_target": "Another person",
+"implemented_as_h": "Weighted mix of self and others, weight fitted",
+"what_happened_h": [
+"Belief about the other stayed tilted toward the self",
+"Prior did not differ by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a65eda4ccd581548e_s1",
+"citation": "Jin et al., 2025",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition",
+"Prior related to traits, symptoms, genes or brain"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a6e0cdae5974d3b41_s1",
+"citation": "Barnby et al., 2025",
+"keep": true,
+"prior_source_h": "Own preference or value",
+"prior_source": "Own preference or value",
+"prior_target": "Another person",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"Own preference or self-view moved toward the other's",
+"Prior differed by group or condition",
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a6e4643b5be9b53d0_s1",
+"citation": "Chang et al., 2010",
+"keep": true,
+"prior_source_h": "Face or appearance",
+"prior_source": "Face or appearance",
+"prior_target": "Another person",
+"implemented_as_h": "Fixed by the experimenter",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior gave way as evidence accumulated",
+"Prior persisted or changed little"
+],
+"outcome_h": {
+"prior_pointed": "wrong",
+"persisted": "Persisted"
+}
+},
+{
+"study_id": "a713034c4a22ef323_s1",
+"citation": "Fareri et al., 2015",
+"keep": true,
+"prior_source_h": "Expectation of others reported before the task",
+"prior_source": "Existing relationship with the partner (close friend vs confederate vs computer), read from the participant's pretask trust ratings",
+"prior_target": "Another person",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a72733d5dd128ea96_s1",
+"citation": "Chen et al., 2024 (Experiment 1)",
+"keep": true,
+"prior_source_h": "Description, role or reputation given by the experimenter",
+"prior_source": "Description or reputation given by the experimenter",
+"prior_target": "Another person",
+"implemented_as_h": "Set from task information",
+"what_happened_h": [
+"Prior differed by group or condition",
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a72733d5dd128ea96_s2",
+"citation": "Chen et al., 2024 (Experiment 2)",
+"keep": true,
+"prior_source_h": "Earlier partner or task phase",
+"prior_source": "Earlier partner or task phase",
+"prior_target": "An option or the task",
+"implemented_as_h": "Set from task information",
+"what_happened_h": [
+"Prior shaped which information people sought or sent"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a77cf800f1d2cd07a_s1",
+"citation": "Schultner et al., 2024 (Study 1)",
+"keep": true,
+"prior_source_h": "Stereotype or group label",
+"prior_source": "Stereotype or group label",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior persisted or changed little"
+],
+"outcome_h": {
+"prior_pointed": "wrong",
+"late": "Lower",
+"persisted": "Persisted",
+"updating": "Less updating from bad outcomes went with more bias"
+}
+},
+{
+"study_id": "a77cf800f1d2cd07a_s2",
+"citation": "Schultner et al., 2024 (Study 2)",
+"keep": true,
+"prior_source_h": "Stereotype or group label",
+"prior_source": "Stereotype or group label",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior persisted or changed little"
+],
+"outcome_h": {
+"prior_pointed": "wrong",
+"late": "Lower",
+"persisted": "Persisted",
+"updating": "Less updating from bad outcomes went with more bias"
+}
+},
+{
+"study_id": "a77cf800f1d2cd07a_s3",
+"citation": "Schultner et al., 2024 (Study 3)",
+"keep": true,
+"prior_source_h": "Stereotype or group label",
+"prior_source": "Stereotype or group label",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior persisted or changed little"
+],
+"outcome_h": {
+"prior_pointed": "wrong",
+"late": "Lower",
+"persisted": "Persisted",
+"updating": "Less updating from bad outcomes went with more bias"
+}
+},
+{
+"study_id": "a77cf800f1d2cd07a_s4",
+"citation": "Schultner et al., 2024 (Study 4)",
+"keep": true,
+"prior_source_h": "Stereotype or group label",
+"prior_source": "Stereotype or group label",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior persisted or changed little"
+],
+"outcome_h": {
+"prior_pointed": "wrong",
+"late": "Lower",
+"persisted": "Persisted"
+}
+},
+{
+"study_id": "a77cf800f1d2cd07a_s6",
+"citation": "Schultner et al., 2024 (Study 6)",
+"keep": true,
+"prior_source_h": "Stereotype or group label",
+"prior_source": "Stereotype or group label",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior persisted or changed little"
+],
+"outcome_h": {
+"prior_pointed": "wrong",
+"late": "Lower",
+"persisted": "Persisted"
+}
+},
+{
+"study_id": "a77cf800f1d2cd07a_s7",
+"citation": "Schultner et al., 2024 (Study 7)",
+"keep": true,
+"prior_source_h": "Stereotype or group label",
+"prior_source": "Stereotype or group label",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior persisted or changed little"
+],
+"outcome_h": {
+"prior_pointed": "wrong",
+"late": "Lower",
+"persisted": "Persisted"
+}
+},
+{
+"study_id": "a7a46fe1cb9c1429d_s1",
+"citation": "Reiter et al., 2021",
+"keep": true,
+"prior_source_h": "Own preference or value",
+"prior_source": "Own preference or value",
+"prior_target": "The self",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Own preference or self-view moved toward the other's",
+"Prior differed by group or condition"
+],
+"outcome_h": {
+"updating": "Less updating with a more precise prior"
+}
+},
+{
+"study_id": "a810046b519d4623e_s1",
+"citation": "Schulz et al., 2025 (Experiment 1)",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person's advice or reliability",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis",
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a810046b519d4623e_s2",
+"citation": "Schulz et al., 2025 (Experiment 2)",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person's advice or reliability",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition",
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a82c908cc2a2d6222_s2",
+"citation": "Lindström et al., 2019 (Experiment 2)",
+"keep": true,
+"prior_source_h": "Earlier partner or task phase",
+"prior_source": "Observation of a demonstrator receiving shocks in an earlier task phase",
+"prior_target": "An option or the task",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis"
+],
+"outcome_h": {
+"prior_pointed": "wrong",
+"early": "Lower"
+}
+},
+{
+"study_id": "a82c908cc2a2d6222_s3",
+"citation": "Lindström et al., 2019 (Experiment 3)",
+"keep": true,
+"prior_source_h": "Advice or instruction",
+"prior_source": "Advice or instruction",
+"prior_target": "An option or the task",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition",
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {
+"prior_pointed": "wrong",
+"early": "Lower"
+}
+},
+{
+"study_id": "a867322e7b21f303d_s1",
+"citation": "Cisler et al., 2015",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a89991d8ca0b50e35_s1",
+"citation": "Jiang et al., 2025 (Study 1)",
+"keep": false
+},
+{
+"study_id": "a89991d8ca0b50e35_s2",
+"citation": "Jiang et al., 2025 (Study 2)",
+"keep": true,
+"prior_source_h": "Stereotype or group label",
+"prior_source": "Stereotype or group label",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition",
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {
+"prior_pointed": "wrong",
+"early": "Lower",
+"persisted": "Faded"
+}
+},
+{
+"study_id": "a89991d8ca0b50e35_s3",
+"citation": "Jiang et al., 2025 (Study 3)",
+"keep": true,
+"prior_source_h": "Stereotype or group label",
+"prior_source": "Stereotype or group label",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition",
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {
+"prior_pointed": "wrong",
+"early": "Lower",
+"persisted": "Faded"
+}
+},
+{
+"study_id": "a8a76a4289879e5d9_s1",
+"citation": "Spiering et al., 2025",
+"keep": false
+},
+{
+"study_id": "a8bcb614a58101314_s1",
+"citation": "Ide et al., 2018",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a8cdfbc3ac27cf4e3_s1",
+"citation": "Rosenblau et al., 2021",
+"keep": true,
+"prior_source_h": "Average of other people",
+"prior_source": "Average of other people",
+"prior_target": "Another person",
+"implemented_as_h": "Weighted mix of self and others, weight fitted",
+"what_happened_h": [
+"Belief about the other stayed tilted toward the self",
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a8f9db013045d1900_s1",
+"citation": "Tarantola et al., 2017",
+"keep": true,
+"prior_source_h": "Own preference or value",
+"prior_source": "Own preference or value",
+"prior_target": "Another person",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"Prior combined own preference with others' average",
+"Prior differed by group or condition",
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {
+"prior_pointed": "mixed",
+"early": "Higher when the other resembled the self"
+}
+},
+{
+"study_id": "a91b86671d398f473_s1",
+"citation": "Traast et al., 2024, Study 1",
+"keep": true,
+"prior_source_h": "Stereotype or group label",
+"prior_source": "Stereotype or group label",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis",
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a91b86671d398f473_s2",
+"citation": "Traast et al., 2024, Study 2",
+"keep": true,
+"prior_source_h": "Stereotype or group label",
+"prior_source": "Stereotype or group label",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis",
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a9463d098431ad6f7_s2",
+"citation": "Hopkins, 2021, Chapter 5",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "The self",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior related to traits, symptoms, genes or brain"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a95540e306d318922_s1",
+"citation": "Koban et al., 2023",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "The self",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a9586876f56b22b88_s1",
+"citation": "Schröder et al., 2025",
+"keep": true,
+"prior_source_h": "Own performance or ability",
+"prior_source": "Own performance or ability",
+"prior_target": "The self",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior persisted or changed little"
+],
+"outcome_h": {
+"persisted": "Persisted",
+"updating": "Less updating with a more confident prior"
+}
+},
+{
+"study_id": "a9762e050e082aeee_s1",
+"citation": "Rossi-Goldthorpe et al., 2021, Experiment 1",
+"keep": true,
+"prior_source_h": "Description, role or reputation given by the experimenter",
+"prior_source": "Partner's role or incentive alignment",
+"prior_target": "Another person's advice or reliability",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a9762e050e082aeee_s2",
+"citation": "Rossi-Goldthorpe et al., 2021, Experiment 2",
+"keep": true,
+"prior_source_h": "Description, role or reputation given by the experimenter",
+"prior_source": "Partner's role or incentive alignment",
+"prior_target": "Another person's advice or reliability",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "a9954ad15eee76513_s2",
+"citation": "Khalvati, 2021, Chapter 6 (prisoner's dilemma)",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis"
+],
+"outcome_h": {}
+},
+{
+"study_id": "aa57d04b1f68bf618_s1",
+"citation": "Teo et al., 2022, Study 1a",
+"keep": true,
+"prior_source_h": "Average of other people",
+"prior_source": "Average of other people",
+"prior_target": "An option or the task",
+"implemented_as_h": "Set from other participants' ratings",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis"
+],
+"outcome_h": {}
+},
+{
+"study_id": "aa57d04b1f68bf618_s2",
+"citation": "Teo et al., 2022, Study 1b",
+"keep": true,
+"prior_source_h": "Own earlier choices or behavior",
+"prior_source": "Own earlier choices or behavior",
+"prior_target": "An option or the task",
+"implemented_as_h": "Set from other participants' ratings",
+"what_happened_h": [
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {}
+},
+{
+"study_id": "aa65ca8c435e94942_s1",
+"citation": "Ereira et al., 2018",
+"keep": false,
+"prior_source": "",
+"prior_target": ""
+},
+{
+"study_id": "aa9af9e1a3bf50f6f_s1",
+"citation": "Müller-Pinzler et al., 2022",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "The self",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis"
+],
+"outcome_h": {}
+},
+{
+"study_id": "aaa5af466851f84e7_s1",
+"citation": "Wittmann et al., 2016",
+"keep": false,
+"prior_source": "",
+"prior_target": ""
+},
+{
+"study_id": "ab445c71d4d07759b_s1",
+"citation": "Harlé et al., 2024",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis"
+],
+"outcome_h": {}
+},
+{
+"study_id": "ab9bdfac589e098a5_s1",
+"citation": "Story et al., 2024",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior differed by group or condition",
+"Prior persisted or changed little"
+],
+"outcome_h": {
+"prior_pointed": "wrong",
+"late": "Lower"
+}
+},
+{
+"study_id": "ab9cc4e653811594c_s1",
+"citation": "Ma et al., 2020",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "abfd52709b54c4481_s1",
+"citation": "Frolichs et al., 2022, Experiment 1",
+"keep": true,
+"prior_source_h": "Average of other people",
+"prior_source": "Average of other people",
+"prior_target": "Another person",
+"implemented_as_h": "Pulled toward a reference on every trial, weight fitted",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis"
+],
+"outcome_h": {}
+},
+{
+"study_id": "abfd52709b54c4481_s2",
+"citation": "Frolichs et al., 2022, Experiment 2",
+"keep": true,
+"prior_source_h": "Average of other people",
+"prior_source": "Average of other people",
+"prior_target": "Another person",
+"implemented_as_h": "Pulled toward a reference on every trial, weight fitted",
+"what_happened_h": [
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "abfd52709b54c4481_s3",
+"citation": "Frolichs et al., 2022, Experiment 3",
+"keep": true,
+"prior_source_h": "Average of other people",
+"prior_source": "Average of other people",
+"prior_target": "Another person",
+"implemented_as_h": "Pulled toward a reference on every trial, weight fitted",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis"
+],
+"outcome_h": {}
+},
+{
+"study_id": "abfd52709b54c4481_s4",
+"citation": "Frolichs et al., 2022, Experiment 4",
+"keep": true,
+"prior_source_h": "Stereotype or group label",
+"prior_source": "Stereotype or group label",
+"prior_target": "Another person",
+"implemented_as_h": "Pulled toward a reference on every trial, weight fitted",
+"what_happened_h": [
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "abfd52709b54c4481_s5",
+"citation": "Frolichs et al., 2022, Experiment 5",
+"keep": true,
+"prior_source_h": "Average of other people",
+"prior_source": "Average of other people",
+"prior_target": "Another person",
+"implemented_as_h": "Pulled toward a reference on every trial, weight fitted",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis"
+],
+"outcome_h": {}
+},
+{
+"study_id": "ac0d19c94aa17f8df_s1",
+"citation": "Radell et al., 2016",
+"keep": true,
+"prior_source_h": "Description, role or reputation given by the experimenter",
+"prior_source": "Description or reputation given by the experimenter",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition",
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "ac114abb9dde87831_s1",
+"citation": "Leong & Zaki, 2017, Experiment 1",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person's advice or reliability",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior persisted or changed little"
+],
+"outcome_h": {
+"prior_pointed": "wrong",
+"late": "Lower",
+"persisted": "Persisted"
+}
+},
+{
+"study_id": "ac114abb9dde87831_s2",
+"citation": "Leong & Zaki, 2017, Experiment 2",
+"keep": true,
+"prior_source_h": "Description, role or reputation given by the experimenter",
+"prior_source": "Description or reputation given by the experimenter",
+"prior_target": "Another person's advice or reliability",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior differed by group or condition",
+"Prior persisted or changed little"
+],
+"outcome_h": {
+"prior_pointed": "wrong",
+"late": "Lower",
+"persisted": "Persisted"
+}
+},
+{
+"study_id": "ac114abb9dde87831_s3",
+"citation": "Leong & Zaki, 2017, Experiment 3",
+"keep": true,
+"prior_source_h": "Average of other people",
+"prior_source": "Average of other people",
+"prior_target": "Another person's advice or reliability",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior carried over to new partners, members or people",
+"Prior differed by group or condition",
+"Prior persisted or changed little"
+],
+"outcome_h": {
+"prior_pointed": "wrong",
+"late": "Lower",
+"persisted": "Persisted"
+}
+},
+{
+"study_id": "ac43c16de65d32bf5_s2",
+"citation": "Davis, 2025, Chapter 3",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior related to traits, symptoms, genes or brain"
+],
+"outcome_h": {}
+},
+{
+"study_id": "ac490d4a134a2a23a_s1",
+"citation": "Kozakevich Arbel et al., 2024",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Belief returned to the prior when the partner or task changed",
+"Only the model fit shows the prior; no further analysis"
+],
+"outcome_h": {}
+},
+{
+"study_id": "ace1dd58f58cdda90_s1",
+"citation": "Lau et al., 2024",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "The self",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior related to traits, symptoms, genes or brain"
+],
+"outcome_h": {}
+},
+{
+"study_id": "ad0eac35025a13070_s1",
+"citation": "Chien et al., 2016",
+"keep": true,
+"prior_source_h": "Face or appearance",
+"prior_source": "Face or appearance",
+"prior_target": "An option or the task",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {
+"prior_pointed": "mixed",
+"early": "Higher when outcomes fit the face",
+"updating": "More updating from outcomes that fit the face"
+}
+},
+{
+"study_id": "ad572f499ac2a7d6a_s1",
+"citation": "Khalvati et al., 2019",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {}
+},
+{
+"study_id": "ad7b44d47520e9e12_s1",
+"citation": "Bang et al., 2022",
+"keep": false,
+"prior_source": "",
+"prior_target": ""
+},
+{
+"study_id": "ad9c35b8c64437b99_s1",
+"citation": "Pan et al., 2023",
+"keep": true,
+"prior_source_h": "Earlier partner or task phase",
+"prior_source": "Earlier partner or task phase",
+"prior_target": "An option or the task",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "ada69fb74f523c44c_s1",
+"citation": "Zhang et al., 2026, Experiment 1",
+"keep": false,
+"prior_source": "",
+"prior_target": ""
+},
+{
+"study_id": "ada69fb74f523c44c_s2",
+"citation": "Zhang et al., 2026, Experiment 2",
+"keep": false,
+"prior_source": "",
+"prior_target": ""
+},
+{
+"study_id": "ada69fb74f523c44c_s3",
+"citation": "Zhang et al., 2026, Experiment 3",
+"keep": false,
+"prior_source": "",
+"prior_target": ""
+},
+{
+"study_id": "ade9c058c35e6948e_s1",
+"citation": "Moutoussis et al., 2024",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior compared across sessions",
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "adfaa4fce298c43d1_s1",
+"citation": "Garcia-Arch et al., 2025, Experiment 1",
+"keep": true,
+"prior_source_h": "Own self-view or traits",
+"prior_source": "Own self-view or traits",
+"prior_target": "A group",
+"implemented_as_h": "Weighted mix of self and others, weight fitted",
+"what_happened_h": [
+"Belief about the other stayed tilted toward the self",
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "adfaa4fce298c43d1_s2",
+"citation": "Garcia-Arch et al., 2025, Experiment 2",
+"keep": true,
+"prior_source_h": "Own self-view or traits",
+"prior_source": "Own self-view or traits",
+"prior_target": "A group",
+"implemented_as_h": "Weighted mix of self and others, weight fitted",
+"what_happened_h": [
+"Belief about the other stayed tilted toward the self",
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "ae1201f6829a1fb8d_s1",
+"citation": "Will et al., 2020",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "The self",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition",
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "aeaf67e5f3994f403_s1",
+"citation": "Reiter et al., 2021",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person's advice or reliability",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition",
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "aeb52cfb7ce319e37_s1",
+"citation": "Gu et al., 2015",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "aec5330e361394fc7_s1",
+"citation": "Biele et al., 2011",
+"keep": true,
+"prior_source_h": "Advice or instruction",
+"prior_source": "Advice or instruction",
+"prior_target": "An option or the task",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior gave way as evidence accumulated"
+],
+"outcome_h": {}
+},
+{
+"study_id": "af767ae2e8dab68a9_s1",
+"citation": "Will et al., 2017",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "The self",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior related to traits, symptoms, genes or brain"
+],
+"outcome_h": {}
+},
+{
+"study_id": "afce5b549fc322d8b_s1",
+"citation": "Lockwood et al., 2018",
+"keep": true,
+"prior_source_h": "Own earlier choices or behavior",
+"prior_source": "Own earlier choices or behavior",
+"prior_target": "An option or the task",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis"
+],
+"outcome_h": {}
+},
+{
+"study_id": "afd606b4dc8edcad1_s1",
+"citation": "Barnby et al., 2022",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Belief returned to the prior when the partner or task changed",
+"Prior related to traits, symptoms, genes or brain"
+],
+"outcome_h": {}
+},
+{
+"study_id": "affc7fc8a336dfed4_s1",
+"citation": "Reiter et al., 2023",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Measured initial behavior, no stated source",
+"prior_target": "Another person",
+"implemented_as_h": "Not in the model or not reported",
+"what_happened_h": [
+"Prior related to traits, symptoms, genes or brain"
+],
+"outcome_h": {}
+},
+{
+"study_id": "affdf48c264a99879_s2",
+"citation": "Bass, 2021, Chapter 3 Experiment 1a",
+"keep": true,
+"prior_source_h": "Earlier partner or task phase",
+"prior_source": "Earlier partner or task phase",
+"prior_target": "Another person's advice or reliability",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "b7538e0e3b601a8c7_s3",
+"citation": "García-Arch et al., 2025, Study 3",
+"keep": true,
+"prior_source_h": "Own self-view or traits",
+"prior_source": "Own self-view or traits",
+"prior_target": "A group",
+"implemented_as_h": "Weighted mix of self and others, weight fitted",
+"what_happened_h": [
+"Belief about the other stayed tilted toward the self",
+"Prior related to traits, symptoms, genes or brain"
+],
+"outcome_h": {}
+},
+{
+"study_id": "b8ffe06d669e0bf1d_s1",
+"citation": "Brudner et al., 2022",
+"keep": true,
+"prior_source_h": "Own self-view or traits",
+"prior_source": "Own self-view or traits",
+"prior_target": "Another person",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis"
+],
+"outcome_h": {}
+},
+{
+"study_id": "c6c76e8d9dd672b1a_s1",
+"citation": "Nafcha & Hertz, 2024",
+"keep": true,
+"prior_source_h": "Stereotype or group label",
+"prior_source": "Stereotype or group label",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior differed by group or condition",
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "d1b6d8cbbe6a67541_s1",
+"citation": "Liao et al., 2025",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person's advice or reliability",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition",
+"Prior gave way as evidence accumulated",
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "d8289799a3c4f2e7a_s1",
+"citation": "Davis et al., 2026, SNr cohort",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "d8289799a3c4f2e7a_s2",
+"citation": "Davis et al., 2026, GPi cohort",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis"
+],
+"outcome_h": {}
+},
+{
+"study_id": "dcd1740e79fabf3ae_s1",
+"citation": "Doppelhofer et al., 2026",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "dd374cb7dfa3c562f_s1",
+"citation": "Bone et al., 2021",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "The self",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition",
+"Prior related to traits, symptoms, genes or brain"
+],
+"outcome_h": {}
+},
+{
+"study_id": "ec721bb541b821be6_s1",
+"citation": "Sladky et al., 2026",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition"
+],
+"outcome_h": {}
+},
+{
+"study_id": "f21c3b8178203a262_s1",
+"citation": "Yazdanpanah et al., 2026, pain task",
+"keep": true,
+"prior_source_h": "Average of other people",
+"prior_source": "Average of other people",
+"prior_target": "An option or the task",
+"implemented_as_h": "Not in the model or not reported",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "f21c3b8178203a262_s2",
+"citation": "Yazdanpanah et al., 2026, vicarious pain task",
+"keep": true,
+"prior_source_h": "Average of other people",
+"prior_source": "Average of other people",
+"prior_target": "Another person",
+"implemented_as_h": "Not in the model or not reported",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "f21c3b8178203a262_s3",
+"citation": "Yazdanpanah et al., 2026, cognitive effort task",
+"keep": true,
+"prior_source_h": "Average of other people",
+"prior_source": "Average of other people",
+"prior_target": "An option or the task",
+"implemented_as_h": "Not in the model or not reported",
+"what_happened_h": [
+"How much people updated depended on the prior",
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "f5d1652fe9615a6c2_s5",
+"citation": "Thomas, 2021, Chapter 4 (probability discounting)",
+"keep": true,
+"prior_source_h": "Own preference or value",
+"prior_source": "Own preference or value",
+"prior_target": "Another person",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"Own preference or self-view moved toward the other's"
+],
+"outcome_h": {}
+},
+{
+"study_id": "f5d1652fe9615a6c2_s6",
+"citation": "Thomas, 2021, Chapter 5 (temporal discounting, fMRI)",
+"keep": true,
+"prior_source_h": "Own preference or value",
+"prior_source": "Own preference or value",
+"prior_target": "Another person",
+"implemented_as_h": "Set from the participant's own ratings or choices",
+"what_happened_h": [
+"Own preference or self-view moved toward the other's"
+],
+"outcome_h": {}
+},
+{
+"study_id": "f69d7cd77274d0570_s3",
+"citation": "Zhu, 2011, Chapter 4 (aging)",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "An option or the task",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior differed by group or condition",
+"Prior gave way as evidence accumulated",
+"Prior persisted or changed little"
+],
+"outcome_h": {}
+},
+{
+"study_id": "f7fac0fdb6ccbb632_s1",
+"citation": "Bellucci et al., 2025",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "Another person",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Only the model fit shows the prior; no further analysis"
+],
+"outcome_h": {}
+},
+{
+"study_id": "ff296977109b67983_s2",
+"citation": "Garvert et al., 2015, fMRI experiment",
+"keep": true,
+"prior_source_h": "Neutral or uninformative start",
+"prior_source": "Neutral or uninformative start",
+"prior_target": "Another person",
+"implemented_as_h": "Fixed by the experimenter",
+"what_happened_h": [
+"Belief about the other was not tilted toward the self",
+"Own preference or self-view moved toward the other's"
+],
+"outcome_h": {}
+},
+{
+"study_id": "ffda7ff00ea16f279_s1",
+"citation": "Barnes-Horowitz et al., 2025",
+"keep": true,
+"prior_source_h": "No stated source",
+"prior_source": "Fitted free, no stated source",
+"prior_target": "A group",
+"implemented_as_h": "Fitted free parameter",
+"what_happened_h": [
+"Prior related to traits, symptoms, genes or brain"
+],
+"outcome_h": {}
+}
+]

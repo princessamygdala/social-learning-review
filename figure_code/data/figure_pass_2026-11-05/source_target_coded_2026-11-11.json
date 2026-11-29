@@ -1,0 +1,3872 @@
+[
+{
+"study_id": "a9159d74bfbe6e921_s1",
+"citation": "Henco, Diaconescu et al. 2020",
+"section": "Source",
+"characteristic": "Reliability or consistency over time",
+"pole": "helpful-first adviser",
+"effect": "More reliance on the source",
+"feature": "Weight on social information",
+"result": "difference"
+},
+{
+"study_id": "a9159d74bfbe6e921_s1",
+"citation": "Henco, Diaconescu et al. 2020",
+"section": "Source",
+"characteristic": "Reliability or consistency over time",
+"pole": "misleading-first adviser",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "ad3f3eebeed3451ab_s1",
+"citation": "Yi et al. 2021",
+"section": "Source",
+"characteristic": "Facial expression or appearance",
+"pole": "smiling interactant",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "ad3f3eebeed3451ab_s1",
+"citation": "Yi et al. 2021",
+"section": "Source",
+"characteristic": "Facial expression or appearance",
+"pole": "smiling interactant",
+"effect": "No reliable difference",
+"feature": "Weight on social information",
+"result": "null"
+},
+{
+"study_id": "ad3f3eebeed3451ab_s1",
+"citation": "Yi et al. 2021",
+"section": "Source",
+"characteristic": "Facial expression or appearance",
+"pole": "smiling interactant",
+"effect": "No reliable difference",
+"feature": "Other parameter",
+"result": "null"
+},
+{
+"study_id": "ad3f3eebeed3451ab_s1",
+"citation": "Yi et al. 2021",
+"section": "Source",
+"characteristic": "Facial expression or appearance",
+"pole": "smiling interactant",
+"effect": "Lower response caution",
+"feature": "Other parameter",
+"result": "difference"
+},
+{
+"study_id": "ad3f3eebeed3451ab_s1",
+"citation": "Yi et al. 2021",
+"section": "Source",
+"characteristic": "Facial expression or appearance",
+"pole": "smiling interactant",
+"effect": "No reliable difference",
+"feature": "Other parameter",
+"result": "null"
+},
+{
+"study_id": "a8ee4d53d01f352c4_s1",
+"citation": "Hula et al. 2018",
+"section": "Target",
+"characteristic": "Partner's psychiatric diagnosis",
+"pole": "trustee with BPD",
+"effect": "No reliable difference",
+"feature": "Depth of reasoning about the other",
+"result": "null"
+},
+{
+"study_id": "a84b2ae0f3b82710b_s1",
+"citation": "Suzuki et al. 2015",
+"section": "Source",
+"characteristic": "Human or computer",
+"pole": "human group",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a84b2ae0f3b82710b_s1",
+"citation": "Suzuki et al. 2015",
+"section": "Source",
+"characteristic": "Human or computer",
+"pole": "human group",
+"effect": "No reliable difference",
+"feature": "Weight on social information",
+"result": "null"
+},
+{
+"study_id": "a84b2ae0f3b82710b_s1",
+"citation": "Suzuki et al. 2015",
+"section": "Source",
+"characteristic": "Group size",
+"pole": "six-person group",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "abfd52709b54c4481_s4",
+"citation": "Frolichs et al. 2022",
+"section": "Target",
+"characteristic": "Stereotype or reputation",
+"pole": "stereotyped outgroup (fashion models)",
+"effect": "Different strategy or model",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "a8f9db013045d1900_s1",
+"citation": "Tarantola et al. 2017",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "told learning a person's choices",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a8f9db013045d1900_s1",
+"citation": "Tarantola et al. 2017",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "told learning a person's choices",
+"effect": "Different strategy or model",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "a8f9db013045d1900_s1",
+"citation": "Tarantola et al. 2017",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "told learning a person's choices",
+"effect": "Not formally tested",
+"feature": "Prior",
+"result": "not tested"
+},
+{
+"study_id": "a8f9db013045d1900_s1",
+"citation": "Tarantola et al. 2017",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "told learning a person's choices",
+"effect": "Not formally tested",
+"feature": "Other parameter",
+"result": "not tested"
+},
+{
+"study_id": "a8f9db013045d1900_s1",
+"citation": "Tarantola et al. 2017",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "told learning a person's choices",
+"effect": "Not formally tested",
+"feature": "Prior",
+"result": "not tested"
+},
+{
+"study_id": "a91b86671d398f473_s1",
+"citation": "Traast et al. 2024",
+"section": "Target",
+"characteristic": "Race or ethnicity",
+"pole": "White (vs Black) players",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "a91b86671d398f473_s2",
+"citation": "Traast et al. 2024",
+"section": "Target",
+"characteristic": "Race or ethnicity",
+"pole": "White (vs Black) players",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a77cf800f1d2cd07a_s4",
+"citation": "Schultner, Stillerman et al. 2024",
+"section": "Target",
+"characteristic": "Stereotype or reputation",
+"pole": "stereotype without wealth cues",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a77cf800f1d2cd07a_s6",
+"citation": "Schultner, Stillerman et al. 2024",
+"section": "Setting",
+"characteristic": "Instruction to ignore stereotypes",
+"pole": "told stereotypes unreliable",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a77cf800f1d2cd07a_s7",
+"citation": "Schultner, Stillerman et al. 2024",
+"section": "Setting",
+"characteristic": "Instruction to ignore stereotypes",
+"pole": "stricter ignore instruction with quiz",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a89810dc3e613b00c_s3",
+"citation": "Schultner, Lindström et al. 2024",
+"section": "Source",
+"characteristic": "Demonstrator's degree of bias",
+"pole": "above-median biased demonstrators",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "ab33ea9da5f1f13b6_s1",
+"citation": "Vanyukov et al. 2019",
+"section": "Target",
+"characteristic": "Stereotype or reputation",
+"pole": "bad-reputation trustee",
+"effect": "Lower bias to invest",
+"feature": "Other parameter",
+"result": "difference"
+},
+{
+"study_id": "ab33ea9da5f1f13b6_s2",
+"citation": "Vanyukov et al. 2019",
+"section": "Target",
+"characteristic": "Stereotype or reputation",
+"pole": "bad-reputation trustee",
+"effect": "Lower bias to invest",
+"feature": "Other parameter",
+"result": "difference"
+},
+{
+"study_id": "ab33ea9da5f1f13b6_s3",
+"citation": "Vanyukov et al. 2019",
+"section": "Target",
+"characteristic": "Stereotype or reputation",
+"pole": "bad-reputation trustee",
+"effect": "Lower bias to invest",
+"feature": "Other parameter",
+"result": "difference"
+},
+{
+"study_id": "a71954caf3dc912b6_s1",
+"citation": "Xiang et al. 2012",
+"section": "Target",
+"characteristic": "Partner's psychiatric diagnosis",
+"pole": "trustee with BPD",
+"effect": "Less depth of reasoning",
+"feature": "Depth of reasoning about the other",
+"result": "difference"
+},
+{
+"study_id": "a71954caf3dc912b6_s1",
+"citation": "Xiang et al. 2012",
+"section": "Target",
+"characteristic": "Partner's socioeconomic status",
+"pole": "lower-SES trustee",
+"effect": "Less depth of reasoning",
+"feature": "Depth of reasoning about the other",
+"result": "difference"
+},
+{
+"study_id": "a71954caf3dc912b6_s1",
+"citation": "Xiang et al. 2012",
+"section": "Target",
+"characteristic": "Partner's psychiatric diagnosis",
+"pole": "trustee with BPD (vs SES-matched)",
+"effect": "Not formally tested",
+"feature": "Depth of reasoning about the other",
+"result": "not tested"
+},
+{
+"study_id": "a71954caf3dc912b6_s1",
+"citation": "Xiang et al. 2012",
+"section": "Target",
+"characteristic": "Anonymity of the partner",
+"pole": "partner met in person",
+"effect": "unclear",
+"feature": "Depth of reasoning about the other",
+"result": "mixed"
+},
+{
+"study_id": "70fb01c0c1e0b34f0_s1",
+"citation": "Mikus, Eisenegger, Mathys et al. 2023",
+"section": "Target",
+"characteristic": "Moral character (harmful or helpful)",
+"pole": "bad (untrustworthy) trustee",
+"effect": "Larger drug effect on volatility",
+"feature": "Uncertainty or volatility estimate",
+"result": "difference"
+},
+{
+"study_id": "ade9c058c35e6948e_s1",
+"citation": "Moutoussis, Barnby, Durand et al. 2024",
+"section": "Target",
+"characteristic": "Race or ethnicity",
+"pole": "dictator of color",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "ed92e4b7018ea35fa_s1",
+"citation": "Zhang, Zhang, Hao et al. 2026",
+"section": "Target",
+"characteristic": "Cooperative or competitive",
+"pole": "more competitive opponent",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "ed92e4b7018ea35fa_s2",
+"citation": "Zhang, Zhang, Hao et al. 2026",
+"section": "Target",
+"characteristic": "Cooperative or competitive",
+"pole": "more competitive opponent",
+"effect": "Mixed (say which in note)",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "aeaf67e5f3994f403_s1",
+"citation": "Reiter, Diaconescu, Eppinger et al. 2021",
+"section": "Source",
+"characteristic": "Age",
+"pole": "older adviser",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "aeaf67e5f3994f403_s1",
+"citation": "Reiter, Diaconescu, Eppinger et al. 2021",
+"section": "Source",
+"characteristic": "Age",
+"pole": "older adviser",
+"effect": "Mixed (say which in note)",
+"feature": "Uncertainty or volatility estimate",
+"result": "mixed"
+},
+{
+"study_id": "aeaf67e5f3994f403_s1",
+"citation": "Reiter, Diaconescu, Eppinger et al. 2021",
+"section": "Source",
+"characteristic": "Age",
+"pole": "older adviser",
+"effect": "Mixed (say which in note)",
+"feature": "Other parameter",
+"result": "mixed"
+},
+{
+"study_id": "acb32d7c8936fcfe9_s1",
+"citation": "Lamba, Frank & FeldmanHall 2020",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "trust-game partner (vs slot machine)",
+"effect": "More learning from losses relative to gains",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "acb32d7c8936fcfe9_s1",
+"citation": "Lamba, Frank & FeldmanHall 2020",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "trust-game partner (vs slot machine)",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a96ed8bf28c49c43c_s1",
+"citation": "Wu, Fu, Zhang et al. 2024 (X. Wu)",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "believed human partner",
+"effect": "Social reward tracked partner cooperation",
+"feature": "Value or preference",
+"result": "difference"
+},
+{
+"study_id": "a96ed8bf28c49c43c_s1",
+"citation": "Wu, Fu, Zhang et al. 2024 (X. Wu)",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "believed human partner",
+"effect": "Expectation tracked partner cooperation more",
+"feature": "Other parameter",
+"result": "difference"
+},
+{
+"study_id": "a96ed8bf28c49c43c_s1",
+"citation": "Wu, Fu, Zhang et al. 2024 (X. Wu)",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "believed human partner",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a96ed8bf28c49c43c_s2",
+"citation": "Wu, Fu, Zhang et al. 2024 (X. Wu)",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "believed human partner",
+"effect": "Social reward tracked partner cooperation",
+"feature": "Value or preference",
+"result": "difference"
+},
+{
+"study_id": "a96ed8bf28c49c43c_s2",
+"citation": "Wu, Fu, Zhang et al. 2024 (X. Wu)",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "believed human partner",
+"effect": "Expectation tracked partner cooperation more",
+"feature": "Other parameter",
+"result": "difference"
+},
+{
+"study_id": "a96ed8bf28c49c43c_s2",
+"citation": "Wu, Fu, Zhang et al. 2024 (X. Wu)",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "believed human partner",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "aa28098964fa29f4a_s1",
+"citation": "Rybicki 2022 (thesis chapter 3)",
+"section": "Source",
+"characteristic": "Social or own-experience information",
+"pole": "group's choice (social information)",
+"effect": "Less updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "3b9a054a8b2343562_s1",
+"citation": "Rybicki, Sowden, Schuster & Cook 2022",
+"section": "Source",
+"characteristic": "Social or own-experience information",
+"pole": "social-primary group",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "3b9a054a8b2343562_s1",
+"citation": "Rybicki, Sowden, Schuster & Cook 2022",
+"section": "Source",
+"characteristic": "Social or own-experience information",
+"pole": "social-primary group",
+"effect": "No reliable difference",
+"feature": "Weight on social information",
+"result": "null"
+},
+{
+"study_id": "3b9a054a8b2343562_s1",
+"citation": "Rybicki, Sowden, Schuster & Cook 2022",
+"section": "Source",
+"characteristic": "Social or own-experience information",
+"pole": "social-primary group",
+"effect": "No reliable difference",
+"feature": "Choice consistency",
+"result": "null"
+},
+{
+"study_id": "a19d005cbfacf5616_s1",
+"citation": "Thomas, Lockwood, Garvert & Balsters 2022",
+"section": "Source",
+"characteristic": "Other's preference (patient or impulsive)",
+"pole": "more patient other",
+"effect": "More reliance on the source",
+"feature": "Value or preference",
+"result": "difference"
+},
+{
+"study_id": "a19d005cbfacf5616_s2",
+"citation": "Thomas, Lockwood, Garvert & Balsters 2022",
+"section": "Source",
+"characteristic": "Other's preference (patient or impulsive)",
+"pole": "more patient other",
+"effect": "No reliable difference",
+"feature": "Value or preference",
+"result": "null"
+},
+{
+"study_id": "ac9fbcd5d14409f4f_s1",
+"citation": "Schulreich et al. 2026",
+"section": "Target",
+"characteristic": "Moral character (harmful or helpful)",
+"pole": "bad (harmful) agent",
+"effect": "More uncertainty",
+"feature": "Uncertainty or volatility estimate",
+"result": "difference"
+},
+{
+"study_id": "ac9fbcd5d14409f4f_s1",
+"citation": "Schulreich et al. 2026",
+"section": "Target",
+"characteristic": "Moral character (harmful or helpful)",
+"pole": "bad (harmful) agent",
+"effect": "More uncertainty",
+"feature": "Uncertainty or volatility estimate",
+"result": "difference"
+},
+{
+"study_id": "ac9fbcd5d14409f4f_s1",
+"citation": "Schulreich et al. 2026",
+"section": "Target",
+"characteristic": "Moral character (harmful or helpful)",
+"pole": "bad (harmful) agent",
+"effect": "No reliable difference",
+"feature": "Choice consistency",
+"result": "null"
+},
+{
+"study_id": "a31e49169e6cf1741_s1",
+"citation": "Tomova, Towner, Thomas et al. 2025",
+"section": "Source",
+"characteristic": "Social or non-social cue or feedback",
+"pole": "social (face) feedback",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a33805f70dcd7a684_s1",
+"citation": "Cook et al. 2019",
+"section": "Source",
+"characteristic": "Social or non-social cue or feedback",
+"pole": "group's popular choice (vs roulette)",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "a33805f70dcd7a684_s1",
+"citation": "Cook et al. 2019",
+"section": "Source",
+"characteristic": "Social or non-social cue or feedback",
+"pole": "group's popular choice (vs roulette)",
+"effect": "Less updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a33805f70dcd7a684_s1",
+"citation": "Cook et al. 2019",
+"section": "Source",
+"characteristic": "Social or non-social cue or feedback",
+"pole": "group's popular choice (vs roulette)",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "8190f84a5ea0b4d81_s1",
+"citation": "Figueroa-Vargas et al. 2026",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "human responder",
+"effect": "No reliable difference",
+"feature": "Weight on social information",
+"result": "null"
+},
+{
+"study_id": "8190f84a5ea0b4d81_s1",
+"citation": "Figueroa-Vargas et al. 2026",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "human responder",
+"effect": "No reliable difference",
+"feature": "Other parameter",
+"result": "null"
+},
+{
+"study_id": "8190f84a5ea0b4d81_s2",
+"citation": "Figueroa-Vargas et al. 2026",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "human responder",
+"effect": "No reliable difference",
+"feature": "Weight on social information",
+"result": "null"
+},
+{
+"study_id": "8190f84a5ea0b4d81_s2",
+"citation": "Figueroa-Vargas et al. 2026",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "human responder",
+"effect": "No reliable difference",
+"feature": "Other parameter",
+"result": "null"
+},
+{
+"study_id": "a65eda4ccd581548e_s1",
+"citation": "Y. Jin et al. 2025",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "human proposer",
+"effect": "More sensitivity to unfairness",
+"feature": "Value or preference",
+"result": "difference"
+},
+{
+"study_id": "a65eda4ccd581548e_s1",
+"citation": "Y. Jin et al. 2025",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "human proposer",
+"effect": "Different strategy or model",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "a713034c4a22ef323_s1",
+"citation": "Fareri, Chang & Delgado 2015",
+"section": "Target",
+"characteristic": "Closeness or familiarity",
+"pole": "close friend partner",
+"effect": "Higher value placed on outcomes",
+"feature": "Value or preference",
+"result": "difference"
+},
+{
+"study_id": "a713034c4a22ef323_s1",
+"citation": "Fareri, Chang & Delgado 2015",
+"section": "Target",
+"characteristic": "Closeness or familiarity",
+"pole": "close friend partner",
+"effect": "Higher value placed on outcomes",
+"feature": "Value or preference",
+"result": "difference"
+},
+{
+"study_id": "a713034c4a22ef323_s1",
+"citation": "Fareri, Chang & Delgado 2015",
+"section": "Target",
+"characteristic": "Closeness or familiarity",
+"pole": "close friend partner",
+"effect": "Less updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a713034c4a22ef323_s1",
+"citation": "Fareri, Chang & Delgado 2015",
+"section": "Target",
+"characteristic": "Closeness or familiarity",
+"pole": "close friend partner",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a9a3417e0682c84d6_s1",
+"citation": "Hackel, Mende-Siedlecki & Amodio 2020",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "human Decider",
+"effect": "More weight on generosity relative to reward",
+"feature": "Value or preference",
+"result": "difference"
+},
+{
+"study_id": "a9a3417e0682c84d6_s2",
+"citation": "Hackel, Mende-Siedlecki & Amodio 2020",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "human Decider",
+"effect": "More weight on generosity relative to reward",
+"feature": "Value or preference",
+"result": "difference"
+},
+{
+"study_id": "ac804d19bfcd535f0_s1",
+"citation": "Li, Huang, Xu, Wu & Qu 2024",
+"section": "Target",
+"characteristic": "Cooperative or competitive",
+"pole": "highly competitive opponent",
+"effect": "Not formally tested",
+"feature": "Learning rate",
+"result": "not tested"
+},
+{
+"study_id": "ac804d19bfcd535f0_s2",
+"citation": "Li, Huang, Xu, Wu & Qu 2024",
+"section": "Target",
+"characteristic": "Cooperative or competitive",
+"pole": "highly competitive opponent",
+"effect": "Not formally tested",
+"feature": "Learning rate",
+"result": "not tested"
+},
+{
+"study_id": "ac804d19bfcd535f0_s2",
+"citation": "Li, Huang, Xu, Wu & Qu 2024",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "opponent labeled human",
+"effect": "Not formally tested",
+"feature": "Learning rate",
+"result": "not tested"
+},
+{
+"study_id": "ac804d19bfcd535f0_s3",
+"citation": "Li, Huang, Xu, Wu & Qu 2024",
+"section": "Target",
+"characteristic": "Cooperative or competitive",
+"pole": "highly competitive opponent",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "ac804d19bfcd535f0_s3",
+"citation": "Li, Huang, Xu, Wu & Qu 2024",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "opponent labeled human",
+"effect": "Not formally tested",
+"feature": "Learning rate",
+"result": "not tested"
+},
+{
+"study_id": "620d35d05a154fcae_s1",
+"citation": "X. Wang, Zuo, Schwieter & Liu 2026",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "human partner (vs humanoid robot)",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "d8289799a3c4f2e7a_s1",
+"citation": "Davis et al. 2026",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "human avatar",
+"effect": "Higher initial norm",
+"feature": "Prior",
+"result": "difference"
+},
+{
+"study_id": "d8289799a3c4f2e7a_s1",
+"citation": "Davis et al. 2026",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "human avatar",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "d8289799a3c4f2e7a_s1",
+"citation": "Davis et al. 2026",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "human avatar",
+"effect": "No reliable difference",
+"feature": "Choice consistency",
+"result": "null"
+},
+{
+"study_id": "d8289799a3c4f2e7a_s1",
+"citation": "Davis et al. 2026",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "human avatar",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "aa65ca8c435e94942_s1",
+"citation": "Ereira et al. 2018",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "another participant's false belief",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "bfd5449763c31dc93_s1",
+"citation": "Boorman et al. 2013",
+"section": "Source",
+"characteristic": "Human or computer",
+"pole": "human predictor",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "bfd5449763c31dc93_s1",
+"citation": "Boorman et al. 2013",
+"section": "Source",
+"characteristic": "Human or computer",
+"pole": "human predictor",
+"effect": "Not formally tested",
+"feature": "Learning rate",
+"result": "not tested"
+},
+{
+"study_id": "bfd5449763c31dc93_s1",
+"citation": "Boorman et al. 2013",
+"section": "Source",
+"characteristic": "Human or computer",
+"pole": "human predictor",
+"effect": "Not formally tested",
+"feature": "Learning rate",
+"result": "not tested"
+},
+{
+"study_id": "bfd5449763c31dc93_s1",
+"citation": "Boorman et al. 2013",
+"section": "Source",
+"characteristic": "Human or computer",
+"pole": "human predictor",
+"effect": "Not formally tested",
+"feature": "Learning rate",
+"result": "not tested"
+},
+{
+"study_id": "ac53f156a8e951830_s1",
+"citation": "Zhou et al. 2024",
+"section": "Source",
+"characteristic": "Demonstrator's empathy level",
+"pole": "high-empathy demonstrator",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "ac53f156a8e951830_s1",
+"citation": "Zhou et al. 2024",
+"section": "Source",
+"characteristic": "Demonstrator's empathy level",
+"pole": "high-empathy demonstrator",
+"effect": "Not formally tested",
+"feature": "Weight on social information",
+"result": "not tested"
+},
+{
+"study_id": "ac53f156a8e951830_s1",
+"citation": "Zhou et al. 2024",
+"section": "Source",
+"characteristic": "Demonstrator's empathy level",
+"pole": "high-empathy demonstrator",
+"effect": "Not formally tested",
+"feature": "Weight on social information",
+"result": "not tested"
+},
+{
+"study_id": "ac53f156a8e951830_s1",
+"citation": "Zhou et al. 2024",
+"section": "Source",
+"characteristic": "Demonstrator's empathy level",
+"pole": "high-empathy demonstrator",
+"effect": "Not formally tested",
+"feature": "Other parameter",
+"result": "not tested"
+},
+{
+"study_id": "ac53f156a8e951830_s2",
+"citation": "Zhou et al. 2024",
+"section": "Source",
+"characteristic": "Human or computer",
+"pole": "human demonstrator",
+"effect": "More reliance on the source",
+"feature": "Weight on social information",
+"result": "difference"
+},
+{
+"study_id": "ac53f156a8e951830_s4",
+"citation": "Zhou et al. 2024",
+"section": "Source",
+"characteristic": "Demonstrator's empathy level",
+"pole": "high-empathy demonstrator",
+"effect": "No reliable difference",
+"feature": "Weight on social information",
+"result": "null"
+},
+{
+"study_id": "ae41a6609b6740e29_s1",
+"citation": "Devaine et al. 2014",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "believed human opponent",
+"effect": "Different strategy or model",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "ae41a6609b6740e29_s1",
+"citation": "Devaine et al. 2014",
+"section": "Source",
+"characteristic": "Responsiveness to the learner (e.g. mimicry, adaptive opponent)",
+"pole": "more sophisticated (higher-ToM) opponent",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "f6622fd23ea2470b0_s1",
+"citation": "Janet et al. 2022",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "social opponent (vs slot machine)",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "f6622fd23ea2470b0_s1",
+"citation": "Janet et al. 2022",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "social opponent (vs slot machine)",
+"effect": "Less consistent choices",
+"feature": "Choice consistency",
+"result": "difference"
+},
+{
+"study_id": "f6622fd23ea2470b0_s1",
+"citation": "Janet et al. 2022",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "social opponent (vs slot machine)",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a89991d8ca0b50e35_s2",
+"citation": "Jiang et al. 2025",
+"section": "Target",
+"characteristic": "Whether human or bot identity is disclosed",
+"pole": "identity disclosed",
+"effect": "Different strategy or model",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "a89991d8ca0b50e35_s2",
+"citation": "Jiang et al. 2025",
+"section": "Target",
+"characteristic": "Whether human or bot identity is disclosed",
+"pole": "identity disclosed",
+"effect": "Not formally tested",
+"feature": "Learning rate",
+"result": "not tested"
+},
+{
+"study_id": "a89991d8ca0b50e35_s2",
+"citation": "Jiang et al. 2025",
+"section": "Target",
+"characteristic": "Whether human or bot identity is disclosed",
+"pole": "identity disclosed",
+"effect": "Not formally tested",
+"feature": "Learning rate",
+"result": "not tested"
+},
+{
+"study_id": "a89991d8ca0b50e35_s3",
+"citation": "Jiang et al. 2025",
+"section": "Target",
+"characteristic": "Whether human or bot identity is disclosed",
+"pole": "identity disclosed",
+"effect": "Different strategy or model",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "a89991d8ca0b50e35_s3",
+"citation": "Jiang et al. 2025",
+"section": "Target",
+"characteristic": "Whether human or bot identity is disclosed",
+"pole": "identity disclosed",
+"effect": "Not formally tested",
+"feature": "Learning rate",
+"result": "not tested"
+},
+{
+"study_id": "a89991d8ca0b50e35_s3",
+"citation": "Jiang et al. 2025",
+"section": "Target",
+"characteristic": "Whether human or bot identity is disclosed",
+"pole": "identity disclosed",
+"effect": "Not formally tested",
+"feature": "Learning rate",
+"result": "not tested"
+},
+{
+"study_id": "a0ce362f529aa5f00_s1",
+"citation": "Pärnamets & Olsson 2020",
+"section": "Source",
+"characteristic": "Facial expression or appearance",
+"pole": "fearful partner",
+"effect": "More reliance on the source",
+"feature": "Weight on social information",
+"result": "difference"
+},
+{
+"study_id": "a0ce362f529aa5f00_s1",
+"citation": "Pärnamets & Olsson 2020",
+"section": "Setting",
+"characteristic": "Instruction about the partners' role",
+"pole": "instructed participants",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "a0ce362f529aa5f00_s1",
+"citation": "Pärnamets & Olsson 2020",
+"section": "Setting",
+"characteristic": "Instruction about the partners' role",
+"pole": "instructed participants",
+"effect": "No reliable difference",
+"feature": "Weight on social information",
+"result": "null"
+},
+{
+"study_id": "a0ce362f529aa5f00_s1",
+"citation": "Pärnamets & Olsson 2020",
+"section": "Setting",
+"characteristic": "Instruction about the partners' role",
+"pole": "instructed participants",
+"effect": "No reliable difference",
+"feature": "Weight on social information",
+"result": "null"
+},
+{
+"study_id": "a0ce362f529aa5f00_s1",
+"citation": "Pärnamets & Olsson 2020",
+"section": "Source",
+"characteristic": "Social or own-experience information",
+"pole": "partner (social information)",
+"effect": "Not formally tested",
+"feature": "Learning rate",
+"result": "not tested"
+},
+{
+"study_id": "a7bae18ba1c06d93c_s1",
+"citation": "Diaconescu, Stecy, Kasper et al. 2020",
+"section": "Source",
+"characteristic": "Social or own-experience information",
+"pole": "advice (social information)",
+"effect": "No reliable difference",
+"feature": "Uncertainty or volatility estimate",
+"result": "null"
+},
+{
+"study_id": "a7bae18ba1c06d93c_s1",
+"citation": "Diaconescu, Stecy, Kasper et al. 2020",
+"section": "Source",
+"characteristic": "Social or own-experience information",
+"pole": "advice (social information)",
+"effect": "No reliable difference",
+"feature": "Uncertainty or volatility estimate",
+"result": "null"
+},
+{
+"study_id": "35f377248165a939d_s1",
+"citation": "Diaconescu, Wellstein, Kasper et al. 2020",
+"section": "Source",
+"characteristic": "Framed cause of invalid advice (intentions or game rules)",
+"pole": "adviser's intentions frame",
+"effect": "No reliable difference",
+"feature": "Prior",
+"result": "null"
+},
+{
+"study_id": "35f377248165a939d_s1",
+"citation": "Diaconescu, Wellstein, Kasper et al. 2020",
+"section": "Source",
+"characteristic": "Framed cause of invalid advice (intentions or game rules)",
+"pole": "adviser's intentions frame",
+"effect": "More updating",
+"feature": "Uncertainty or volatility estimate",
+"result": "difference"
+},
+{
+"study_id": "35f377248165a939d_s1",
+"citation": "Diaconescu, Wellstein, Kasper et al. 2020",
+"section": "Source",
+"characteristic": "Framed cause of invalid advice (intentions or game rules)",
+"pole": "adviser's intentions frame",
+"effect": "Less reliance on the source",
+"feature": "Weight on social information",
+"result": "difference"
+},
+{
+"study_id": "a0c0a3b5b57e95b71_s1",
+"citation": "Driessen et al. 2025",
+"section": "Source",
+"characteristic": "Social or own-experience information",
+"pole": "advice (social information)",
+"effect": "Weaker volatility coupling",
+"feature": "Uncertainty or volatility estimate",
+"result": "difference"
+},
+{
+"study_id": "a0c0a3b5b57e95b71_s1",
+"citation": "Driessen et al. 2025",
+"section": "Source",
+"characteristic": "Social or own-experience information",
+"pole": "advice (social information)",
+"effect": "No reliable difference",
+"feature": "Uncertainty or volatility estimate",
+"result": "null"
+},
+{
+"study_id": "aaf5da550579ef6f7_s1",
+"citation": "Selbing et al. 2014",
+"section": "Source",
+"characteristic": "Skill or accuracy",
+"pole": "skilled demonstrator",
+"effect": "More reliance on the source",
+"feature": "Weight on social information",
+"result": "difference"
+},
+{
+"study_id": "aaf5da550579ef6f7_s1",
+"citation": "Selbing et al. 2014",
+"section": "Source",
+"characteristic": "Skill or accuracy",
+"pole": "skilled demonstrator",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "aaf5da550579ef6f7_s1",
+"citation": "Selbing et al. 2014",
+"section": "Source",
+"characteristic": "Skill or accuracy",
+"pole": "skilled demonstrator",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "aaf5da550579ef6f7_s1",
+"citation": "Selbing et al. 2014",
+"section": "Source",
+"characteristic": "Skill or accuracy",
+"pole": "skilled demonstrator",
+"effect": "No reliable difference",
+"feature": "Choice consistency",
+"result": "null"
+},
+{
+"study_id": "aaf5da550579ef6f7_s1",
+"citation": "Selbing et al. 2014",
+"section": "Source",
+"characteristic": "Skill or accuracy",
+"pole": "skilled demonstrator",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a9c7e220f549232d0_s1",
+"citation": "Najar et al. 2020",
+"section": "Source",
+"characteristic": "Skill or accuracy",
+"pole": "skilled demonstrator",
+"effect": "More reliance on the source",
+"feature": "Weight on social information",
+"result": "difference"
+},
+{
+"study_id": "a9c7e220f549232d0_s1",
+"citation": "Najar et al. 2020",
+"section": "Source",
+"characteristic": "Skill or accuracy",
+"pole": "skilled demonstrator",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "a9c7e220f549232d0_s1",
+"citation": "Najar et al. 2020",
+"section": "Source",
+"characteristic": "Skill or accuracy",
+"pole": "skilled demonstrator",
+"effect": "No reliable difference",
+"feature": "Choice consistency",
+"result": "null"
+},
+{
+"study_id": "a9c7e220f549232d0_s1",
+"citation": "Najar et al. 2020",
+"section": "Source",
+"characteristic": "Skill or accuracy",
+"pole": "skilled demonstrator",
+"effect": "No reliable difference",
+"feature": "Other parameter",
+"result": "null"
+},
+{
+"study_id": "a9c7e220f549232d0_s1",
+"citation": "Najar et al. 2020",
+"section": "Source",
+"characteristic": "Skill or accuracy",
+"pole": "skilled demonstrator",
+"effect": "Different strategy or model",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "a9c7e220f549232d0_s2",
+"citation": "Najar et al. 2020",
+"section": "Source",
+"characteristic": "Skill or accuracy",
+"pole": "skilled demonstrator",
+"effect": "More reliance on the source",
+"feature": "Weight on social information",
+"result": "difference"
+},
+{
+"study_id": "a9c7e220f549232d0_s2",
+"citation": "Najar et al. 2020",
+"section": "Source",
+"characteristic": "Skill or accuracy",
+"pole": "skilled demonstrator",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "a9c7e220f549232d0_s2",
+"citation": "Najar et al. 2020",
+"section": "Source",
+"characteristic": "Skill or accuracy",
+"pole": "skilled demonstrator",
+"effect": "No reliable difference",
+"feature": "Choice consistency",
+"result": "null"
+},
+{
+"study_id": "a9c7e220f549232d0_s2",
+"citation": "Najar et al. 2020",
+"section": "Source",
+"characteristic": "Skill or accuracy",
+"pole": "skilled demonstrator",
+"effect": "No reliable difference",
+"feature": "Other parameter",
+"result": "null"
+},
+{
+"study_id": "a9c7e220f549232d0_s2",
+"citation": "Najar et al. 2020",
+"section": "Source",
+"characteristic": "Skill or accuracy",
+"pole": "skilled demonstrator",
+"effect": "Different strategy or model",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "a8209482cdec5baea_s1",
+"citation": "Xu et al. 2023",
+"section": "Source",
+"characteristic": "Skill or accuracy",
+"pole": "skilled demonstrator",
+"effect": "Different strategy or model",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "a8209482cdec5baea_s1",
+"citation": "Xu et al. 2023",
+"section": "Source",
+"characteristic": "Skill or accuracy",
+"pole": "skilled demonstrator",
+"effect": "Not formally tested",
+"feature": "Learning rate",
+"result": "not tested"
+},
+{
+"study_id": "a3131de84618ce7d6_s1",
+"citation": "Kang et al. 2021",
+"section": "Source",
+"characteristic": "Ingroup or outgroup",
+"pole": "ingroup demonstrator",
+"effect": "More reliance on the source",
+"feature": "Weight on social information",
+"result": "difference"
+},
+{
+"study_id": "a3131de84618ce7d6_s1",
+"citation": "Kang et al. 2021",
+"section": "Source",
+"characteristic": "Ingroup or outgroup",
+"pole": "ingroup demonstrator",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a3131de84618ce7d6_s1",
+"citation": "Kang et al. 2021",
+"section": "Source",
+"characteristic": "Ingroup or outgroup",
+"pole": "ingroup demonstrator",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "7c1b3503e74bc8ae2_s1",
+"citation": "Selbing et al. 2025",
+"section": "Source",
+"characteristic": "Stereotype or reputation",
+"pole": "demonstrator described as best",
+"effect": "More reliance on the source",
+"feature": "Weight on social information",
+"result": "difference"
+},
+{
+"study_id": "7c1b3503e74bc8ae2_s1",
+"citation": "Selbing et al. 2025",
+"section": "Source",
+"characteristic": "Stereotype or reputation",
+"pole": "demonstrator described as best",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "aa2845674ac4d1137_s1",
+"citation": "Zhang & Gläscher 2020",
+"section": "Source",
+"characteristic": "Human or computer",
+"pole": "human co-players",
+"effect": "More reliance on the source",
+"feature": "Weight on social information",
+"result": "difference"
+},
+{
+"study_id": "aa2845674ac4d1137_s1",
+"citation": "Zhang & Gläscher 2020",
+"section": "Source",
+"characteristic": "Human or computer",
+"pole": "human co-players",
+"effect": "Not formally tested",
+"feature": "Other parameter",
+"result": "not tested"
+},
+{
+"study_id": "aa2845674ac4d1137_s1",
+"citation": "Zhang & Gläscher 2020",
+"section": "Source",
+"characteristic": "Human or computer",
+"pole": "human co-players",
+"effect": "Different strategy or model",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "465fb2e9526b9218c_s1",
+"citation": "FeldmanHall et al. 2018",
+"section": "Target",
+"characteristic": "Receiver's preference (punish or compensate)",
+"pole": "receiver preferring punishment",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "465fb2e9526b9218c_s1",
+"citation": "FeldmanHall et al. 2018",
+"section": "Target",
+"characteristic": "Receiver's preference (punish or compensate)",
+"pole": "receiver preferring punishment",
+"effect": "Not formally tested",
+"feature": "Learning rate",
+"result": "not tested"
+},
+{
+"study_id": "a3e50173a79c7cd03_s1",
+"citation": "Benistant, Guigon, Nicolas et al. 2024",
+"section": "Source",
+"characteristic": "Group norm or majority",
+"pole": "dishonest group",
+"effect": "More reliance on the source",
+"feature": "Weight on social information",
+"result": "difference"
+},
+{
+"study_id": "a3e50173a79c7cd03_s1",
+"citation": "Benistant, Guigon, Nicolas et al. 2024",
+"section": "Source",
+"characteristic": "Group norm or majority",
+"pole": "dishonest group",
+"effect": "Higher inferred money sensitivity",
+"feature": "Value or preference",
+"result": "difference"
+},
+{
+"study_id": "a3e50173a79c7cd03_s1",
+"citation": "Benistant, Guigon, Nicolas et al. 2024",
+"section": "Source",
+"characteristic": "Group norm or majority",
+"pole": "dishonest group",
+"effect": "Smaller inferred moral cost",
+"feature": "Value or preference",
+"result": "difference"
+},
+{
+"study_id": "a3e50173a79c7cd03_s1",
+"citation": "Benistant, Guigon, Nicolas et al. 2024",
+"section": "Source",
+"characteristic": "Group norm or majority",
+"pole": "dishonest group",
+"effect": "No reliable difference",
+"feature": "Choice consistency",
+"result": "null"
+},
+{
+"study_id": "a3e50173a79c7cd03_s1",
+"citation": "Benistant, Guigon, Nicolas et al. 2024",
+"section": "Source",
+"characteristic": "Group norm or majority",
+"pole": "dishonest group",
+"effect": "Less uncertainty",
+"feature": "Uncertainty or volatility estimate",
+"result": "difference"
+},
+{
+"study_id": "a3e50173a79c7cd03_s1",
+"citation": "Benistant, Guigon, Nicolas et al. 2024",
+"section": "Source",
+"characteristic": "Group norm or majority",
+"pole": "dishonest group",
+"effect": "More uncertainty",
+"feature": "Uncertainty or volatility estimate",
+"result": "difference"
+},
+{
+"study_id": "138cd6d20af5b495d_s1",
+"citation": "Hertz 2021",
+"section": "Source",
+"characteristic": "Group norm or majority",
+"pole": "action (zapping) norm",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "138cd6d20af5b495d_s1",
+"citation": "Hertz 2021",
+"section": "Source",
+"characteristic": "Group norm or majority",
+"pole": "harmful-outcome norm",
+"effect": "Less updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "138cd6d20af5b495d_s1",
+"citation": "Hertz 2021",
+"section": "Source",
+"characteristic": "Group norm or majority",
+"pole": "action (zapping) norm",
+"effect": "Less attribution to the group",
+"feature": "Other parameter",
+"result": "difference"
+},
+{
+"study_id": "138cd6d20af5b495d_s1",
+"citation": "Hertz 2021",
+"section": "Source",
+"characteristic": "Group norm or majority",
+"pole": "harmful-outcome norm",
+"effect": "Mixed (say which in note)",
+"feature": "Other parameter",
+"result": "mixed"
+},
+{
+"study_id": "138cd6d20af5b495d_s1",
+"citation": "Hertz 2021",
+"section": "Source",
+"characteristic": "Group norm or majority",
+"pole": "harmful-outcome norm",
+"effect": "Weaker aversion to zapping",
+"feature": "Value or preference",
+"result": "difference"
+},
+{
+"study_id": "138cd6d20af5b495d_s1",
+"citation": "Hertz 2021",
+"section": "Source",
+"characteristic": "Group norm or majority",
+"pole": "harmful-outcome norm",
+"effect": "Stronger preference for close targets",
+"feature": "Other parameter",
+"result": "difference"
+},
+{
+"study_id": "138cd6d20af5b495d_s1",
+"citation": "Hertz 2021",
+"section": "Source",
+"characteristic": "Group norm or majority",
+"pole": "harmful-outcome norm",
+"effect": "Not formally tested",
+"feature": "Other parameter",
+"result": "not tested"
+},
+{
+"study_id": "138cd6d20af5b495d_s1",
+"citation": "Hertz 2021",
+"section": "Source",
+"characteristic": "Group norm or majority",
+"pole": "harmful-outcome norm",
+"effect": "Not formally tested",
+"feature": "Weight on social information",
+"result": "not tested"
+},
+{
+"study_id": "a8269fcbdd859d7b8_s3",
+"citation": "Lindström, Tobler 2018",
+"section": "Setting",
+"characteristic": "Forced initial partner assignment",
+"pole": "assigned first partner (one period)",
+"effect": "Less updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a8269fcbdd859d7b8_s3",
+"citation": "Lindström, Tobler 2018",
+"section": "Setting",
+"characteristic": "Forced initial partner assignment",
+"pole": "assigned first partner (one period)",
+"effect": "No reliable difference",
+"feature": "Choice consistency",
+"result": "null"
+},
+{
+"study_id": "a8269fcbdd859d7b8_s4",
+"citation": "Lindström, Tobler 2018",
+"section": "Setting",
+"characteristic": "Forced initial partner assignment",
+"pole": "assigned first partner (several periods)",
+"effect": "Less updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a8269fcbdd859d7b8_s4",
+"citation": "Lindström, Tobler 2018",
+"section": "Setting",
+"characteristic": "Forced initial partner assignment",
+"pole": "assigned first partner (several periods)",
+"effect": "No reliable difference",
+"feature": "Choice consistency",
+"result": "null"
+},
+{
+"study_id": "e9325c477171da17d_s1",
+"citation": "Neu, Garcia-Bernardo, Hardy et al. 2025",
+"section": "Source",
+"characteristic": "Number of transmission pathways",
+"pole": "multiple pathways",
+"effect": "More transmission",
+"feature": "Other parameter",
+"result": "difference"
+},
+{
+"study_id": "a6775e847c8afacd3_s2",
+"citation": "Benistant, Soltani, Moisan, Dreher 2025",
+"section": "Source",
+"characteristic": "Network structure",
+"pole": "Royal Family network",
+"effect": "Different strategy or model",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "a6775e847c8afacd3_s2",
+"citation": "Benistant, Soltani, Moisan, Dreher 2025",
+"section": "Source",
+"characteristic": "Network structure",
+"pole": "Royal Family and Stochastic Block networks",
+"effect": "Not formally tested",
+"feature": "Strategy mix (MB/MF, imitation/emulation)",
+"result": "not tested"
+},
+{
+"study_id": "a6775e847c8afacd3_s2",
+"citation": "Benistant, Soltani, Moisan, Dreher 2025",
+"section": "Setting",
+"characteristic": "Dataset (sampling procedure and network size)",
+"pole": "self-directed sampling, 40-person networks",
+"effect": "Different strategy or model",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "e444ce79433e53afa_s3",
+"citation": "Marks 2022",
+"section": "Target",
+"characteristic": "Prior trait congruent with new evidence (halo)",
+"pole": "evidence congruent with generosity",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "e444ce79433e53afa_s3",
+"citation": "Marks 2022",
+"section": "Target",
+"characteristic": "Prior trait congruent with new evidence (halo)",
+"pole": "evidence congruent with expertise",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "e444ce79433e53afa_s4",
+"citation": "Marks 2022",
+"section": "Target",
+"characteristic": "Prior trait congruent with new evidence (halo)",
+"pole": "evidence congruent with political similarity",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "e444ce79433e53afa_s4",
+"citation": "Marks 2022",
+"section": "Target",
+"characteristic": "Prior trait congruent with new evidence (halo)",
+"pole": "evidence congruent with expertise",
+"effect": "Mixed (say which in note)",
+"feature": "Learning rate",
+"result": "mixed"
+},
+{
+"study_id": "e444ce79433e53afa_s6",
+"citation": "Marks 2022",
+"section": "Target",
+"characteristic": "Prior trait congruent with new evidence (halo)",
+"pole": "evidence congruent with value similarity",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "e444ce79433e53afa_s6",
+"citation": "Marks 2022",
+"section": "Target",
+"characteristic": "Prior trait congruent with new evidence (halo)",
+"pole": "evidence congruent with accuracy",
+"effect": "Mixed (say which in note)",
+"feature": "Learning rate",
+"result": "mixed"
+},
+{
+"study_id": "a1cf8e25627c14bde_s1",
+"citation": "Allidina & Cunningham 2021",
+"section": "Target",
+"characteristic": "Moral character (harmful or helpful)",
+"pole": "initially uncooperative group",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a1cf8e25627c14bde_s2",
+"citation": "Allidina & Cunningham 2021",
+"section": "Target",
+"characteristic": "Moral character (harmful or helpful)",
+"pole": "initially uncooperative group",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a1cf8e25627c14bde_s3",
+"citation": "Allidina & Cunningham 2021",
+"section": "Target",
+"characteristic": "Moral character (harmful or helpful)",
+"pole": "initially uncooperative group",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a1cf8e25627c14bde_s4",
+"citation": "Allidina & Cunningham 2021",
+"section": "Target",
+"characteristic": "Moral character (harmful or helpful)",
+"pole": "initially uncooperative group",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a1cf8e25627c14bde_s5",
+"citation": "Allidina & Cunningham 2021",
+"section": "Target",
+"characteristic": "Moral character (harmful or helpful)",
+"pole": "initially uncooperative group",
+"effect": "Different strategy or model",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "a1cf8e25627c14bde_s5",
+"citation": "Allidina & Cunningham 2021",
+"section": "Target",
+"characteristic": "Moral character (harmful or helpful)",
+"pole": "initially uncooperative group",
+"effect": "Not formally tested",
+"feature": "Other parameter",
+"result": "not tested"
+},
+{
+"study_id": "a0285b6780492e31c_s1",
+"citation": "Spiers, Love, Le Pelley, Gibb, Murphy 2017",
+"section": "Target",
+"characteristic": "Moral character (harmful or helpful)",
+"pole": "groups described mainly negatively",
+"effect": "Not formally tested",
+"feature": "Learning rate",
+"result": "not tested"
+},
+{
+"study_id": "c6c76e8d9dd672b1a_s1",
+"citation": "Nafcha & Hertz 2024",
+"section": "Source",
+"characteristic": "Ingroup or outgroup",
+"pole": "outgroup players",
+"effect": "Higher prior expectation of zapping",
+"feature": "Prior",
+"result": "difference"
+},
+{
+"study_id": "c6c76e8d9dd672b1a_s1",
+"citation": "Nafcha & Hertz 2024",
+"section": "Source",
+"characteristic": "Ingroup or outgroup",
+"pole": "outgroup players",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "c6c76e8d9dd672b1a_s1",
+"citation": "Nafcha & Hertz 2024",
+"section": "Source",
+"characteristic": "Ingroup or outgroup",
+"pole": "outgroup players",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "c6c76e8d9dd672b1a_s1",
+"citation": "Nafcha & Hertz 2024",
+"section": "Source",
+"characteristic": "Ingroup or outgroup",
+"pole": "outgroup players",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "c6c76e8d9dd672b1a_s1",
+"citation": "Nafcha & Hertz 2024",
+"section": "Source",
+"characteristic": "Ingroup or outgroup",
+"pole": "outgroup players",
+"effect": "Not formally tested",
+"feature": "Learning rate",
+"result": "not tested"
+},
+{
+"study_id": "83ee1d52240b7ace8_s1",
+"citation": "Bischofberger, Saulin, Zhou, Hein 2025",
+"section": "Target",
+"characteristic": "Ingroup or outgroup",
+"pole": "in-group",
+"effect": "More positive starting belief",
+"feature": "Prior",
+"result": "difference"
+},
+{
+"study_id": "83ee1d52240b7ace8_s1",
+"citation": "Bischofberger, Saulin, Zhou, Hein 2025",
+"section": "Target",
+"characteristic": "Ingroup or outgroup",
+"pole": "in-group",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "83ee1d52240b7ace8_s1",
+"citation": "Bischofberger, Saulin, Zhou, Hein 2025",
+"section": "Target",
+"characteristic": "Social group or non-social symbol",
+"pole": "social group symbols",
+"effect": "Different strategy or model",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "83ee1d52240b7ace8_s1",
+"citation": "Bischofberger, Saulin, Zhou, Hein 2025",
+"section": "Target",
+"characteristic": "Social group or non-social symbol",
+"pole": "social group symbols",
+"effect": "No reliable difference",
+"feature": "Prior",
+"result": "null"
+},
+{
+"study_id": "83ee1d52240b7ace8_s1",
+"citation": "Bischofberger, Saulin, Zhou, Hein 2025",
+"section": "Target",
+"characteristic": "Social group or non-social symbol",
+"pole": "social group symbols",
+"effect": "No reliable difference",
+"feature": "Prior",
+"result": "null"
+},
+{
+"study_id": "83ee1d52240b7ace8_s1",
+"citation": "Bischofberger, Saulin, Zhou, Hein 2025",
+"section": "Target",
+"characteristic": "Social group or non-social symbol",
+"pole": "social group symbols",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "83ee1d52240b7ace8_s1",
+"citation": "Bischofberger, Saulin, Zhou, Hein 2025",
+"section": "Target",
+"characteristic": "Social group or non-social symbol",
+"pole": "social group symbols",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "83ee1d52240b7ace8_s1",
+"citation": "Bischofberger, Saulin, Zhou, Hein 2025",
+"section": "Target",
+"characteristic": "Social group or non-social symbol",
+"pole": "social group symbols",
+"effect": "No reliable difference",
+"feature": "Choice consistency",
+"result": "null"
+},
+{
+"study_id": "ad3e6a3d753e0ec06_s4",
+"citation": "Lindström & Olsson 2015",
+"section": "Source",
+"characteristic": "Generation in a transmission chain",
+"pole": "third generation",
+"effect": "Not formally tested",
+"feature": "Value or preference",
+"result": "not tested"
+},
+{
+"study_id": "7270520f90e7bdb67_s1",
+"citation": "Gutzeit, Bischofberger, Huestegge, Hein 2026",
+"section": "Source",
+"characteristic": "Facial expression or appearance",
+"pole": "partner rated more attractive",
+"effect": "Higher value placed on outcomes",
+"feature": "Value or preference",
+"result": "difference"
+},
+{
+"study_id": "e6c4c93e81ccf6d95_s1",
+"citation": "Grynszpan, Mouquet, Rushworth, Sallet, Khamassi 2018",
+"section": "Source",
+"characteristic": "Social or non-social cue or feedback",
+"pole": "schematic face (vs arrow)",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "0d734aa2b51d5ffc5_s1",
+"citation": "Teoh, Reisman, Heffner, FeldmanHall 2026",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "trust-game partner (vs lottery)",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "0d734aa2b51d5ffc5_s1",
+"citation": "Teoh, Reisman, Heffner, FeldmanHall 2026",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "trust-game partner (vs lottery)",
+"effect": "No reliable difference",
+"feature": "Other parameter",
+"result": "null"
+},
+{
+"study_id": "0d734aa2b51d5ffc5_s1",
+"citation": "Teoh, Reisman, Heffner, FeldmanHall 2026",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "trust-game partner (vs lottery)",
+"effect": "No reliable difference",
+"feature": "Prior",
+"result": "null"
+},
+{
+"study_id": "0d734aa2b51d5ffc5_s1",
+"citation": "Teoh, Reisman, Heffner, FeldmanHall 2026",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "trust-game partner (vs lottery)",
+"effect": "No reliable difference",
+"feature": "Choice consistency",
+"result": "null"
+},
+{
+"study_id": "0d734aa2b51d5ffc5_s1",
+"citation": "Teoh, Reisman, Heffner, FeldmanHall 2026",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "trust-game partner (vs lottery)",
+"effect": "No reliable difference",
+"feature": "Other parameter",
+"result": "null"
+},
+{
+"study_id": "0d734aa2b51d5ffc5_s1",
+"citation": "Teoh, Reisman, Heffner, FeldmanHall 2026",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "trust-game partner (vs lottery)",
+"effect": "No reliable difference",
+"feature": "Other parameter",
+"result": "null"
+},
+{
+"study_id": "0d734aa2b51d5ffc5_s1",
+"citation": "Teoh, Reisman, Heffner, FeldmanHall 2026",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "trust-game partner (vs lottery)",
+"effect": "No reliable difference",
+"feature": "Other parameter",
+"result": "null"
+},
+{
+"study_id": "a6de40ea666d052f4_s1",
+"citation": "Schulze, van Ravenzwaaij, Newell 2015",
+"section": "Source",
+"characteristic": "Responsiveness to the learner (e.g. mimicry, adaptive opponent)",
+"pole": "mimicry opponent",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "a6de40ea666d052f4_s1",
+"citation": "Schulze, van Ravenzwaaij, Newell 2015",
+"section": "Source",
+"characteristic": "Responsiveness to the learner (e.g. mimicry, adaptive opponent)",
+"pole": "mimicry opponent",
+"effect": "No reliable difference",
+"feature": "Choice consistency",
+"result": "null"
+},
+{
+"study_id": "a6de40ea666d052f4_s1",
+"citation": "Schulze, van Ravenzwaaij, Newell 2015",
+"section": "Source",
+"characteristic": "Responsiveness to the learner (e.g. mimicry, adaptive opponent)",
+"pole": "mimicry opponent",
+"effect": "More weight on avoiding the opponent",
+"feature": "Weight on social information",
+"result": "difference"
+},
+{
+"study_id": "a6de40ea666d052f4_s1",
+"citation": "Schulze, van Ravenzwaaij, Newell 2015",
+"section": "Source",
+"characteristic": "Responsiveness to the learner (e.g. mimicry, adaptive opponent)",
+"pole": "mimicry opponent",
+"effect": "More weight on deviating from the opponent",
+"feature": "Weight on social information",
+"result": "difference"
+},
+{
+"study_id": "a6de40ea666d052f4_s1",
+"citation": "Schulze, van Ravenzwaaij, Newell 2015",
+"section": "Source",
+"characteristic": "Responsiveness to the learner (e.g. mimicry, adaptive opponent)",
+"pole": "mimicry opponent",
+"effect": "Less weight on comparative payoff",
+"feature": "Value or preference",
+"result": "difference"
+},
+{
+"study_id": "a6de40ea666d052f4_s1",
+"citation": "Schulze, van Ravenzwaaij, Newell 2015",
+"section": "Source",
+"characteristic": "Responsiveness to the learner (e.g. mimicry, adaptive opponent)",
+"pole": "mimicry opponent",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a6de40ea666d052f4_s2",
+"citation": "Schulze, van Ravenzwaaij, Newell 2015",
+"section": "Source",
+"characteristic": "Responsiveness to the learner (e.g. mimicry, adaptive opponent)",
+"pole": "mimicry opponent",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "a6de40ea666d052f4_s2",
+"citation": "Schulze, van Ravenzwaaij, Newell 2015",
+"section": "Source",
+"characteristic": "Responsiveness to the learner (e.g. mimicry, adaptive opponent)",
+"pole": "mimicry opponent",
+"effect": "Mixed (say which in note)",
+"feature": "Choice consistency",
+"result": "mixed"
+},
+{
+"study_id": "a6de40ea666d052f4_s2",
+"citation": "Schulze, van Ravenzwaaij, Newell 2015",
+"section": "Source",
+"characteristic": "Responsiveness to the learner (e.g. mimicry, adaptive opponent)",
+"pole": "mimicry opponent",
+"effect": "More weight on avoiding the opponent",
+"feature": "Weight on social information",
+"result": "difference"
+},
+{
+"study_id": "a6de40ea666d052f4_s2",
+"citation": "Schulze, van Ravenzwaaij, Newell 2015",
+"section": "Source",
+"characteristic": "Responsiveness to the learner (e.g. mimicry, adaptive opponent)",
+"pole": "mimicry opponent",
+"effect": "No reliable difference",
+"feature": "Weight on social information",
+"result": "null"
+},
+{
+"study_id": "a6de40ea666d052f4_s2",
+"citation": "Schulze, van Ravenzwaaij, Newell 2015",
+"section": "Source",
+"characteristic": "Responsiveness to the learner (e.g. mimicry, adaptive opponent)",
+"pole": "mimicry opponent",
+"effect": "No reliable difference",
+"feature": "Value or preference",
+"result": "null"
+},
+{
+"study_id": "a6de40ea666d052f4_s2",
+"citation": "Schulze, van Ravenzwaaij, Newell 2015",
+"section": "Source",
+"characteristic": "Responsiveness to the learner (e.g. mimicry, adaptive opponent)",
+"pole": "mimicry opponent",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "af3d5bb6cd8d9479a_s1",
+"citation": "Ota, Christofilea, Charles, Daunizeau, Haggard 2026",
+"section": "Setting",
+"characteristic": "Instruction about the competitor's strategy",
+"pole": "instructed",
+"effect": "Different strategy or model",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "af3d5bb6cd8d9479a_s1",
+"citation": "Ota, Christofilea, Charles, Daunizeau, Haggard 2026",
+"section": "Source",
+"characteristic": "Responsiveness to the learner (e.g. mimicry, adaptive opponent)",
+"pole": "competitor punishing choice bias",
+"effect": "Different strategy or model",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "af3d5bb6cd8d9479a_s1",
+"citation": "Ota, Christofilea, Charles, Daunizeau, Haggard 2026",
+"section": "Source",
+"characteristic": "Responsiveness to the learner (e.g. mimicry, adaptive opponent)",
+"pole": "competitor punishing choice bias",
+"effect": "Not formally tested",
+"feature": "Learning rate",
+"result": "not tested"
+},
+{
+"study_id": "af3d5bb6cd8d9479a_s1",
+"citation": "Ota, Christofilea, Charles, Daunizeau, Haggard 2026",
+"section": "Source",
+"characteristic": "Responsiveness to the learner (e.g. mimicry, adaptive opponent)",
+"pole": "competitor punishing choice bias",
+"effect": "Not formally tested",
+"feature": "Choice consistency",
+"result": "not tested"
+},
+{
+"study_id": "af3d5bb6cd8d9479a_s1",
+"citation": "Ota, Christofilea, Charles, Daunizeau, Haggard 2026",
+"section": "Source",
+"characteristic": "Responsiveness to the learner (e.g. mimicry, adaptive opponent)",
+"pole": "competitor punishing choice bias",
+"effect": "Not formally tested",
+"feature": "Other parameter",
+"result": "not tested"
+},
+{
+"study_id": "ad8c91c1b0277d469_s1",
+"citation": "Diaconescu, Mathys, Weber et al. 2014",
+"section": "Source",
+"characteristic": "Human or computer",
+"pole": "intentional human adviser (vs blindfolded)",
+"effect": "More reliance on the source",
+"feature": "Weight on social information",
+"result": "difference"
+},
+{
+"study_id": "ad8c91c1b0277d469_s1",
+"citation": "Diaconescu, Mathys, Weber et al. 2014",
+"section": "Source",
+"characteristic": "Human or computer",
+"pole": "intentional human adviser (vs blindfolded)",
+"effect": "Different strategy or model",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "ad8c91c1b0277d469_s1",
+"citation": "Diaconescu, Mathys, Weber et al. 2014",
+"section": "Source",
+"characteristic": "Human or computer",
+"pole": "intentional human adviser (vs blindfolded)",
+"effect": "Not formally tested",
+"feature": "Uncertainty or volatility estimate",
+"result": "not tested"
+},
+{
+"study_id": "ad8c91c1b0277d469_s1",
+"citation": "Diaconescu, Mathys, Weber et al. 2014",
+"section": "Source",
+"characteristic": "Human or computer",
+"pole": "intentional human adviser (vs blindfolded)",
+"effect": "Not formally tested",
+"feature": "Uncertainty or volatility estimate",
+"result": "not tested"
+},
+{
+"study_id": "ad8c91c1b0277d469_s1",
+"citation": "Diaconescu, Mathys, Weber et al. 2014",
+"section": "Source",
+"characteristic": "Human or computer",
+"pole": "intentional human adviser (vs blindfolded)",
+"effect": "Not formally tested",
+"feature": "Uncertainty or volatility estimate",
+"result": "not tested"
+},
+{
+"study_id": "ad8c91c1b0277d469_s1",
+"citation": "Diaconescu, Mathys, Weber et al. 2014",
+"section": "Source",
+"characteristic": "Helpful or misleading intentions",
+"pole": "more helpful adviser",
+"effect": "More reliance on the source",
+"feature": "Weight on social information",
+"result": "difference"
+},
+{
+"study_id": "ad8c91c1b0277d469_s1",
+"citation": "Diaconescu, Mathys, Weber et al. 2014",
+"section": "Source",
+"characteristic": "Helpful or misleading intentions",
+"pole": "more helpful adviser",
+"effect": "Less uncertainty",
+"feature": "Uncertainty or volatility estimate",
+"result": "difference"
+},
+{
+"study_id": "ad8c91c1b0277d469_s1",
+"citation": "Diaconescu, Mathys, Weber et al. 2014",
+"section": "Source",
+"characteristic": "Reliability or consistency over time",
+"pole": "adviser whose intentions changed",
+"effect": "Stronger volatility coupling",
+"feature": "Uncertainty or volatility estimate",
+"result": "difference"
+},
+{
+"study_id": "a1a7bf1b4dc8e94bb_s1",
+"citation": "Moutoussis, Dolan & Dayan 2016",
+"section": "Target",
+"characteristic": "Other's preference (patient or impulsive)",
+"pole": "more patient other",
+"effect": "More uncertainty",
+"feature": "Uncertainty or volatility estimate",
+"result": "difference"
+},
+{
+"study_id": "a1a7bf1b4dc8e94bb_s1",
+"citation": "Moutoussis, Dolan & Dayan 2016",
+"section": "Target",
+"characteristic": "Other's preference (patient or impulsive)",
+"pole": "more patient other",
+"effect": "Narrower reference dispersion",
+"feature": "Weight on social information",
+"result": "difference"
+},
+{
+"study_id": "3b6baa568b6daee44_s1",
+"citation": "Trudel, Lockwood, Rushworth & Wittmann 2023",
+"section": "Source",
+"characteristic": "Human or computer",
+"pole": "human adviser (vs non-social predictor)",
+"effect": "Less use of uncertainty in judgments",
+"feature": "Uncertainty or volatility estimate",
+"result": "difference"
+},
+{
+"study_id": "3b6baa568b6daee44_s1",
+"citation": "Trudel, Lockwood, Rushworth & Wittmann 2023",
+"section": "Source",
+"characteristic": "Human or computer",
+"pole": "human adviser (vs non-social predictor)",
+"effect": "No reliable difference",
+"feature": "Other parameter",
+"result": "null"
+},
+{
+"study_id": "a045db0b5ed502025_s1",
+"citation": "Suthaharan & Corlett 2023",
+"section": "Setting",
+"characteristic": "Social or non-social task frame",
+"pole": "social partners frame",
+"effect": "No reliable difference",
+"feature": "Prior",
+"result": "null"
+},
+{
+"study_id": "a045db0b5ed502025_s1",
+"citation": "Suthaharan & Corlett 2023",
+"section": "Setting",
+"characteristic": "Learner's assumed shared belief in own network",
+"pole": "high assumed shared belief",
+"effect": "No reliable difference",
+"feature": "Prior",
+"result": "null"
+},
+{
+"study_id": "a045db0b5ed502025_s1",
+"citation": "Suthaharan & Corlett 2023",
+"section": "Setting",
+"characteristic": "Learner's assumed shared belief in own network",
+"pole": "high assumed shared belief",
+"effect": "Mixed (say which in note)",
+"feature": "Prior",
+"result": "difference"
+},
+{
+"study_id": "ab55cdf703297acb8_s3",
+"citation": "Cui, Chiu & King-Casas 2021",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "human partner",
+"effect": "Less updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "ab55cdf703297acb8_s3",
+"citation": "Cui, Chiu & King-Casas 2021",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "human partner",
+"effect": "No reliable difference",
+"feature": "Uncertainty or volatility estimate",
+"result": "null"
+},
+{
+"study_id": "ab55cdf703297acb8_s3",
+"citation": "Cui, Chiu & King-Casas 2021",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "human partner",
+"effect": "No reliable difference",
+"feature": "Value or preference",
+"result": "null"
+},
+{
+"study_id": "ab55cdf703297acb8_s3",
+"citation": "Cui, Chiu & King-Casas 2021",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "human partner",
+"effect": "No reliable difference",
+"feature": "Choice consistency",
+"result": "null"
+},
+{
+"study_id": "ab55cdf703297acb8_s3",
+"citation": "Cui, Chiu & King-Casas 2021",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "human partner",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a8996ce4e0b44ae3c_s1",
+"citation": "Siegel, Curwell-Parry, Pearce et al. 2020",
+"section": "Target",
+"characteristic": "Moral character (harmful or helpful)",
+"pole": "bad (harmful) agent",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a522a4a6c2827b1e8_s1",
+"citation": "Falbén, Golubickis, Tsamadi et al. 2023",
+"section": "Target",
+"characteristic": "Stereotype or reputation",
+"pole": "counter-stereotypic target",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a522a4a6c2827b1e8_s1",
+"citation": "Falbén, Golubickis, Tsamadi et al. 2023",
+"section": "Target",
+"characteristic": "Stereotype or reputation",
+"pole": "counter-stereotypic target",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a522a4a6c2827b1e8_s1",
+"citation": "Falbén, Golubickis, Tsamadi et al. 2023",
+"section": "Target",
+"characteristic": "Stereotype or reputation",
+"pole": "counter-stereotypic target",
+"effect": "Mixed (say which in note)",
+"feature": "Choice consistency",
+"result": "mixed"
+},
+{
+"study_id": "a522a4a6c2827b1e8_s1",
+"citation": "Falbén, Golubickis, Tsamadi et al. 2023",
+"section": "Target",
+"characteristic": "Stereotype or reputation",
+"pole": "counter-stereotypic target",
+"effect": "Wider threshold",
+"feature": "Other parameter",
+"result": "difference"
+},
+{
+"study_id": "a522a4a6c2827b1e8_s1",
+"citation": "Falbén, Golubickis, Tsamadi et al. 2023",
+"section": "Target",
+"characteristic": "Stereotype or reputation",
+"pole": "counter-stereotypic target",
+"effect": "Longer non-decision time",
+"feature": "Other parameter",
+"result": "difference"
+},
+{
+"study_id": "a0af831aedaa9655c_s1",
+"citation": "Rösler, Kerber & Amodio 2025",
+"section": "Target",
+"characteristic": "Stereotype or reputation",
+"pole": "moral (vs competence) stereotype",
+"effect": "Stronger group-based prior",
+"feature": "Prior",
+"result": "difference"
+},
+{
+"study_id": "a0af831aedaa9655c_s1",
+"citation": "Rösler, Kerber & Amodio 2025",
+"section": "Target",
+"characteristic": "Stereotype or reputation",
+"pole": "moral (vs competence) stereotype",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "a0af831aedaa9655c_s1",
+"citation": "Rösler, Kerber & Amodio 2025",
+"section": "Target",
+"characteristic": "Stereotype or reputation",
+"pole": "moral (vs competence) stereotype",
+"effect": "Not formally tested",
+"feature": "Choice consistency",
+"result": "not tested"
+},
+{
+"study_id": "a0af831aedaa9655c_s1",
+"citation": "Rösler, Kerber & Amodio 2025",
+"section": "Target",
+"characteristic": "Stereotype or reputation",
+"pole": "moral (vs competence) stereotype",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a0af831aedaa9655c_s2",
+"citation": "Rösler, Kerber & Amodio 2025",
+"section": "Target",
+"characteristic": "Stereotype or reputation",
+"pole": "moral (vs competence) stereotype",
+"effect": "Stronger group-based prior",
+"feature": "Prior",
+"result": "difference"
+},
+{
+"study_id": "a0af831aedaa9655c_s2",
+"citation": "Rösler, Kerber & Amodio 2025",
+"section": "Target",
+"characteristic": "Stereotype or reputation",
+"pole": "moral (vs competence) stereotype",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "a0af831aedaa9655c_s2",
+"citation": "Rösler, Kerber & Amodio 2025",
+"section": "Target",
+"characteristic": "Stereotype or reputation",
+"pole": "moral (vs competence) stereotype",
+"effect": "Not formally tested",
+"feature": "Choice consistency",
+"result": "not tested"
+},
+{
+"study_id": "a0af831aedaa9655c_s2",
+"citation": "Rösler, Kerber & Amodio 2025",
+"section": "Target",
+"characteristic": "Stereotype or reputation",
+"pole": "moral (vs competence) stereotype",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a057516ab87b79a81_s1",
+"citation": "Ciranka & van den Bos 2025",
+"section": "Source",
+"characteristic": "Riskiness of the advice",
+"pole": "safe advice",
+"effect": "Not formally tested",
+"feature": "Weight on social information",
+"result": "not tested"
+},
+{
+"study_id": "aa1e8872d83056b92_s1",
+"citation": "Lockwood 2016",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "aa1e8872d83056b92_s1",
+"citation": "Lockwood 2016",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "no one (no recipient)",
+"effect": "Less consistent choices",
+"feature": "Choice consistency",
+"result": "difference"
+},
+{
+"study_id": "aa1e8872d83056b92_s1",
+"citation": "Lockwood 2016",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "separate self, other, no-one parameters",
+"effect": "Separate parameters per target fit best",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "ad608a8ef93ad42b6_s1",
+"citation": "Gueguen 2025",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "other",
+"effect": "Mixed (say which in note)",
+"feature": "Learning rate",
+"result": "mixed"
+},
+{
+"study_id": "ad608a8ef93ad42b6_s1",
+"citation": "Gueguen 2025",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "separate parameters per recipient",
+"effect": "Separate parameters per target fit best",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "ad608a8ef93ad42b6_s1",
+"citation": "Gueguen 2025",
+"section": "Setting",
+"characteristic": "Learner brain lesion (vmPFC)",
+"pole": "vmPFC lesion patients",
+"effect": "No reliable difference",
+"feature": "Choice consistency",
+"result": "null"
+},
+{
+"study_id": "a661fc88f8387f952_s1",
+"citation": "Lindström 2018",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self (direct shock)",
+"effect": "No reliable difference",
+"feature": "Other parameter",
+"result": "null"
+},
+{
+"study_id": "a661fc88f8387f952_s1",
+"citation": "Lindström 2018",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self (direct shock)",
+"effect": "No reliable difference",
+"feature": "Choice consistency",
+"result": "null"
+},
+{
+"study_id": "a99e972647ad3bec8_s1",
+"citation": "O'Connell 2022",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self vs partner",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a99e972647ad3bec8_s1",
+"citation": "O'Connell 2022",
+"section": "Setting",
+"characteristic": "Learner trait or group",
+"pole": "more socially aggressive learners",
+"effect": "Lower value placed on outcomes",
+"feature": "Other parameter",
+"result": "difference"
+},
+{
+"study_id": "a99e972647ad3bec8_s1",
+"citation": "O'Connell 2022",
+"section": "Setting",
+"characteristic": "Learner trait or group",
+"pole": "more socially aggressive learners",
+"effect": "No reliable difference",
+"feature": "Other parameter",
+"result": "null"
+},
+{
+"study_id": "a064d64d158284c23_s1",
+"citation": "Martins 2022",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a064d64d158284c23_s1",
+"citation": "Martins 2022",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self vs other",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a064d64d158284c23_s1",
+"citation": "Martins 2022",
+"section": "Setting",
+"characteristic": "Drug or brain stimulation",
+"pole": "oxytocin",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "a064d64d158284c23_s1",
+"citation": "Martins 2022",
+"section": "Setting",
+"characteristic": "Drug or brain stimulation",
+"pole": "oxytocin",
+"effect": "No reliable difference",
+"feature": "Choice consistency",
+"result": "null"
+},
+{
+"study_id": "6079ff28549050bbc_s1",
+"citation": "Cutler 2021",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "6079ff28549050bbc_s1",
+"citation": "Cutler 2021",
+"section": "Setting",
+"characteristic": "Learner trait or group",
+"pole": "older adults with more psychopathic traits",
+"effect": "Less updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "afb8dab514dfd4d76_s1",
+"citation": "Jansen 2023",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "other",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "afb8dab514dfd4d76_s1",
+"citation": "Jansen 2023",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "separate parameters per recipient",
+"effect": "Separate parameters per target fit best",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "afb8dab514dfd4d76_s1",
+"citation": "Jansen 2023",
+"section": "Setting",
+"characteristic": "Drug or brain stimulation",
+"pole": "L-DOPA or oxytocin",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "ad11fe61eb364c4c2_s1",
+"citation": "Westhoff 2021",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self",
+"effect": "Less updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "afce5b549fc322d8b_s1",
+"citation": "Lockwood 2018",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "mixed"
+},
+{
+"study_id": "afce5b549fc322d8b_s1",
+"citation": "Lockwood 2018",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self, friend, stranger",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "ad608a8ef93ad42b6_s1",
+"citation": "Gueguen 2025",
+"section": "Target",
+"characteristic": "Who benefits (friend, stranger, group)",
+"pole": "other (vs no one)",
+"effect": "Mixed (say which in note)",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "93a79ab3b1e180dae_s1",
+"citation": "Guassi Moreira 2020 Study 1",
+"section": "Target",
+"characteristic": "Who benefits (friend, stranger, group)",
+"pole": "parent vs close friend",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "93a79ab3b1e180dae_s1",
+"citation": "Guassi Moreira 2020 Study 1",
+"section": "Target",
+"characteristic": "Who benefits (friend, stranger, group)",
+"pole": "parent vs close friend",
+"effect": "No reliable difference",
+"feature": "Value or preference",
+"result": "null"
+},
+{
+"study_id": "93a79ab3b1e180dae_s2",
+"citation": "Guassi Moreira 2020 Study 2",
+"section": "Target",
+"characteristic": "Who benefits (friend, stranger, group)",
+"pole": "parent vs close friend",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "93a79ab3b1e180dae_s2",
+"citation": "Guassi Moreira 2020 Study 2",
+"section": "Target",
+"characteristic": "Who benefits (friend, stranger, group)",
+"pole": "parent vs close friend",
+"effect": "No reliable difference",
+"feature": "Value or preference",
+"result": "null"
+},
+{
+"study_id": "503971b7bfbeceb21_s1",
+"citation": "Hoffmann 2024 mega-analysis",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "separate self and other trait bias",
+"effect": "Separate parameters per target fit best",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "503971b7bfbeceb21_s1",
+"citation": "Hoffmann 2024 mega-analysis",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self vs other",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "dfbb7ceb498fb8191_s1",
+"citation": "Fu 2025",
+"section": "Target",
+"characteristic": "Who benefits (friend, stranger, group)",
+"pole": "close friend",
+"effect": "Higher value placed on outcomes",
+"feature": "Weight on social information",
+"result": "difference"
+},
+{
+"study_id": "a69f025cbcb4e3d3f_s1",
+"citation": "Deng 2023",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a69f025cbcb4e3d3f_s1",
+"citation": "Deng 2023",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a69f025cbcb4e3d3f_s1",
+"citation": "Deng 2023",
+"section": "Setting",
+"characteristic": "Drug or brain stimulation",
+"pole": "vasopressin",
+"effect": "Mixed (say which in note)",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a119de5d9eabacce5_s1",
+"citation": "Rhoads 2025 four-option",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a119de5d9eabacce5_s1",
+"citation": "Rhoads 2025 four-option",
+"section": "Setting",
+"characteristic": "Valence of outcome",
+"pole": "positive prediction error",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a119de5d9eabacce5_s1",
+"citation": "Rhoads 2025 four-option",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self vs other, by valence",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "a119de5d9eabacce5_s2",
+"citation": "Rhoads 2025 two-option",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a119de5d9eabacce5_s2",
+"citation": "Rhoads 2025 two-option",
+"section": "Setting",
+"characteristic": "Valence of outcome",
+"pole": "positive prediction error",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a119de5d9eabacce5_s2",
+"citation": "Rhoads 2025 two-option",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "other, negative prediction errors",
+"effect": "Less updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a3820794865baaf9c_s1",
+"citation": "Lockwood 2020",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "other",
+"effect": "Less model-based control",
+"feature": "Strategy mix (MB/MF, imitation/emulation)",
+"result": "difference"
+},
+{
+"study_id": "a3820794865baaf9c_s1",
+"citation": "Lockwood 2020",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "separate self and other omega",
+"effect": "Separate parameters per target fit best",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "8b60785f4846bb889_s1",
+"citation": "S. Liu 2025",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "other",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "8b60785f4846bb889_s1",
+"citation": "S. Liu 2025",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "other",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "8b60785f4846bb889_s1",
+"citation": "S. Liu 2025",
+"section": "Setting",
+"characteristic": "Valence of outcome",
+"pole": "positive prediction error",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "af2dc2132f93e9b22_s1",
+"citation": "Lengersdorff 2020",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "other (confederate)",
+"effect": "More consistent choices",
+"feature": "Choice consistency",
+"result": "difference"
+},
+{
+"study_id": "af2dc2132f93e9b22_s1",
+"citation": "Lengersdorff 2020",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self vs other (confederate)",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "af2dc2132f93e9b22_s1",
+"citation": "Lengersdorff 2020",
+"section": "Setting",
+"characteristic": "Valence of outcome",
+"pole": "separate positive and negative rates",
+"effect": "Separate valenced learning rates fit best",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "5e6e6f6a13aa60f4b_s1",
+"citation": "Elder 2022",
+"section": "Target",
+"characteristic": "Valence of feedback",
+"pole": "positive feedback about self",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "5e6e6f6a13aa60f4b_s1",
+"citation": "Elder 2022",
+"section": "Setting",
+"characteristic": "Learner trait or group",
+"pole": "lower self-esteem, more depressive symptoms",
+"effect": "Mixed (say which in note)",
+"feature": "Learning rate",
+"result": "mixed"
+},
+{
+"study_id": "aed34e7341d5fced8_s1",
+"citation": "Koban 2017",
+"section": "Setting",
+"characteristic": "Learner trait or group",
+"pole": "social anxiety disorder",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "aed34e7341d5fced8_s1",
+"citation": "Koban 2017",
+"section": "Setting",
+"characteristic": "Learner trait or group",
+"pole": "social anxiety disorder",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "aed34e7341d5fced8_s1",
+"citation": "Koban 2017",
+"section": "Target",
+"characteristic": "Valence of feedback",
+"pole": "positive feedback about self",
+"effect": "Mixed (say which in note)",
+"feature": "Learning rate",
+"result": "mixed"
+},
+{
+"study_id": "aed34e7341d5fced8_s1",
+"citation": "Koban 2017",
+"section": "Target",
+"characteristic": "Valence of feedback",
+"pole": "separate positive and negative rates",
+"effect": "Separate valenced learning rates fit best",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "a95540e306d318922_s1",
+"citation": "Koban 2023",
+"section": "Setting",
+"characteristic": "Learner trait or group",
+"pole": "social anxiety disorder",
+"effect": "Smaller positivity bias in updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a3eee84fe04f1d7f6_s1",
+"citation": "Müller-Pinzler 2019 Exp 1",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a3eee84fe04f1d7f6_s1",
+"citation": "Müller-Pinzler 2019 Exp 1",
+"section": "Target",
+"characteristic": "Valence of feedback",
+"pole": "negative feedback, self vs other",
+"effect": "Mixed (say which in note)",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a3eee84fe04f1d7f6_s1",
+"citation": "Müller-Pinzler 2019 Exp 1",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "separate self and other rates",
+"effect": "Separate parameters per target fit best",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "a3eee84fe04f1d7f6_s2",
+"citation": "Müller-Pinzler 2019 Exp 2",
+"section": "Target",
+"characteristic": "Valence of feedback",
+"pole": "negative feedback about self",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a3eee84fe04f1d7f6_s3",
+"citation": "Müller-Pinzler 2019 Exp 3",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self vs other",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "aa9af9e1a3bf50f6f_s1",
+"citation": "Müller-Pinzler 2022",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "aa9af9e1a3bf50f6f_s1",
+"citation": "Müller-Pinzler 2022",
+"section": "Target",
+"characteristic": "Valence of feedback",
+"pole": "negative feedback, self vs other",
+"effect": "Mixed (say which in note)",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "aa9af9e1a3bf50f6f_s1",
+"citation": "Müller-Pinzler 2022",
+"section": "Setting",
+"characteristic": "Learner trait or group",
+"pole": "higher self-esteem",
+"effect": "Larger positivity bias in updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a9586876f56b22b88_s1",
+"citation": "Schröder 2025",
+"section": "Target",
+"characteristic": "Valence of feedback",
+"pole": "negative feedback about self",
+"effect": "Mixed (say which in note)",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a9586876f56b22b88_s1",
+"citation": "Schröder 2025",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "other",
+"effect": "Larger positivity bias in updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a9586876f56b22b88_s1",
+"citation": "Schröder 2025",
+"section": "Setting",
+"characteristic": "Learner trait or group",
+"pole": "lower initial expectation",
+"effect": "Larger negativity bias in updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "4db0b92dfea43e4a7_s1",
+"citation": "Sohail 2026",
+"section": "Target",
+"characteristic": "Valence of feedback",
+"pole": "positive feedback about self",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "4db0b92dfea43e4a7_s1",
+"citation": "Sohail 2026",
+"section": "Setting",
+"characteristic": "Learner trait or group",
+"pole": "higher social avoidance factor",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "4db0b92dfea43e4a7_s1",
+"citation": "Sohail 2026",
+"section": "Target",
+"characteristic": "Other's evaluation of the self (like, dislike, neutral)",
+"pole": "Like persona",
+"effect": "Mixed (say which in note)",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "4db0b92dfea43e4a7_s1",
+"citation": "Sohail 2026",
+"section": "Target",
+"characteristic": "Other's evaluation of the self (like, dislike, neutral)",
+"pole": "persona condition",
+"effect": "unclear",
+"feature": "Choice consistency",
+"result": "difference"
+},
+{
+"study_id": "35b16d7967c41082f_s1",
+"citation": "Dong 2026 Exp 1",
+"section": "Target",
+"characteristic": "Valence of feedback",
+"pole": "better than expected comparison feedback",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "35b16d7967c41082f_s2",
+"citation": "Dong 2026 Exp 2",
+"section": "Target",
+"characteristic": "Valence of feedback",
+"pole": "better than expected comparison feedback",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "a9463d098431ad6f7_s2",
+"citation": "Hopkins 2021 Chapter 5",
+"section": "Setting",
+"characteristic": "Learner trait or group",
+"pole": "higher general distress",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a9463d098431ad6f7_s2",
+"citation": "Hopkins 2021 Chapter 5",
+"section": "Setting",
+"characteristic": "Learner trait or group",
+"pole": "higher general distress",
+"effect": "More negative starting belief",
+"feature": "Prior",
+"result": "difference"
+},
+{
+"study_id": "ae20b03d9449119c0_s1",
+"citation": "Allen 2024",
+"section": "Setting",
+"characteristic": "Learner trait or group",
+"pole": "higher antagonism",
+"effect": "Less updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a0c0a3b5b57e95b71_s1",
+"citation": "Driessen 2025",
+"section": "Setting",
+"characteristic": "Learner trait or group",
+"pole": "more psychopathic traits",
+"effect": "No reliable difference",
+"feature": "Weight on social information",
+"result": "null"
+},
+{
+"study_id": "65985403b7f0d4678_s1",
+"citation": "Brazil 2013",
+"section": "Setting",
+"characteristic": "Learner trait or group",
+"pole": "higher social potency and stress immunity",
+"effect": "Less reliance on the source",
+"feature": "Weight on social information",
+"result": "difference"
+},
+{
+"study_id": "afb81d7b37c8d463a_s1",
+"citation": "Buades-Rotger 2023",
+"section": "Target",
+"characteristic": "Threat or hostility of the opponent",
+"pole": "high-threat opponent block",
+"effect": "More uncertainty",
+"feature": "Uncertainty or volatility estimate",
+"result": "difference"
+},
+{
+"study_id": "afb81d7b37c8d463a_s1",
+"citation": "Buades-Rotger 2023",
+"section": "Target",
+"characteristic": "Threat or hostility of the opponent",
+"pole": "high-threat opponent block",
+"effect": "More hostile belief",
+"feature": "Prior",
+"result": "difference"
+},
+{
+"study_id": "afb81d7b37c8d463a_s1",
+"citation": "Buades-Rotger 2023",
+"section": "Setting",
+"characteristic": "Learner trait or group",
+"pole": "higher psychopathy, low threat",
+"effect": "No reliable difference",
+"feature": "Value or preference",
+"result": "null"
+},
+{
+"study_id": "add08712d32ca9aeb_s1",
+"citation": "T. Jin 2023",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self vs other (stranger)",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "add08712d32ca9aeb_s1",
+"citation": "T. Jin 2023",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self",
+"effect": "More consistent choices",
+"feature": "Choice consistency",
+"result": "difference"
+},
+{
+"study_id": "a4b676be68b05d63f_s1",
+"citation": "Ereira 2020",
+"section": "Target",
+"characteristic": "Generosity of the other (high vs low sharing)",
+"pole": "high-sharing partner",
+"effect": "Self-other mergence present",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "ac804d19bfcd535f0_s1",
+"citation": "Li 2024 Exp 1",
+"section": "Target",
+"characteristic": "Cooperative or competitive",
+"pole": "cooperative move by opponent",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "ac804d19bfcd535f0_s2",
+"citation": "Li 2024 Exp 2",
+"section": "Target",
+"characteristic": "Cooperative or competitive",
+"pole": "cooperative move by opponent",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "ac804d19bfcd535f0_s2",
+"citation": "Li 2024 Exp 2",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "human vs computer label",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "ac804d19bfcd535f0_s3",
+"citation": "Li 2024 Exp 3",
+"section": "Target",
+"characteristic": "Cooperative or competitive",
+"pole": "highly competitive opponent",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "ac804d19bfcd535f0_s3",
+"citation": "Li 2024 Exp 3",
+"section": "Target",
+"characteristic": "Cooperative or competitive",
+"pole": "opponent pattern of moves",
+"effect": "Different strategy or model",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "aacdf803808aa7093_s2",
+"citation": "Vidal-Perez 2025 main",
+"section": "Source",
+"characteristic": "Reliability or consistency over time",
+"pole": "high-credibility agent",
+"effect": "More reliance on the source",
+"feature": "Weight on social information",
+"result": "difference"
+},
+{
+"study_id": "aacdf803808aa7093_s2",
+"citation": "Vidal-Perez 2025 main",
+"section": "Source",
+"characteristic": "Reliability or consistency over time",
+"pole": "credibility by valence",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "aacdf803808aa7093_s2",
+"citation": "Vidal-Perez 2025 main",
+"section": "Source",
+"characteristic": "Reliability or consistency over time",
+"pole": "lying (low-credibility) agents",
+"effect": "Larger positivity bias in updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "aacdf803808aa7093_s2",
+"citation": "Vidal-Perez 2025 main",
+"section": "Setting",
+"characteristic": "Valence of outcome",
+"pole": "positive reports",
+"effect": "Larger positivity bias in updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "aacdf803808aa7093_s1",
+"citation": "Vidal-Perez 2025 discovery",
+"section": "Source",
+"characteristic": "Reliability or consistency over time",
+"pole": "lying (low-credibility) agents",
+"effect": "Larger valence effect in updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "ac114abb9dde87831_s2",
+"citation": "Leong 2017 Exp 2",
+"section": "Source",
+"characteristic": "Reputation or stereotype",
+"pole": "3-star advisor",
+"effect": "More positive starting belief",
+"feature": "Prior",
+"result": "difference"
+},
+{
+"study_id": "a9314fd573def5ba4_s3",
+"citation": "Bellucci 2020 Exp 3",
+"section": "Source",
+"characteristic": "Helpful or misleading intentions",
+"pole": "initially honest adviser",
+"effect": "Mixed (say which in note)",
+"feature": "Learning rate",
+"result": "mixed"
+},
+{
+"study_id": "a0c8ea17d52248403_s1",
+"citation": "Bellucci 2023",
+"section": "Setting",
+"characteristic": "Learner trait or group",
+"pole": "lonelier learners",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a26945158028580df_s1",
+"citation": "Wittmann 2021",
+"section": "Setting",
+"characteristic": "Drug or brain stimulation",
+"pole": "dmPFC cTBS",
+"effect": "More reliance on own performance",
+"feature": "Weight on social information",
+"result": "difference"
+},
+{
+"study_id": "91db4776f98d1a40f_s1",
+"citation": "Buergi 2026 (pooled over datasets, recorded on 1a)",
+"section": "Target",
+"characteristic": "Human or computer",
+"pole": "human vs artificial opponent",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a738ffd23b825d7eb_s1",
+"citation": "Hill 2017",
+"section": "Setting",
+"characteristic": "Drug or brain stimulation",
+"pole": "rTPJ cTBS",
+"effect": "More reliance on own past choice",
+"feature": "Other parameter",
+"result": "difference"
+},
+{
+"study_id": "af3d5bb6cd8d9479a_s1",
+"citation": "Ota 2026",
+"section": "Setting",
+"characteristic": "Instruction about opponent",
+"pole": "instructed group",
+"effect": "Different strategy or model",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "a092feb2d1b67b42c_s1",
+"citation": "X. Wu 2025",
+"section": "Setting",
+"characteristic": "Learner age",
+"pole": "adolescents",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a092feb2d1b67b42c_s1",
+"citation": "X. Wu 2025",
+"section": "Setting",
+"characteristic": "Learner age",
+"pole": "adolescents",
+"effect": "Less updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a092feb2d1b67b42c_s1",
+"citation": "X. Wu 2025",
+"section": "Setting",
+"characteristic": "Learner age",
+"pole": "adolescents",
+"effect": "Weaker preference for cooperation",
+"feature": "Value or preference",
+"result": "difference"
+},
+{
+"study_id": "a092feb2d1b67b42c_s1",
+"citation": "X. Wu 2025",
+"section": "Setting",
+"characteristic": "Learner age",
+"pole": "adolescents",
+"effect": "More consistent choices",
+"feature": "Choice consistency",
+"result": "difference"
+},
+{
+"study_id": "a092feb2d1b67b42c_s1",
+"citation": "X. Wu 2025",
+"section": "Setting",
+"characteristic": "Learner age",
+"pole": "adolescents vs adults",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a1b888b8698de3495_s1",
+"citation": "Pisauro 2022",
+"section": "Setting",
+"characteristic": "Cooperative or competitive",
+"pole": "cooperative vs competitive payoff",
+"effect": "Different strategy or model",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "0c51f4d7579d435f0_s1",
+"citation": "Fareri 2012",
+"section": "Target",
+"characteristic": "Moral character (harmful or helpful)",
+"pole": "previously including partner",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "0c51f4d7579d435f0_s1",
+"citation": "Fareri 2012",
+"section": "Target",
+"characteristic": "Moral character (harmful or helpful)",
+"pole": "previously excluding partner",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "mixed"
+},
+{
+"study_id": "ab33ea9da5f1f13b6_s1",
+"citation": "Vanyukov 2019 (pooled over three studies)",
+"section": "Target",
+"characteristic": "Stereotype or reputation",
+"pole": "bad trustee",
+"effect": "Less trust (lower investment bias)",
+"feature": "Other parameter",
+"result": "mixed"
+},
+{
+"study_id": "ab33ea9da5f1f13b6_s1",
+"citation": "Vanyukov 2019 (pooled over three studies)",
+"section": "Target",
+"characteristic": "Stereotype or reputation",
+"pole": "trustee type",
+"effect": "Different strategy or model",
+"feature": "Winning model differed",
+"result": "difference"
+},
+{
+"study_id": "a9b473d280d0123c3_s1",
+"citation": "Ham & Jenkins 2025 Study 1",
+"section": "Setting",
+"characteristic": "Advantageous or disadvantageous inequity",
+"pole": "advantageous vs disadvantageous split",
+"effect": "No reliable difference",
+"feature": "Value or preference",
+"result": "null"
+},
+{
+"study_id": "a9b473d280d0123c3_s2",
+"citation": "Ham & Jenkins 2025 Study 2",
+"section": "Setting",
+"characteristic": "Advantageous or disadvantageous inequity",
+"pole": "advantageous vs disadvantageous split",
+"effect": "No reliable difference",
+"feature": "Value or preference",
+"result": "null"
+},
+{
+"study_id": "a9b473d280d0123c3_s3",
+"citation": "Ham & Jenkins 2025 Study 3",
+"section": "Setting",
+"characteristic": "Advantageous or disadvantageous inequity",
+"pole": "advantageous vs disadvantageous split",
+"effect": "No reliable difference",
+"feature": "Value or preference",
+"result": "null"
+},
+{
+"study_id": "6f14e93698ce7c3ee_s1",
+"citation": "Dunne 2016",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "experienced vs observed outcomes",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a286a3f21983708d7_s1",
+"citation": "Burnside 2019",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "self (acting)",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a68ddc721d9a6e4ec_s1",
+"citation": "Yifrah 2021",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "experienced vs observed outcomes",
+"effect": "Mixed (say which in note)",
+"feature": "Winning model differed",
+"result": "mixed"
+},
+{
+"study_id": "a7252eee21ec96c61_s1",
+"citation": "Yifrah 2025",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "observed outcomes",
+"effect": "Mixed (say which in note)",
+"feature": "Learning rate",
+"result": "mixed"
+},
+{
+"study_id": "ad1a881a7ce1349fe_s1",
+"citation": "Aquino 2020",
+"section": "Target",
+"characteristic": "Self or other",
+"pole": "experienced vs observed outcomes",
+"effect": "No reliable difference",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a2188d678b95a3af7_s1",
+"citation": "Na 2021",
+"section": "Source",
+"characteristic": "Responsiveness to the learner (e.g. mimicry, adaptive opponent)",
+"pole": "controllable partner",
+"effect": "More expected influence",
+"feature": "Other parameter",
+"result": "difference"
+},
+{
+"study_id": "6ca6e7c7284a4967a_s1",
+"citation": "Zhou 2022",
+"section": "Target",
+"characteristic": "Ingroup or outgroup",
+"pole": "ingroup vs outgroup helper",
+"effect": "Mixed (say which in note)",
+"feature": "Winning model differed",
+"result": "null"
+},
+{
+"study_id": "a7cc156a3678a43c8_s1",
+"citation": "Zhou 2025 Study 1",
+"section": "Target",
+"characteristic": "Valence of feedback",
+"pole": "positive prediction error about helper",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "a7cc156a3678a43c8_s1",
+"citation": "Zhou 2025 Study 1",
+"section": "Target",
+"characteristic": "Ingroup or outgroup",
+"pole": "ingroup vs outgroup member",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "af87f2f9e5c91cf2a_s1",
+"citation": "Hein 2018",
+"section": "Source",
+"characteristic": "Ingroup or outgroup",
+"pole": "outgroup pain-relief provider",
+"effect": "No reliable difference",
+"feature": "Learning rate",
+"result": "null"
+},
+{
+"study_id": "f5d1652fe9615a6c2_s6",
+"citation": "Thomas 2021 Chapter 5",
+"section": "Source",
+"characteristic": "Closeness or familiarity",
+"pole": "close vs distant other",
+"effect": "No reliable difference",
+"feature": "Value or preference",
+"result": "null"
+},
+{
+"study_id": "aa975564adbb29669_s1",
+"citation": "Siegel 2018 Study 1",
+"section": "Target",
+"characteristic": "Moral character (harmful or helpful)",
+"pole": "bad agent",
+"effect": "More uncertainty",
+"feature": "Uncertainty or volatility estimate",
+"result": "difference"
+},
+{
+"study_id": "aa975564adbb29669_s2",
+"citation": "Siegel 2018 Study 2",
+"section": "Target",
+"characteristic": "Moral character (harmful or helpful)",
+"pole": "bad agent",
+"effect": "More uncertainty",
+"feature": "Uncertainty or volatility estimate",
+"result": "difference"
+},
+{
+"study_id": "aa975564adbb29669_s3",
+"citation": "Siegel 2018 Study 3",
+"section": "Target",
+"characteristic": "Moral character (harmful or helpful)",
+"pole": "bad agent",
+"effect": "More uncertainty",
+"feature": "Uncertainty or volatility estimate",
+"result": "difference"
+},
+{
+"study_id": "aa975564adbb29669_s5",
+"citation": "Siegel 2018 Study 5",
+"section": "Target",
+"characteristic": "Moral character (harmful or helpful)",
+"pole": "bad agent",
+"effect": "More uncertainty",
+"feature": "Uncertainty or volatility estimate",
+"result": "difference"
+},
+{
+"study_id": "f32a99106dd9015b2_s1",
+"citation": "Levy 2025",
+"section": "Setting",
+"characteristic": "Stakes",
+"pole": "high vs low stakes",
+"effect": "No reliable difference",
+"feature": "Strategy mix (MB/MF, imitation/emulation)",
+"result": "null"
+},
+{
+"study_id": "a0c0a3b5b57e95b71_s1",
+"citation": "Driessen 2025",
+"section": "Setting",
+"characteristic": "Learner trait or group",
+"pole": "more antisocial traits",
+"effect": "Less updating",
+"feature": "Other parameter",
+"result": "difference"
+},
+{
+"study_id": "503971b7bfbeceb21_s2",
+"citation": "Hoffmann 2024 preregistered",
+"section": "Setting",
+"characteristic": "Learner trait or group",
+"pole": "more depressive symptoms",
+"effect": "More negative starting belief",
+"feature": "Prior",
+"result": "difference"
+},
+{
+"study_id": "503971b7bfbeceb21_s2",
+"citation": "Hoffmann 2024 preregistered",
+"section": "Setting",
+"characteristic": "Learner trait or group",
+"pole": "more depressive symptoms",
+"effect": "No reliable difference",
+"feature": "Prior",
+"result": "null"
+},
+{
+"study_id": "ae20b03d9449119c0_s1",
+"citation": "Allen 2024",
+"section": "Setting",
+"characteristic": "Learner trait or group",
+"pole": "higher callousness",
+"effect": "Higher kappa for bad trustee",
+"feature": "Other parameter",
+"result": "difference"
+},
+{
+"study_id": "dfbb7ceb498fb8191_s1",
+"citation": "Fu 2025",
+"section": "Setting",
+"characteristic": "Learner trait or group",
+"pole": "prosocial orientation",
+"effect": "Higher value placed on outcomes",
+"feature": "Weight on social information",
+"result": "difference"
+},
+{
+"study_id": "a0c8ea17d52248403_s1",
+"citation": "Bellucci 2023",
+"section": "Source",
+"characteristic": "Helpful or misleading intentions",
+"pole": "initially dishonest adviser",
+"effect": "More updating",
+"feature": "Learning rate",
+"result": "difference"
+},
+{
+"study_id": "aa975564adbb29669_s4",
+"citation": "Siegel 2018 Study 4",
+"section": "Target",
+"characteristic": "Moral character (harmful or helpful)",
+"pole": "bad agent",
+"effect": "More uncertainty",
+"feature": "Uncertainty or volatility estimate",
+"result": "difference"
+}
+]

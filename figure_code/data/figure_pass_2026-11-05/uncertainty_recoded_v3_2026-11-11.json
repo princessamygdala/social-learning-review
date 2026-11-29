@@ -1,0 +1,2369 @@
+[
+{
+"study_id": "0bcb37c82ed190c62_s1",
+"citation": "Aktas 2026",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "Less accurate learning or prediction"
+},
+{
+"study_id": "a95eb220fdbe63dcd_s1",
+"citation": "Bang 2017",
+"where_section": "Agent",
+"where_detail": "Own perception or confidence",
+"enters_as_v2": "Combined at the response",
+"model_section": "Response rule",
+"outcome": "Confidence moved toward the partner's"
+},
+{
+"study_id": "a95eb220fdbe63dcd_s2",
+"citation": "Bang 2017",
+"where_section": "Agent",
+"where_detail": "Own perception or confidence",
+"enters_as_v2": "Combined at the response",
+"model_section": "Response rule",
+"outcome": "Confidence moved toward the partner's"
+},
+{
+"study_id": "a95eb220fdbe63dcd_s3",
+"citation": "Bang 2017",
+"where_section": "Agent",
+"where_detail": "Own perception or confidence",
+"enters_as_v2": "Combined at the response",
+"model_section": "Response rule",
+"outcome": "Confidence moved toward the partner's"
+},
+{
+"study_id": "a95eb220fdbe63dcd_s4",
+"citation": "Bang 2017",
+"where_section": "Agent",
+"where_detail": "Own perception or confidence",
+"enters_as_v2": "Combined at the response",
+"model_section": "Response rule",
+"outcome": "Confidence moved toward the partner's"
+},
+{
+"study_id": "a95eb220fdbe63dcd_s4",
+"citation": "Bang 2017",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "Varied or measured, effect not tested"
+},
+{
+"study_id": "a95eb220fdbe63dcd_s5",
+"citation": "Bang 2017",
+"where_section": "Agent",
+"where_detail": "Own perception or confidence",
+"enters_as_v2": "Combined at the response",
+"model_section": "Response rule",
+"outcome": "Confidence moved toward the partner's"
+},
+{
+"study_id": "a95eb220fdbe63dcd_s6",
+"citation": "Bang 2017",
+"where_section": "Agent",
+"where_detail": "Own perception or confidence",
+"enters_as_v2": "Combined at the response",
+"model_section": "Response rule",
+"outcome": "Confidence moved toward the partner's"
+},
+{
+"study_id": "ad7b44d47520e9e12_s1",
+"citation": "Bang 2022",
+"where_section": "Target",
+"where_detail": "The other's ability",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a2b27883579d6f342_s1",
+"citation": "Barnby 2020",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "afd606b4dc8edcad1_s1",
+"citation": "Barnby 2022",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "afd606b4dc8edcad1_s2",
+"citation": "Barnby 2022",
+"where_section": "Agent",
+"where_detail": "Own choice",
+"enters_as_v2": "Choice noise or exploration",
+"model_section": "Response rule",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "a22a39917d0dd8ed8_s1",
+"citation": "Barnby 2024",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "No reliable effect"
+},
+{
+"study_id": "ab722870328c9d745_s1",
+"citation": "Behrens 2008",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Brain activity only"
+},
+{
+"study_id": "ab722870328c9d745_s1",
+"citation": "Behrens 2008",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Brain activity only"
+},
+{
+"study_id": "ab722870328c9d745_s1",
+"citation": "Behrens 2008",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a9314fd573def5ba4_s1",
+"citation": "Bellucci 2020",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a9314fd573def5ba4_s2",
+"citation": "Bellucci 2020",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a9314fd573def5ba4_s3",
+"citation": "Bellucci 2020",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a0c8ea17d52248403_s1",
+"citation": "Bellucci 2023",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "cc1218f4f1e6695f5_s1",
+"citation": "Beltzer 2019",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Learning rate fitted per condition",
+"model_section": "Parameters",
+"outcome": "More updating"
+},
+{
+"study_id": "6ff9dc196e38f8c18_s2",
+"citation": "Biele 2009",
+"where_section": "Agent",
+"where_detail": "Own knowledge or estimate",
+"enters_as_v2": "Only in a losing model",
+"model_section": "Not in model",
+"outcome": "No reliable change in reliance"
+},
+{
+"study_id": "6ff9dc196e38f8c18_s2",
+"citation": "Biele 2009",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "bfd5449763c31dc93_s1",
+"citation": "Boorman 2013",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "bfd5449763c31dc93_s1",
+"citation": "Boorman 2013",
+"where_section": "Target",
+"where_detail": "The other's ability",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "65985403b7f0d4678_s1",
+"citation": "Brazil 2013",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "65985403b7f0d4678_s1",
+"citation": "Brazil 2013",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "65985403b7f0d4678_s1",
+"citation": "Brazil 2013",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "afb81d7b37c8d463a_s1",
+"citation": "Buades-Rotger 2023",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "afb81d7b37c8d463a_s1",
+"citation": "Buades-Rotger 2023",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "a8a8de79a9824ebef_s1",
+"citation": "Chackochan 2019",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Social behavior or attitude changed"
+},
+{
+"study_id": "40c906dedac5c4b53_s1",
+"citation": "Charlton 2026",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Brain activity only"
+},
+{
+"study_id": "40c906dedac5c4b53_s1",
+"citation": "Charlton 2026",
+"where_section": "Source: social",
+"where_detail": "Source's intentions, goals or knowledge",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Brain activity only"
+},
+{
+"study_id": "a0f2e0862f7be225c_s1",
+"citation": "Charpentier 2020",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Arbitration between strategies",
+"model_section": "Response rule",
+"outcome": "Shift between imitation and goal inference"
+},
+{
+"study_id": "a0f2e0862f7be225c_s1",
+"citation": "Charpentier 2020",
+"where_section": "Source: environment",
+"where_detail": "Outcome noise or risk",
+"enters_as_v2": "Arbitration between strategies",
+"model_section": "Response rule",
+"outcome": "Shift between imitation and goal inference"
+},
+{
+"study_id": "a0f2e0862f7be225c_s1",
+"citation": "Charpentier 2020",
+"where_section": "Source: social",
+"where_detail": "Source's intentions, goals or knowledge",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Brain activity only"
+},
+{
+"study_id": "a0f2e0862f7be225c_s2",
+"citation": "Charpentier 2020",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Arbitration between strategies",
+"model_section": "Response rule",
+"outcome": "Shift between imitation and goal inference"
+},
+{
+"study_id": "a0f2e0862f7be225c_s2",
+"citation": "Charpentier 2020",
+"where_section": "Source: environment",
+"where_detail": "Outcome noise or risk",
+"enters_as_v2": "Arbitration between strategies",
+"model_section": "Response rule",
+"outcome": "Shift between imitation and goal inference"
+},
+{
+"study_id": "a0f2e0862f7be225c_s2",
+"citation": "Charpentier 2020",
+"where_section": "Source: social",
+"where_detail": "Source's intentions, goals or knowledge",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Brain activity only"
+},
+{
+"study_id": "afd5b711e4d35db97_s1",
+"citation": "Charpentier 2024",
+"where_section": "Source: environment",
+"where_detail": "Outcome noise or risk",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "More reliance on others"
+},
+{
+"study_id": "afd5b711e4d35db97_s1",
+"citation": "Charpentier 2024",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "afd5b711e4d35db97_s2",
+"citation": "Charpentier 2024",
+"where_section": "Source: environment",
+"where_detail": "Outcome noise or risk",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "More reliance on others"
+},
+{
+"study_id": "afd5b711e4d35db97_s2",
+"citation": "Charpentier 2024",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a72733d5dd128ea96_s1",
+"citation": "Chen 2024",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Social behavior or attitude changed"
+},
+{
+"study_id": "a72733d5dd128ea96_s2",
+"citation": "Chen 2024",
+"where_section": "Source: social",
+"where_detail": "Source's intentions, goals or knowledge",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "aecdcd0c0e912c532_s1",
+"citation": "Cheung 2021",
+"where_section": "Source: environment",
+"where_detail": "Ambiguity of the stimulus or scene",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "Social behavior or attitude changed"
+},
+{
+"study_id": "a057516ab87b79a81_s1",
+"citation": "Ciranka 2025",
+"where_section": "Source: environment",
+"where_detail": "Amount of own evidence",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "More reliance on others"
+},
+{
+"study_id": "a867322e7b21f303d_s2",
+"citation": "Cisler 2015",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Brain activity only"
+},
+{
+"study_id": "54c494c13257d29ef_s1",
+"citation": "Clarkson 2023",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Learning rate set by uncertainty",
+"model_section": "Update rule",
+"outcome": "More updating"
+},
+{
+"study_id": "ac7c0ebf911382402_s1",
+"citation": "Colombo 2014",
+"where_section": "Source: environment",
+"where_detail": "Outcome noise or risk",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "Varied or measured, effect not tested"
+},
+{
+"study_id": "ac7c0ebf911382402_s2",
+"citation": "Colombo 2014",
+"where_section": "Source: environment",
+"where_detail": "Outcome noise or risk",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "Varied or measured, effect not tested"
+},
+{
+"study_id": "a33805f70dcd7a684_s1",
+"citation": "Cook 2019",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Learning rate fitted per condition",
+"model_section": "Parameters",
+"outcome": "No reliable change in updating"
+},
+{
+"study_id": "a33805f70dcd7a684_s1",
+"citation": "Cook 2019",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Learning rate fitted per condition",
+"model_section": "Parameters",
+"outcome": "No reliable change in updating"
+},
+{
+"study_id": "ab55cdf703297acb8_s3",
+"citation": "Cui 2021",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Learning rate set by uncertainty",
+"model_section": "Update rule",
+"outcome": "Less updating"
+},
+{
+"study_id": "f09938f64926823aa_s1",
+"citation": "Danwitz 2025",
+"where_section": "Agent",
+"where_detail": "Own knowledge or estimate",
+"enters_as_v2": "Choice noise or exploration",
+"model_section": "Response rule",
+"outcome": "No reliable change in reliance"
+},
+{
+"study_id": "f09938f64926823aa_s2",
+"citation": "Danwitz 2025",
+"where_section": "Agent",
+"where_detail": "Own knowledge or estimate",
+"enters_as_v2": "Choice noise or exploration",
+"model_section": "Response rule",
+"outcome": "No reliable change in reliance"
+},
+{
+"study_id": "a49c01d79541cb445_s1",
+"citation": "Deffner 2020",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "More reliance on others"
+},
+{
+"study_id": "a49c01d79541cb445_s1",
+"citation": "Deffner 2020",
+"where_section": "Source: environment",
+"where_detail": "Outcome noise or risk",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "Varied or measured, effect not tested"
+},
+{
+"study_id": "758d364286373275f_s1",
+"citation": "Deng 2026",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "758d364286373275f_s2",
+"citation": "Deng 2026",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "ae41a6609b6740e29_s1",
+"citation": "Devaine 2014",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "a026a5057e5c402fa_s1",
+"citation": "Devaine 2017",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Estimated noise in the other's choices",
+"model_section": "Estimates",
+"outcome": "Less accurate learning or prediction"
+},
+{
+"study_id": "a026a5057e5c402fa_s1",
+"citation": "Devaine 2017",
+"where_section": "Agent",
+"where_detail": "Own preference or value",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "ad8c91c1b0277d469_s1",
+"citation": "Diaconescu 2014",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Choice noise or exploration",
+"model_section": "Response rule",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "ad8c91c1b0277d469_s1",
+"citation": "Diaconescu 2014",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a1b6b5214ee0f278c_s1",
+"citation": "Diaconescu 2017",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Brain activity only"
+},
+{
+"study_id": "a1b6b5214ee0f278c_s1",
+"citation": "Diaconescu 2017",
+"where_section": "Source: environment",
+"where_detail": "Outcome noise or risk",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "More reliance on others"
+},
+{
+"study_id": "a1b6b5214ee0f278c_s1",
+"citation": "Diaconescu 2017",
+"where_section": "Source: social",
+"where_detail": "Source's intentions, goals or knowledge",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Brain activity only"
+},
+{
+"study_id": "a1b6b5214ee0f278c_s2",
+"citation": "Diaconescu 2017",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Brain activity only"
+},
+{
+"study_id": "a1b6b5214ee0f278c_s2",
+"citation": "Diaconescu 2017",
+"where_section": "Source: environment",
+"where_detail": "Outcome noise or risk",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "More reliance on others"
+},
+{
+"study_id": "a1b6b5214ee0f278c_s2",
+"citation": "Diaconescu 2017",
+"where_section": "Source: social",
+"where_detail": "Source's intentions, goals or knowledge",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Brain activity only"
+},
+{
+"study_id": "35f377248165a939d_s1",
+"citation": "Diaconescu 2020",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "35f377248165a939d_s1",
+"citation": "Diaconescu 2020",
+"where_section": "Source: social",
+"where_detail": "Source's intentions, goals or knowledge",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "a7bae18ba1c06d93c_s1",
+"citation": "Diaconescu 2020",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a7bae18ba1c06d93c_s1",
+"citation": "Diaconescu 2020",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Varied or measured, effect not tested"
+},
+{
+"study_id": "a7bae18ba1c06d93c_s1",
+"citation": "Diaconescu 2020",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "a0c0a3b5b57e95b71_s1",
+"citation": "Driessen 2025",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a0c0a3b5b57e95b71_s1",
+"citation": "Driessen 2025",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "No reliable change in reliance"
+},
+{
+"study_id": "a0c0a3b5b57e95b71_s1",
+"citation": "Driessen 2025",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "a0d3faac61561129c_s1",
+"citation": "Elder 2023",
+"where_section": "Target",
+"where_detail": "Own traits or self-concept",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Brain activity only"
+},
+{
+"study_id": "a0b81277f606fe157_s1",
+"citation": "Fineberg 2018",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Learning rate fitted per condition",
+"model_section": "Parameters",
+"outcome": "More reliance on others"
+},
+{
+"study_id": "a0b81277f606fe157_s1",
+"citation": "Fineberg 2018",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Learning rate fitted per condition",
+"model_section": "Parameters",
+"outcome": "More updating"
+},
+{
+"study_id": "a0b81277f606fe157_s1",
+"citation": "Fineberg 2018",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "ae9c01d676c5bd081_s1",
+"citation": "Frey 2020",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Measured outside the model",
+"model_section": "Not in model",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "ab7b29a999febbd6a_s1",
+"citation": "Gan 2026",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Learning rate set by uncertainty",
+"model_section": "Update rule",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "c2076561eec3a314c_s1",
+"citation": "Ge 2026",
+"where_section": "Source: environment",
+"where_detail": "Outcome noise or risk",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "Less accurate learning or prediction"
+},
+{
+"study_id": "ab13df8717184ccee_s3",
+"citation": "Gelpi 2025",
+"where_section": "Source: social",
+"where_detail": "Source's intentions, goals or knowledge",
+"enters_as_v2": "Prior mean set per condition",
+"model_section": "Parameters",
+"outcome": "No reliable change in updating"
+},
+{
+"study_id": "ae6935dd1f3314d0b_s1",
+"citation": "Gesiarz 2020",
+"where_section": "Target",
+"where_detail": "Own traits or self-concept",
+"enters_as_v2": "Measured outside the model",
+"model_section": "Not in model",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "a019a3130cd2a8cbe_s1",
+"citation": "Gregorova 2024",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Prior mean set per condition",
+"model_section": "Parameters",
+"outcome": "Social behavior or attitude changed"
+},
+{
+"study_id": "e6c4c93e81ccf6d95_s1",
+"citation": "Grynszpan 2018",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Arbitration between strategies",
+"model_section": "Response rule",
+"outcome": "Varied or measured, effect not tested"
+},
+{
+"study_id": "a595d96a627a0d6c7_s1",
+"citation": "Guigon 2022",
+"where_section": "Agent",
+"where_detail": "Own perception or confidence",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Social behavior or attitude changed"
+},
+{
+"study_id": "a595d96a627a0d6c7_s1",
+"citation": "Guigon 2022",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Less updating"
+},
+{
+"study_id": "a5894b4a391e9517f_s2",
+"citation": "Guilbeault 2025",
+"where_section": "Source: environment",
+"where_detail": "Outcome noise or risk",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "Varied or measured, effect not tested"
+},
+{
+"study_id": "a3bfa9c0b2d56e036_s1",
+"citation": "Hammond 2023",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Learning rate fitted per condition",
+"model_section": "Parameters",
+"outcome": "More updating"
+},
+{
+"study_id": "a684568d126a9a533_s2",
+"citation": "Hardy 2022",
+"where_section": "Source: environment",
+"where_detail": "Outcome noise or risk",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Varied or measured, effect not tested"
+},
+{
+"study_id": "ab445c71d4d07759b_s1",
+"citation": "Harlé 2024",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "No reliable effect"
+},
+{
+"study_id": "af2e673d18005bef0_s1",
+"citation": "Hauke 2024",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "ae1b28d9682e98d8a_s1",
+"citation": "Hawkins 2023",
+"where_section": "Source: social",
+"where_detail": "Source's intentions, goals or knowledge",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "75e9a8aefbec06087_s1",
+"citation": "Hawthorne-Madell 2019",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "75e9a8aefbec06087_s2",
+"citation": "Hawthorne-Madell 2019",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "75e9a8aefbec06087_s3",
+"citation": "Hawthorne-Madell 2019",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "75e9a8aefbec06087_s4",
+"citation": "Hawthorne-Madell 2019",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a80de13010a4dd07a_s1",
+"citation": "Henco 2020",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Choice noise or exploration",
+"model_section": "Response rule",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "a80de13010a4dd07a_s1",
+"citation": "Henco 2020",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Choice noise or exploration",
+"model_section": "Response rule",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "a80de13010a4dd07a_s1",
+"citation": "Henco 2020",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a9159d74bfbe6e921_s1",
+"citation": "Henco 2020",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "More updating"
+},
+{
+"study_id": "a9159d74bfbe6e921_s1",
+"citation": "Henco 2020",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "More updating"
+},
+{
+"study_id": "a9159d74bfbe6e921_s1",
+"citation": "Henco 2020",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "3181670241c34e43f_s1",
+"citation": "Hill 2016",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "a53ac421a426041d2_s1",
+"citation": "Hofmans 2025",
+"where_section": "Source: environment",
+"where_detail": "Amount of own evidence",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "More reliance on others"
+},
+{
+"study_id": "a53ac421a426041d2_s1",
+"citation": "Hofmans 2025",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "c48457df2b13b917d_s1",
+"citation": "Hofmans 2025",
+"where_section": "Source: environment",
+"where_detail": "Amount of own evidence",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "More reliance on others"
+},
+{
+"study_id": "c48457df2b13b917d_s1",
+"citation": "Hofmans 2025",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a9463d098431ad6f7_s2",
+"citation": "Hopkins 2021",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "No reliable effect"
+},
+{
+"study_id": "5f8ef761a457955ba_s1",
+"citation": "Huang 2026",
+"where_section": "Target",
+"where_detail": "A group or social structure",
+"enters_as_v2": "Learning rate set by uncertainty",
+"model_section": "Update rule",
+"outcome": "More reliance on others"
+},
+{
+"study_id": "a0982d65a745c9665_s1",
+"citation": "Hula 2015",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "a345fc694857a72b0_s1",
+"citation": "Hétu 2017",
+"where_section": "Target",
+"where_detail": "A group or social structure",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Brain activity only"
+},
+{
+"study_id": "a8bcb614a58101314_s1",
+"citation": "Ide 2018",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "No reliable effect"
+},
+{
+"study_id": "557487d6ef0acd578_s3",
+"citation": "Ihssen 2016",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "Varied or measured, effect not tested"
+},
+{
+"study_id": "ae615969313c207aa_s1",
+"citation": "Jin 2023",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Learning rate fitted per condition",
+"model_section": "Parameters",
+"outcome": "More updating"
+},
+{
+"study_id": "0c1e0172bd1f4ffac_s1",
+"citation": "Jin 2026",
+"where_section": "Target",
+"where_detail": "A group or social structure",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "No reliable change in reliance"
+},
+{
+"study_id": "0c1e0172bd1f4ffac_s2",
+"citation": "Jin 2026",
+"where_section": "Target",
+"where_detail": "A group or social structure",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "No reliable change in reliance"
+},
+{
+"study_id": "0c1e0172bd1f4ffac_s3",
+"citation": "Jin 2026",
+"where_section": "Target",
+"where_detail": "A group or social structure",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "No reliable change in reliance"
+},
+{
+"study_id": "0c1e0172bd1f4ffac_s4",
+"citation": "Jin 2026",
+"where_section": "Target",
+"where_detail": "A group or social structure",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "No reliable change in reliance"
+},
+{
+"study_id": "a243d5dfd1ae939fc_s1",
+"citation": "Kang 2024",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Learning rate set by uncertainty",
+"model_section": "Update rule",
+"outcome": "Less updating"
+},
+{
+"study_id": "a46912a9be5d7171a_s1",
+"citation": "Karvelis 2024",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Varied or measured, effect not tested"
+},
+{
+"study_id": "acb15cc5b7a80075c_s1",
+"citation": "Kim 2021",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "acf9caf573646169b_s1",
+"citation": "Kobza 2015",
+"where_section": "Agent",
+"where_detail": "Own knowledge or estimate",
+"enters_as_v2": "Learning rate set by uncertainty",
+"model_section": "Update rule",
+"outcome": "Brain activity only"
+},
+{
+"study_id": "4aff8a50602846308_s1",
+"citation": "Kotsaris 2026",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "4aff8a50602846308_s1",
+"citation": "Kotsaris 2026",
+"where_section": "Agent",
+"where_detail": "Own perception or confidence",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "More accurate learning or prediction"
+},
+{
+"study_id": "4aff8a50602846308_s2",
+"citation": "Kotsaris 2026",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "4aff8a50602846308_s2",
+"citation": "Kotsaris 2026",
+"where_section": "Agent",
+"where_detail": "Own perception or confidence",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "More accurate learning or prediction"
+},
+{
+"study_id": "d7093af869a7ee41d_s1",
+"citation": "Kumaran 2016",
+"where_section": "Target",
+"where_detail": "A group or social structure",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "acb32d7c8936fcfe9_s1",
+"citation": "Lamba 2020",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "No reliable change in updating"
+},
+{
+"study_id": "1b6e9ab0e372729e7_s1",
+"citation": "Lamba 2024",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "1b6e9ab0e372729e7_s1",
+"citation": "Lamba 2024",
+"where_section": "Agent",
+"where_detail": "Own choice",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "eaad0dd30c1b64932_s1",
+"citation": "Lamba 2026",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Less accurate learning or prediction"
+},
+{
+"study_id": "eaad0dd30c1b64932_s1",
+"citation": "Lamba 2026",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Less accurate learning or prediction"
+},
+{
+"study_id": "ace1dd58f58cdda90_s1",
+"citation": "Lau 2024",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Uncertainty lower in a group or condition"
+},
+{
+"study_id": "ac114abb9dde87831_s1",
+"citation": "Leong 2017",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "ac114abb9dde87831_s1",
+"citation": "Leong 2017",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "ac114abb9dde87831_s2",
+"citation": "Leong 2017",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "ac114abb9dde87831_s2",
+"citation": "Leong 2017",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "ac114abb9dde87831_s3",
+"citation": "Leong 2017",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "ac114abb9dde87831_s3",
+"citation": "Leong 2017",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "f32a99106dd9015b2_s1",
+"citation": "Levy 2025",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "a9df2b53b9da59315_s1",
+"citation": "Li 2021",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "No reliable change in updating"
+},
+{
+"study_id": "ac804d19bfcd535f0_s3",
+"citation": "Li 2024",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "Varied or measured, effect not tested"
+},
+{
+"study_id": "a098ba4b86e8ffd67_s3",
+"citation": "Luo 2025",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "Varied or measured, effect not tested"
+},
+{
+"study_id": "a098ba4b86e8ffd67_s3",
+"citation": "Luo 2025",
+"where_section": "Agent",
+"where_detail": "Own perception or confidence",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "a098ba4b86e8ffd67_s4",
+"citation": "Luo 2025",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "Varied or measured, effect not tested"
+},
+{
+"study_id": "a098ba4b86e8ffd67_s4",
+"citation": "Luo 2025",
+"where_section": "Agent",
+"where_detail": "Own perception or confidence",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "ab9cc4e653811594c_s1",
+"citation": "Ma 2020",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "More exploration or less consistent choice"
+},
+{
+"study_id": "ad853afe5ab730771_s1",
+"citation": "Mahmoodi 2024",
+"where_section": "Target",
+"where_detail": "The other's ability",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "e444ce79433e53afa_s3",
+"citation": "Marks 2022",
+"where_section": "Agent",
+"where_detail": "Own perception or confidence",
+"enters_as_v2": "Measured outside the model",
+"model_section": "Not in model",
+"outcome": "Varied or measured, effect not tested"
+},
+{
+"study_id": "e444ce79433e53afa_s3",
+"citation": "Marks 2022",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "e444ce79433e53afa_s4",
+"citation": "Marks 2022",
+"where_section": "Agent",
+"where_detail": "Own perception or confidence",
+"enters_as_v2": "Measured outside the model",
+"model_section": "Not in model",
+"outcome": "Varied or measured, effect not tested"
+},
+{
+"study_id": "e444ce79433e53afa_s4",
+"citation": "Marks 2022",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "e444ce79433e53afa_s6",
+"citation": "Marks 2022",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a066703107fbc2fe0_s1",
+"citation": "McElreath 2005",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Learning rate fitted per condition",
+"model_section": "Parameters",
+"outcome": "Varied or measured, effect not tested"
+},
+{
+"study_id": "a066703107fbc2fe0_s1",
+"citation": "McElreath 2005",
+"where_section": "Source: environment",
+"where_detail": "Outcome noise or risk",
+"enters_as_v2": "Learning rate fitted per condition",
+"model_section": "Parameters",
+"outcome": "Varied or measured, effect not tested"
+},
+{
+"study_id": "a066703107fbc2fe0_s2",
+"citation": "McElreath 2005",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a066703107fbc2fe0_s2",
+"citation": "McElreath 2005",
+"where_section": "Source: environment",
+"where_detail": "Outcome noise or risk",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "More reliance on others"
+},
+{
+"study_id": "a066703107fbc2fe0_s3",
+"citation": "McElreath 2005",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a066703107fbc2fe0_s3",
+"citation": "McElreath 2005",
+"where_section": "Source: environment",
+"where_detail": "Outcome noise or risk",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "More reliance on others"
+},
+{
+"study_id": "5023473d8175b19a0_s1",
+"citation": "McElreath 2008",
+"where_section": "Source: environment",
+"where_detail": "Outcome noise or risk",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "Varied or measured, effect not tested"
+},
+{
+"study_id": "5023473d8175b19a0_s1",
+"citation": "McElreath 2008",
+"where_section": "Agent",
+"where_detail": "Own knowledge or estimate",
+"enters_as_v2": "Arbitration between strategies",
+"model_section": "Response rule",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "70fb01c0c1e0b34f0_s1",
+"citation": "Mikus 2023",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "More updating"
+},
+{
+"study_id": "af7418c99b2e431f9_s1",
+"citation": "Morishita 2025",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a1a7bf1b4dc8e94bb_s1",
+"citation": "Moutoussis 2016",
+"where_section": "Agent",
+"where_detail": "Own preference or value",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "More reliance on others"
+},
+{
+"study_id": "ade9c058c35e6948e_s1",
+"citation": "Moutoussis 2024",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "a9c7e220f549232d0_s1",
+"citation": "Najar 2020",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a9c7e220f549232d0_s2",
+"citation": "Najar 2020",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a0241e9efa127ca2c_s1",
+"citation": "Peng 2024",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Learning rate fitted per condition",
+"model_section": "Parameters",
+"outcome": "Less accurate learning or prediction"
+},
+{
+"study_id": "36b36cce985333aa7_s1",
+"citation": "Pereg 2024",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "03263fb86040dc999_s1",
+"citation": "Philippe 2024",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Arbitration between strategies",
+"model_section": "Response rule",
+"outcome": "Brain activity only"
+},
+{
+"study_id": "a0ce362f529aa5f00_s1",
+"citation": "Pärnamets 2020",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "231514c7371a9ca2c_s1",
+"citation": "Rebholz 2023",
+"where_section": "Agent",
+"where_detail": "Own perception or confidence",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Varied or measured, effect not tested"
+},
+{
+"study_id": "a7a46fe1cb9c1429d_s1",
+"citation": "Reiter 2021",
+"where_section": "Agent",
+"where_detail": "Own preference or value",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "More reliance on others"
+},
+{
+"study_id": "aeaf67e5f3994f403_s1",
+"citation": "Reiter 2021",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "aeaf67e5f3994f403_s1",
+"citation": "Reiter 2021",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Learning rate set by uncertainty",
+"model_section": "Update rule",
+"outcome": "More updating"
+},
+{
+"study_id": "a9762e050e082aeee_s1",
+"citation": "Rossi-Goldthorpe 2021",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "a9762e050e082aeee_s1",
+"citation": "Rossi-Goldthorpe 2021",
+"where_section": "Agent",
+"where_detail": "Own perception or confidence",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "More reliance on others"
+},
+{
+"study_id": "a9762e050e082aeee_s2",
+"citation": "Rossi-Goldthorpe 2021",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "No reliable effect"
+},
+{
+"study_id": "a9762e050e082aeee_s2",
+"citation": "Rossi-Goldthorpe 2021",
+"where_section": "Agent",
+"where_detail": "Own perception or confidence",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Varied or measured, effect not tested"
+},
+{
+"study_id": "a9762e050e082aeee_s2",
+"citation": "Rossi-Goldthorpe 2021",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "More reliance on others"
+},
+{
+"study_id": "3b9a054a8b2343562_s1",
+"citation": "Rybicki 2022",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Learning rate fitted per condition",
+"model_section": "Parameters",
+"outcome": "No reliable change in updating"
+},
+{
+"study_id": "3b9a054a8b2343562_s1",
+"citation": "Rybicki 2022",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Learning rate fitted per condition",
+"model_section": "Parameters",
+"outcome": "No reliable change in updating"
+},
+{
+"study_id": "aa28098964fa29f4a_s1",
+"citation": "Rybicki 2022",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Learning rate fitted per condition",
+"model_section": "Parameters",
+"outcome": "No reliable change in updating"
+},
+{
+"study_id": "aa28098964fa29f4a_s1",
+"citation": "Rybicki 2022",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Learning rate fitted per condition",
+"model_section": "Parameters",
+"outcome": "No reliable change in updating"
+},
+{
+"study_id": "aa28098964fa29f4a_s2",
+"citation": "Rybicki 2022",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Learning rate fitted per condition",
+"model_section": "Parameters",
+"outcome": "No reliable change in updating"
+},
+{
+"study_id": "aa28098964fa29f4a_s2",
+"citation": "Rybicki 2022",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Learning rate fitted per condition",
+"model_section": "Parameters",
+"outcome": "No reliable change in updating"
+},
+{
+"study_id": "a9586876f56b22b88_s1",
+"citation": "Schröder 2025",
+"where_section": "Target",
+"where_detail": "Own traits or self-concept",
+"enters_as_v2": "Measured outside the model",
+"model_section": "Not in model",
+"outcome": "More updating"
+},
+{
+"study_id": "ac9fbcd5d14409f4f_s1",
+"citation": "Schulreich 2026",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "a89810dc3e613b00c_s6",
+"citation": "Schultner 2024",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a2f1bdf3bb71d19ad_s1",
+"citation": "Schultner 2025",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a2f1bdf3bb71d19ad_s2",
+"citation": "Schultner 2025",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a2f1bdf3bb71d19ad_s3",
+"citation": "Schultner 2025",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a2f1bdf3bb71d19ad_s4",
+"citation": "Schultner 2025",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a2f1bdf3bb71d19ad_s5",
+"citation": "Schultner 2025",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a810046b519d4623e_s1",
+"citation": "Schulz 2025",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a810046b519d4623e_s2",
+"citation": "Schulz 2025",
+"where_section": "Source: environment",
+"where_detail": "Outcome noise or risk",
+"enters_as_v2": "Reliability of feedback in the Bayesian update",
+"model_section": "Update rule",
+"outcome": "Less accurate learning or prediction"
+},
+{
+"study_id": "a810046b519d4623e_s2",
+"citation": "Schulz 2025",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "aaf5da550579ef6f7_s1",
+"citation": "Selbing 2014",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "5fcf1013185a7b80c_s1",
+"citation": "Selbing 2017",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "Less accurate learning or prediction"
+},
+{
+"study_id": "7c1b3503e74bc8ae2_s1",
+"citation": "Selbing 2025",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a5c364d5139293d80_s1",
+"citation": "Sevgi 2020",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "More reliance on others"
+},
+{
+"study_id": "a5c364d5139293d80_s1",
+"citation": "Sevgi 2020",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "a5c364d5139293d80_s1",
+"citation": "Sevgi 2020",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "More updating"
+},
+{
+"study_id": "a4c798581c32b3068_s1",
+"citation": "Shin 2019",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "a4c798581c32b3068_s1",
+"citation": "Shin 2019",
+"where_section": "Source: environment",
+"where_detail": "Outcome noise or risk",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Less updating"
+},
+{
+"study_id": "aa975564adbb29669_s1",
+"citation": "Siegel 2018",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "aa975564adbb29669_s2",
+"citation": "Siegel 2018",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "aa975564adbb29669_s3",
+"citation": "Siegel 2018",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "aa975564adbb29669_s4",
+"citation": "Siegel 2018",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "aa975564adbb29669_s5",
+"citation": "Siegel 2018",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "aa975564adbb29669_s6",
+"citation": "Siegel 2018",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "More updating"
+},
+{
+"study_id": "aa975564adbb29669_s7",
+"citation": "Siegel 2018",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "ae7c3b95a8b8f7d2a_s1",
+"citation": "Siegel 2019",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "a8996ce4e0b44ae3c_s1",
+"citation": "Siegel 2020",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Learning rate set by uncertainty",
+"model_section": "Update rule",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "ec721bb541b821be6_s1",
+"citation": "Sladky 2026",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Uncertainty lower in a group or condition"
+},
+{
+"study_id": "ec721bb541b821be6_s1",
+"citation": "Sladky 2026",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Learning rate set by uncertainty",
+"model_section": "Update rule",
+"outcome": "Less updating"
+},
+{
+"study_id": "a8a76a4289879e5d9_s1",
+"citation": "Spiering 2025",
+"where_section": "Target",
+"where_detail": "Own traits or self-concept",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Uncertainty lower in a group or condition"
+},
+{
+"study_id": "403260e7c8702aba1_s1",
+"citation": "Stanley 2025",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "a045db0b5ed502025_s1",
+"citation": "Suthaharan 2023",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "aa57d04b1f68bf618_s2",
+"citation": "Teo 2022",
+"where_section": "Source: social",
+"where_detail": "Source's intentions, goals or knowledge",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "0d734aa2b51d5ffc5_s4",
+"citation": "Teoh 2026",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "No reliable change in updating"
+},
+{
+"study_id": "aececc2e97bdbec2b_s1",
+"citation": "Topel 2024",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Learning rate fitted per condition",
+"model_section": "Parameters",
+"outcome": "No reliable change in updating"
+},
+{
+"study_id": "aececc2e97bdbec2b_s1",
+"citation": "Topel 2024",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Learning rate fitted per condition",
+"model_section": "Parameters",
+"outcome": "No reliable change in updating"
+},
+{
+"study_id": "a6e7df7b5f83f3b8c_s1",
+"citation": "Toyokawa 2018",
+"where_section": "Source: environment",
+"where_detail": "Outcome noise or risk",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "3b6baa568b6daee44_s1",
+"citation": "Trudel 2023",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "No reliable change in reliance"
+},
+{
+"study_id": "a29f8f737795fdfad_s1",
+"citation": "Velez 2019",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a29f8f737795fdfad_s2",
+"citation": "Velez 2019",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "aacdf803808aa7093_s1",
+"citation": "Vidal-Perez 2025",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "aacdf803808aa7093_s2",
+"citation": "Vidal-Perez 2025",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "ae3764f1ded3fe415_s1",
+"citation": "Wang 2023",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Learning rate fitted per condition",
+"model_section": "Parameters",
+"outcome": "More updating"
+},
+{
+"study_id": "ae3764f1ded3fe415_s2",
+"citation": "Wang 2023",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Learning rate fitted per condition",
+"model_section": "Parameters",
+"outcome": "More updating"
+},
+{
+"study_id": "097ba6d0b5a0df4ba_s1",
+"citation": "Wang 2026",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Learning rate set by uncertainty",
+"model_section": "Update rule",
+"outcome": "Uncertainty higher in a group or condition"
+},
+{
+"study_id": "097ba6d0b5a0df4ba_s2",
+"citation": "Wang 2026",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Learning rate set by uncertainty",
+"model_section": "Update rule",
+"outcome": "Uncertainty lower in a group or condition"
+},
+{
+"study_id": "c72bb99a740600288_s1",
+"citation": "Witt 2024",
+"where_section": "Agent",
+"where_detail": "Own knowledge or estimate",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Less exploration or more consistent choice"
+},
+{
+"study_id": "c72bb99a740600288_s1",
+"citation": "Witt 2024",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "c72bb99a740600288_s3",
+"citation": "Witt 2024",
+"where_section": "Agent",
+"where_detail": "Own knowledge or estimate",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Less exploration or more consistent choice"
+},
+{
+"study_id": "c72bb99a740600288_s3",
+"citation": "Witt 2024",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "a96ed8bf28c49c43c_s2",
+"citation": "Wu 2024",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "No reliable effect"
+},
+{
+"study_id": "ad52c397133e84328_s1",
+"citation": "Wu 2024",
+"where_section": "Source: environment",
+"where_detail": "Outcome noise or risk",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Shift between imitation and goal inference"
+},
+{
+"study_id": "ad52c397133e84328_s2",
+"citation": "Wu 2024",
+"where_section": "Source: environment",
+"where_detail": "Outcome noise or risk",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "Shift between imitation and goal inference"
+},
+{
+"study_id": "a092feb2d1b67b42c_s1",
+"citation": "Wu 2025",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "Varied or measured, effect not tested"
+},
+{
+"study_id": "a8209482cdec5baea_s1",
+"citation": "Xu 2023",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "f453aa066d518c276_s1",
+"citation": "Yazin 2026",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Brain activity only"
+},
+{
+"study_id": "a8b11e1958a9bf87b_s1",
+"citation": "Yoshida 2010",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "a8b11e1958a9bf87b_s1",
+"citation": "Yoshida 2010",
+"where_section": "Target",
+"where_detail": "The other's intentions, preferences or traits",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Brain activity only"
+},
+{
+"study_id": "a4386e36047c2a720_s1",
+"citation": "Zaki 2016",
+"where_section": "Target",
+"where_detail": "How changeable or unpredictable the other is",
+"enters_as_v2": "Manipulated in the task, no model term",
+"model_section": "Not in model",
+"outcome": "Less accurate learning or prediction"
+},
+{
+"study_id": "ad89fe63f862d25cb_s2",
+"citation": "Zhang 2018",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "aa2845674ac4d1137_s1",
+"citation": "Zhang 2020",
+"where_section": "Agent",
+"where_detail": "Own perception or confidence",
+"enters_as_v2": "Own confidence weighted at the choice",
+"model_section": "Response rule",
+"outcome": "More updating"
+},
+{
+"study_id": "af12ee4644ba6ae69_s1",
+"citation": "Zhang 2025",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "Less accurate learning or prediction"
+},
+{
+"study_id": "afacb782a99839f93_s1",
+"citation": "van Schie 2023",
+"where_section": "Source: social",
+"where_detail": "How changeable the source is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "afacb782a99839f93_s1",
+"citation": "van Schie 2023",
+"where_section": "Source: environment",
+"where_detail": "How changeable the task is",
+"enters_as_v2": "Volatility estimate",
+"model_section": "Estimates",
+"outcome": "In the model, no test reported"
+},
+{
+"study_id": "afacb782a99839f93_s1",
+"citation": "van Schie 2023",
+"where_section": "Source: social",
+"where_detail": "Source's reliability or accuracy",
+"enters_as_v2": "Weight on others' information",
+"model_section": "Parameters",
+"outcome": "Less reliance on others"
+},
+{
+"study_id": "5e6e6f6a13aa60f4b_s1",
+"citation": "Elder 2022",
+"where_section": "Target",
+"where_detail": "Own traits or self-concept",
+"enters_as_v2": "Measured outside the model",
+"model_section": "Not in model",
+"outcome": "Less updating"
+},
+{
+"study_id": "b7538e0e3b601a8c7_s3",
+"citation": "García-Arch 2025 (self-utility distance)",
+"where_section": "Agent",
+"where_detail": "Own knowledge or estimate",
+"enters_as_v2": "Measured outside the model",
+"model_section": "Not in model",
+"outcome": "More reliance on others"
+},
+{
+"study_id": "b7538e0e3b601a8c7_s3",
+"citation": "García-Arch 2025 (self-utility distance)",
+"where_section": "Agent",
+"where_detail": "Own knowledge or estimate",
+"enters_as_v2": "Measured outside the model",
+"model_section": "Not in model",
+"outcome": "No reliable change in updating"
+},
+{
+"study_id": "a6e0cdae5974d3b41_s1",
+"citation": "Barnby 2025",
+"where_section": "Agent",
+"where_detail": "Own preference or value",
+"enters_as_v2": "Belief variance",
+"model_section": "Estimates",
+"outcome": "Uncertainty lower in a group or condition"
+},
+{
+"study_id": "9b428ed741d0b321c_s1",
+"citation": "Doll 2009",
+"where_section": "Agent",
+"where_detail": "Own knowledge or estimate",
+"enters_as_v2": "Only in a losing model",
+"model_section": "Not in model",
+"outcome": "No reliable change in reliance"
+}
+]
