@@ -1496,6 +1496,7 @@ Click a term to list its studies in the Papers tab.</div>
          style="flex:1; min-width:260px; padding:0.45rem 0.6rem; border:1px solid var(--border); border-radius:var(--radius);">
   <button id="ft-go" class="pill" style="cursor:pointer;">Show</button>
   <button id="ft-reset" class="pill" style="cursor:pointer;">Default terms</button>
+  <button id="ft-reset2" class="pill" style="cursor:pointer;" title="The leading word and phrase of each of 14 topics that a topic model found in the full texts">Default terms 2 (from the texts)</button>
   <label style="font-size:0.9rem; color:var(--text-muted);"><input type="checkbox" id="ft-disc"> Include discussion sections</label>
 </div>
 <div id="ft-suggest" style="font-size:0.85rem; color:var(--text-muted); min-height:1.2em;"></div>
@@ -6505,6 +6506,9 @@ const FT_DEFAULT = ['prediction error', 'learning rate', 'volatility', 'uncertai
   'reputation', 'trust', 'conformity', 'advice', 'imitation', 'emulation', 'empathy', 'prosocial', 'social norm',
   'fairness', 'cooperation', 'competition', 'stereotype', 'self esteem', 'prior', 'bayesian', 'reinforcement learning',
   'hierarchical gaussian filter', 'inverse reinforcement learning', 'oxytocin', 'observational learning', 'ingroup'];
+// Default terms 2: chosen by the data. A topic model (non-negative matrix factorization, 14 topics) was fitted to the full texts;
+// for each topic the leading word and leading two-word phrase were taken (scripts/build_fulltext_terms.py output, 2026-12-01).
+const FT_DEFAULT2 = ["opponent", "belief learning", "voxel", "symptom", "social anxiety", "volatility", "response model", "trustee", "trust game", "electrode", "time frequency", "prejudice", "test phase", "policy", "parameter recovery", "outgroup", "impression rating", "demonstrator", "optimal choice", "prosocial", "gambling task", "teacher", "teaching", "offer", "norm violation", "adolescent", "age group"];
 function ftNorm(t) {
   return t.toLowerCase().replace(/[-‐‑–]/g, ' ').replace(/[^a-z' ]/g, ' ').trim().split(/\s+/)
     .map(w => (w.length > 4 && w.endsWith('ies')) ? w.slice(0, -3) + 'y'
@@ -6530,6 +6534,7 @@ async function initFulltextMap() {
   inp.addEventListener('keydown', e => { if (e.key === 'Enter') ftSearch(inp.value); });
   inp.addEventListener('input', ftSuggest);
   document.getElementById('ft-reset').onclick = () => { inp.value = ''; ftSearch(''); };
+  document.getElementById('ft-reset2').onclick = () => { inp.value = ''; FT.defaults = FT_DEFAULT2; ftSearch(''); FT.defaults = null; };
   document.getElementById('ft-disc').onchange = e => { FT.disc = e.target.checked; ftSearch(inp.value); };
   ftSearch('');
 }
@@ -6557,7 +6562,7 @@ function ftSearch(text) {
   if (!FT.data) return;
   const d = FT.data, N = FT.n, maxLink = d.max_df_for_links * d.n_papers;
   const asked = text.split(',').map(x => x.trim()).filter(Boolean);
-  const terms = asked.length ? asked : FT_DEFAULT;
+  const terms = asked.length ? asked : (FT.defaults || FT_DEFAULT);
   const sel = [], missing = [];
   terms.forEach(t => { const i = FT.vi.get(ftNorm(t)); (i === undefined || !ftStudies(i).length) ? missing.push(t) : sel.push(i); });
   const st = document.getElementById('ft-status');
@@ -6600,7 +6605,7 @@ function ftSearch(text) {
   const kept = new Set(); byNode.forEach(ls => ls.sort((a, b) => b.w - a.w).slice(0, 4).forEach(l => kept.add(l)));
   links = links.filter(l => kept.has(l));
   let all = null; sel.forEach(s => { const S = sets.get(s); all = all ? new Set([...all].filter(x => S.has(x))) : new Set(S); });
-  st.innerHTML = (asked.length ? `${sel.length} term${sel.length > 1 ? 's' : ''} found` : 'Default terms') +
+  st.innerHTML = (asked.length ? `${sel.length} term${sel.length > 1 ? 's' : ''} found` : (FT.defaults ? 'Default terms 2, chosen by a topic model of the full texts' : 'Default terms')) +
     (missing.length ? `; not in the index: ${missing.join(', ')}` : '') +
     (asked.length && sel.length > 1 ? `. <a href="#" id="ft-all">${all.size} studies use all of them</a>.` : '.');
   const la = document.getElementById('ft-all');
