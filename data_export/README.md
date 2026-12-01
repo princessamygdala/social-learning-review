@@ -6,14 +6,24 @@ and grouped without the website.
 
 ## Status of the equations
 
-The equations were extracted from the full texts and supplements by language-model agents. Each row has an
+The equations were extracted from the full texts and supplements by language-model agents, and then checked a
+second time against the papers (December 2026), symbol by symbol, by a separate agent per study. Each row has an
 `equation_status`:
 
-- `extracted, not yet verified`: an equation was extracted and has not yet been checked against the paper by a
-  second pass. Check it against the paper before deriving anything from it.
-- `missing`: no update equation was extracted (83 studies). The paper or its supplement has to be read.
+| Status | Studies | Meaning |
+|---|---|---|
+| verified | 585 | The extracted equation matches the paper (notation differences only). |
+| corrected | 38 | The extracted equation was wrong or incomplete and was replaced from the paper. |
+| filled | 28 | No equation had been extracted; it was found in the paper or supplement. |
+| not_in_paper | 32 | The paper states no equations; `verification_note` describes the model in words. |
+| no_access | 15 | The equations are only in a supplement or image that could not be obtained. |
 
-`equation_note` says where in the paper the equation was found, or why it could not be.
+`verification_confidence` is high (594), medium (81) or low (23). Medium and low mean that part of an equation was
+reconstructed from the text, that the paper is internally inconsistent (for example the main text and a supplementary
+table name different winning models), or that the winning model is not clearly identified. The reason is in
+`verification_note`. Equations that contain an apparent typo in the paper are reproduced as printed, and the note says
+so. `symbols` defines each symbol, `choice_rule` gives the response rule where the paper states it, and
+`equation_location` says where in the paper the equations are.
 
 ## Columns
 
@@ -33,6 +43,9 @@ The equations were extracted from the full texts and supplements by language-mod
 | social_param_slot, social_param_slot_secondary, social_param_kind, social_param_note | The model component through which the social variable enters: prior, learning_rate, prediction_error, value, integration_weight, decision, uncertainty, recursion, belief_state, source_model, none. `kind` says whether the term exists because of the social element (structural) or is a standard parameter applied to social information (generic_on_social). |
 | update_equation, update_equation_tex | The winning model's update rule, as plain text and as LaTeX. |
 | social_term_equation, social_term_equation_tex | The part of the model where the social variable enters, as plain text and as LaTeX. |
-| equation_note, equation_status | Where the equation came from, and whether it has been verified (see above). |
+| choice_rule, choice_rule_tex | The response rule (for example a softmax with inverse temperature), where the paper states it. |
+| symbols | Definition of every symbol used in the equations. |
+| equation_location, verification_confidence, verification_note | Where the equations are in the paper, the confidence of the check, and notes on reconstructions, inconsistencies or typos in the paper. |
+| equation_note, equation_status | Notes from the first extraction, and the result of the check (see above). |
 
 Values `N/A` and `NA` are real codes and not missing data.
