@@ -240,7 +240,7 @@ input[type="text"]:focus, textarea:focus, select:focus { outline: 2px solid var(
 }
 .submit-form .field { margin-bottom: 1rem; }
 .submit-form label { display: block; font-size: 0.88rem; color: var(--text-muted); margin-bottom: 0.3rem; }
-.submit-form input[type="text"], .submit-form select, .submit-form textarea { width: 100%; }
+.submit-form input[type="text"], .submit-form input[type="email"], .submit-form select, .submit-form textarea { width: 100%; box-sizing: border-box; }
 .submit-form textarea { min-height: 3.5rem; font-family: inherit; }
 
 /* === About / framework === */
@@ -724,6 +724,23 @@ circle[data-cs]:hover, rect[data-cs]:hover { stroke: var(--deep-green); stroke-w
 details.notes-fold { margin: 0.8rem 0; background: white; border: 1px solid var(--border); border-radius: var(--radius); padding: 0.2rem 0.9rem; }
 details.notes-fold > summary { cursor: pointer; font-weight: 600; color: var(--deep-green); padding: 0.4rem 0; }
 details.notes-fold[open] > summary { border-bottom: 1px solid var(--border); margin-bottom: 0.5rem; }
+
+/* Submit page: three short forms that open a prefilled email (2026-12-14) */
+.sub-compact { max-width: 760px; padding: 1rem 1.2rem; }
+.sub-compact .field { margin-bottom: 0.6rem; }
+.sub-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1rem; }
+.sub-grid .sub-wide { grid-column: 1 / -1; }
+.sub-compact textarea { min-height: 3.2rem; }
+.sub-search { position: relative; }
+.sub-search .rsel-sugg div .rs-full { display: block; margin-left: 0; }
+.sub-picked { font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem; min-height: 1.1em; }
+.sub-check { display: flex !important; align-items: center; gap: 0.4rem; font-size: 0.9rem !important; color: var(--text) !important; margin: 0.2rem 0 0.4rem; }
+.sub-actions { display: flex; gap: 0.6rem; align-items: center; flex-wrap: wrap; margin-top: 0.4rem; }
+.sub-status { font-size: 0.88rem; color: var(--text-muted); }
+.sub-note { font-size: 0.82rem; color: var(--text-muted); margin: 0.6rem 0 0; }
+.sub-compact .invalid { border-color: #b4441d !important; }
+.pc-fix { font-size: 0.84rem; margin-left: 0.8rem; }
+.paper-fix { font-size: 0.88rem; margin: 0 0 0.6rem; }
 </style>
 </head>
 <body>
@@ -2154,7 +2171,7 @@ Winning models grouped by update rule, read from each paper's equations, with th
 <div id="mf-hierarchy"></div>
 <div id="mf-studies" style="margin-top:0.8rem;"></div>
 
-<h3 style="margin-top: 2rem;">Parameter explorer</h3>
+<h3 style="margin-top: 2rem;">Fitted parameter values</h3>
 <p class="prose" style="color: var(--text-muted);">
 Fitted parameter values reported in the papers, grouped by function (α, η and a all count as a learning rate) and tagged social when the parameter carries social information.
 </p>
@@ -2242,7 +2259,7 @@ families use it.
 </p>
 <div id="model-principles"></div>
 
-<h3 style="margin-top: 1.6rem;">Model explorer</h3>
+<h3 style="margin-top: 1.6rem;">Model families described</h3>
 <p class="prose" style="color: var(--text-muted);">Pick a family to see what it is, a
 canonical update rule, the parameter types it tends to fit, and example studies.</p>
 <label>Family:
@@ -2253,9 +2270,9 @@ canonical update rule, the parameter types it tends to fit, and example studies.
 <h3 style="margin-top: 1.6rem;">Latent learning signals (not fitted parameters)</h3>
 <p class="prose" style="color: var(--text-muted);">
 Prediction errors are computed by most models in the study space, yet rarely
-appear in the explorer above. A prediction error (δ) is a <em>computed signal</em>
+appear among the fitted parameter values. A prediction error (δ) is a <em>computed signal</em>
 the model generates each trial, without being fitted, so papers rarely report it
-as a number. The explorer shows the <strong>social learning
+as a number. The fitted values include the <strong>social learning
 rate</strong> that scales it (α), which is common. The social prediction error
 itself appears in the model's trial-by-trial trajectories and, in fMRI, in the
 parametric regressor. The table below counts studies that <em>model</em> each
@@ -2532,163 +2549,48 @@ Click a heading to expand or collapse a section.
 <!-- ================= SUBMIT ================= -->
 <section class="page" id="page-submit">
 <h1>Submit</h1>
-<p class="prose">
-Submit a new paper or request a correction or removal of an existing
-entry. Each form produces a Markdown file that your browser downloads.
-Email it to
-<strong>compsocialreview@gmail.com</strong>.
-</p>
-
-<div class="submit-tabs">
-  <span class="submit-tab active" data-pane="paper" onclick="switchSubmitPane('paper')">Submit a new paper</span>
-  <span class="submit-tab" data-pane="correction" onclick="switchSubmitPane('correction')">Submit a correction</span>
+<p class="prose" style="color: var(--text-muted);">Additions, corrections and removal requests are sent by email to the review team, who check each against the paper before the next update of the study space.</p>
+<div class="submit-tabs" role="tablist">
+  <span class="submit-tab active" data-pane="add" role="tab" tabindex="0">Add a paper</span>
+  <span class="submit-tab" data-pane="correct" role="tab" tabindex="0">Correct an entry</span>
+  <span class="submit-tab" data-pane="remove" role="tab" tabindex="0">Request removal</span>
 </div>
-
-<!-- ----- Pane 1: New paper submission ----- -->
-<div class="submit-pane active" id="submit-pane-paper">
-<div class="submit-form">
-  <form id="submit-form-paper" onsubmit="generateSubmissionPaper(event)">
-    <div class="field"><label>Citation (APA)</label>
-      <input type="text" name="citation" required placeholder="Author, A. A., &amp; Author, B. B. (Year). Title. Journal, Volume, pages.">
-    </div>
-    <div class="field"><label>DOI</label>
-      <input type="text" name="doi" placeholder="10.xxxx/xxxxx">
-    </div>
-    <div class="field"><label>Publication type</label>
-      <select name="publication_type">
-        <option>peer-reviewed journal</option><option>preprint</option><option>thesis</option><option>book chapter</option>
-      </select>
-    </div>
-    <div class="field"><label>Study focus (1 sentence)</label>
-      <textarea name="study_focus" required></textarea>
-    </div>
-    <div class="field"><label>Task description (≤2 sentences)</label>
-      <textarea name="task_description" required></textarea>
-    </div>
-    <div class="field"><label>Source type(s), comma-separated</label>
-      <input type="text" name="source_type" placeholder="e.g. other, world">
-    </div>
-    <div class="field"><label>Target type(s), comma-separated</label>
-      <input type="text" name="target_type" placeholder="e.g. social structure">
-    </div>
-    <div class="field"><label>Source content / Target content</label>
-      <input type="text" name="source_content" placeholder="source content (e.g. action; outcome)">
-      <div style="height:0.4rem;"></div>
-      <input type="text" name="target_content" placeholder="target content (e.g. state; outcome)">
-    </div>
-    <div class="field"><label>Winning model: formula or short description</label>
-      <textarea name="winning_model" placeholder="e.g. RW with two learning rates: $V_{t+1} = V_t + \alpha\,\delta_t$. LaTeX between $...$ is rendered as math in the modal."></textarea>
-    </div>
-    <div class="field"><label>Model family</label>
-      <input type="text" name="model_family" placeholder="Rescorla-Wagner / Bayesian / HGF / EWA / utility / other">
-    </div>
-    <div class="field"><label>Model parameters (key parameters, including any social parameters)</label>
-      <textarea name="model_params" placeholder="e.g. α [S]: social learning rate; β: inverse temperature"></textarea>
-    </div>
-    <div class="field"><label>Modeling code / repository (link)</label>
-      <input type="text" name="model_code_url" placeholder="https://github.com/...  or  https://osf.io/...">
-    </div>
-    <div class="field"><label>Task / experiment code (PsychoPy, jsPsych, PsychoToolbox, etc.): file or link</label>
-      <input type="text" name="task_code_url" placeholder="https://github.com/...  ·  https://osf.io/...  ·  or attach in your email">
-    </div>
-    <div class="field"><label>Additional notes on model implementation</label>
-      <textarea name="model_notes" placeholder="Anything you want a reviewer to know about model fitting, simulation, recovery checks, OSF/repo contents, etc."></textarea>
-    </div>
-    <div class="field"><label>Method</label>
-      <select name="method">
-        <option>behavioral</option><option>fMRI</option><option>EEG</option><option>TMS</option><option>hyperscanning</option><option>online</option><option>other</option>
-      </select>
-    </div>
-    <div class="field"><label>Sample size</label>
-      <input type="text" name="sample_size" placeholder="e.g. N=70 (36 behav, 34 fMRI)">
-    </div>
-    <div class="field"><label>Preregistered?</label>
-      <select name="preregistered">
-        <option>Not reported</option><option>Yes</option><option>No</option>
-      </select>
-    </div>
-    <div class="field"><label>Your name and affiliation</label>
-      <input type="text" name="submitter" placeholder="Your name (Affiliation)">
-    </div>
-    <div class="field"><label>Submitter email</label>
-      <input type="email" name="email" required>
-    </div>
-    <div class="field"><label>Paper PDF</label>
-      <input type="file" name="paper_pdf" accept=".pdf">
-      <div style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.2rem;">
-        Attach the paper PDF (or a link to a publicly-accessible copy in the notes below).
-      </div>
-    </div>
-    <div class="field"><label>Supplementary materials</label>
-      <input type="file" name="supplement_file" accept=".pdf,.docx,.zip">
-      <div style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.2rem;">
-        PDF, DOCX, or ZIP. Optional; supplements often
-        contain the model formulas, parameter recovery, and brain
-        coordinates the main text omits.
-      </div>
-    </div>
-    <div class="field"><label>General notes (optional)</label>
-      <textarea name="notes" placeholder="Anything else we should know: paywalled? Linked OSF page? File too large to attach?"></textarea>
-    </div>
-    <p style="font-size: 0.85rem; color: var(--text-muted);">
-      The form produces a Markdown submission record. Email it
-      <strong>together with the PDF and supplementary files</strong>
-      (attached manually) to
-      <a href="mailto:compsocialreview@gmail.com">compsocialreview@gmail.com</a>.
-    </p>
-    <button class="btn btn-primary" type="submit">Generate submission file</button>
-  </form>
+<div class="submit-form sub-compact">
+<form class="submit-pane active" id="submit-pane-add" data-kind="add" novalidate>
+  <div class="sub-grid">
+    <div class="field"><label for="sa-doi">DOI</label><input type="text" id="sa-doi" name="DOI" required placeholder="10.xxxx/xxxxx"></div>
+    <div class="field"><label for="sa-email">Your email</label><input type="email" id="sa-email" name="Email" required placeholder="name@institution.edu"></div>
+    <div class="field sub-wide"><label for="sa-title">Title</label><input type="text" id="sa-title" name="Title" required></div>
+    <div class="field sub-wide"><label for="sa-code">Link to code or data (optional)</label><input type="text" id="sa-code" name="Code or data" placeholder="https://"></div>
+  </div>
+  <label class="sub-check"><input type="checkbox" name="Author of the paper"> I am an author of this paper</label>
+</form>
+<form class="submit-pane" id="submit-pane-correct" data-kind="correct" novalidate>
+  <div class="sub-grid">
+    <div class="field sub-wide"><label for="sc-search">Paper</label><div class="sub-search"><input type="text" id="sc-search" autocomplete="off" required placeholder="Search by author, year or title"><div class="rsel-sugg" hidden></div></div>
+      <div class="sub-picked" id="sc-picked"></div><input type="hidden" name="Citation"><input type="hidden" name="DOI"><input type="hidden" name="Page"></div>
+    <div class="field"><label for="sc-part">Which part is wrong</label><select id="sc-part" name="Part"><option>task</option><option>model</option><option>brain regions</option><option>sample</option><option>other</option></select></div>
+    <div class="field"><label for="sc-email">Your email</label><input type="email" id="sc-email" name="Email" required placeholder="name@institution.edu"></div>
+    <div class="field sub-wide"><label for="sc-fix">What it should say</label><textarea id="sc-fix" name="Should say" required></textarea></div>
+  </div>
+  <label class="sub-check"><input type="checkbox" name="Author of the paper"> I am an author of this paper</label>
+</form>
+<form class="submit-pane" id="submit-pane-remove" data-kind="remove" novalidate>
+  <div class="sub-grid">
+    <div class="field sub-wide"><label for="srm-search">Paper (search, or type a DOI)</label><div class="sub-search"><input type="text" id="srm-search" autocomplete="off" required placeholder="Search by author, year or title, or paste a DOI"><div class="rsel-sugg" hidden></div></div>
+      <div class="sub-picked" id="srm-picked"></div><input type="hidden" name="Citation"><input type="hidden" name="DOI"><input type="hidden" name="Page"></div>
+    <div class="field"><label for="srm-email">Your email</label><input type="email" id="srm-email" name="Email" required placeholder="name@institution.edu"></div>
+    <div class="field sub-wide"><label for="srm-reason">Reason</label><textarea id="srm-reason" name="Reason" required></textarea></div>
+  </div>
+  <label class="sub-check"><input type="checkbox" name="Author of the paper"> I am an author of this paper</label>
+</form>
+<div class="sub-actions">
+  <button type="button" class="btn btn-primary" id="sub-send">Open the email</button>
+  <button type="button" class="btn btn-secondary" id="sub-copy">Copy text</button>
+  <span id="sub-status" class="sub-status" aria-live="polite"></span>
 </div>
-<div id="submit-result-paper" style="margin-top: 1rem;"></div>
+<p class="sub-note">The email goes to <a href="mailto:compsocialreview@gmail.com">compsocialreview@gmail.com</a>. Without a mail program, copy the text and send it from any email account.</p>
 </div>
-
-<!-- ----- Pane 2: Correction / removal ----- -->
-<div class="submit-pane" id="submit-pane-correction">
-<div class="submit-form">
-  <p style="color: var(--text-muted);">
-    Use this form if the entry for your paper is wrong or you want it
-    removed. Name the paper and the fields affected.
-  </p>
-  <form id="submit-form-correction" onsubmit="generateSubmissionCorrection(event)">
-    <div class="field"><label>Citation of the affected paper (APA)</label>
-      <input type="text" name="citation" required>
-    </div>
-    <div class="field"><label>DOI of the affected paper</label>
-      <input type="text" name="doi">
-    </div>
-    <div class="field"><label>Type of request</label>
-      <select name="request_type" required>
-        <option>Field correction (specific field is wrong)</option>
-        <option>Misclassification (e.g. wrong topic / model family / source-target)</option>
-        <option>Duplicate (same paper appears twice on the site)</option>
-        <option>Removal (please remove my paper from the site)</option>
-        <option>Other</option>
-      </select>
-    </div>
-    <div class="field"><label>Which fields / sections are affected?</label>
-      <textarea name="fields_affected" required placeholder="e.g. model_family is listed as RW, but the actual winning model is Bayesian. Or: please remove the entry for our 2022 thesis chapter, the published 2024 paper is already on the site."></textarea>
-    </div>
-    <div class="field"><label>What should the correct content be?</label>
-      <textarea name="correct_content" placeholder="The corrected text or values. Skip if you are requesting removal."></textarea>
-    </div>
-    <div class="field"><label>Your name and affiliation</label>
-      <input type="text" name="submitter" required placeholder="Your name (Affiliation)">
-    </div>
-    <div class="field"><label>Are you an author of the paper?</label>
-      <select name="is_author">
-        <option>Yes, I am an author</option>
-        <option>No, I am a reader or colleague flagging this</option>
-      </select>
-    </div>
-    <div class="field"><label>Submitter email</label>
-      <input type="email" name="email" required>
-    </div>
-    <button class="btn btn-primary" type="submit">Generate correction request</button>
-  </form>
-</div>
-<div id="submit-result-correction" style="margin-top: 1rem;"></div>
-</div>
-
 </section>
 
 <!-- ================= ABOUT ================= -->
@@ -3061,6 +2963,7 @@ function showPage(name, push=true) {
 let VIEW_STATE = { page: 'home', mtab: 'network', region: '' };
 function viewHash(v) {
   if (v.page === 'paper') return '#paper/' + (v.slug || '');
+  if (v.page === 'submit') return '#submit' + (v.sub ? '/' + v.sub + (v.slug ? '/' + v.slug : '') : '');
   let h = '#' + (v.page || 'home');
   if (v.page === 'maps') { h += '/' + (v.mtab || 'network'); if (v.mtab === 'brain' && v.region) h += '/region=' + encodeURIComponent(v.region); }
   return h;
@@ -3077,12 +2980,15 @@ function parseViewHash(h) {
   if (PAGE_ALIAS[v.page]) v.page = PAGE_ALIAS[v.page];
   if (v.page === 'maps' && parts[1] === 'tasks' && parts[2] === 'toolbox') return { page: 'toolbox', mtab: 'network', region: '' };
   if (v.page === 'paper') v.slug = parts[1] || '';
+  if (v.page === 'submit') { v.sub = parts[1] || ''; v.slug = parts[2] || ''; }
   if (v.page === 'maps') { v.mtab = parts[1] || 'network'; const m = (parts[2] || '').match(/^region=(.*)$/); if (m) { try { v.region = decodeURIComponent(m[1]); } catch (e) { v.region = m[1]; } } }
   return v;
 }
 function pushViewState(patch) {
   const v = Object.assign({}, VIEW_STATE, patch);
   if (patch.page && patch.page !== 'maps') { v.region = ''; }
+  if (patch.page && patch.page !== 'submit' && patch.page !== 'paper') { v.sub = ''; v.slug = ''; }
+  if (patch.page === 'submit' && !('sub' in patch)) { v.sub = ''; v.slug = ''; }
   if (patch.mtab && patch.mtab !== 'brain') v.region = '';
   if (viewHash(v) === viewHash(VIEW_STATE) && history.state && history.state.page) return;
   VIEW_STATE = v;
@@ -3092,6 +2998,7 @@ function applyViewState(v) {
   VIEW_STATE = Object.assign({}, v);
   showPage(v.page, false);
   if (v.page === 'paper') openPaperPage(v.slug);
+  if (v.page === 'submit') openSubmit(v.sub, v.slug);
   if (v.page === 'maps') {
     switchMapsTab(v.mtab || 'network', false);
     if (v.mtab === 'brain') setTimeout(() => {
@@ -4971,97 +4878,133 @@ function renderSourceTargetContentHeatmap(containerId) {
 // ==========================================================
 // Submission generator
 // ==========================================================
+// SUBMITSTART: three short forms; submitting opens a prefilled email (2026-12-14)
+const SUBMIT_TO = 'compsocialreview@gmail.com';
+let SUBMIT_PANE = 'add';
 function switchSubmitPane(name) {
-  document.querySelectorAll('.submit-tab').forEach(t => {
-    t.classList.toggle('active', t.dataset.pane === name);
+  if (!['add', 'correct', 'remove'].includes(name)) name = 'add';
+  SUBMIT_PANE = name;
+  document.querySelectorAll('.submit-tab').forEach(t => t.classList.toggle('active', t.dataset.pane === name));
+  document.querySelectorAll('.submit-pane').forEach(p => p.classList.toggle('active', p.id === 'submit-pane-' + name));
+  const st = document.getElementById('sub-status'); if (st) st.textContent = '';
+}
+let SUBMIT_PAPERS = null;
+function submitPapers() {
+  if (SUBMIT_PAPERS) return SUBMIT_PAPERS;
+  const seen = new Map();
+  (typeof STUDIES !== 'undefined' ? STUDIES : []).forEach(x => {
+    if (seen.has(x.paper_id)) return;
+    seen.set(x.paper_id, { pid: x.paper_id, cit: x.citation_short || '', title: x.title || '', doi: (x.doi && String(x.doi).startsWith('10.')) ? x.doi : '',
+      slug: (typeof PAPER_SLUG_BY_STUDY !== 'undefined' && (PAPER_SLUG_BY_STUDY[x.study_id] || PAPER_SLUG_BY_PAPER[x.paper_id])) || '' });
   });
-  document.querySelectorAll('.submit-pane').forEach(p => {
-    p.classList.toggle('active', p.id === 'submit-pane-' + name);
+  SUBMIT_PAPERS = [...seen.values()].sort((a, b) => a.cit.localeCompare(b.cit));
+  return SUBMIT_PAPERS;
+}
+function submitPick(form, p) {
+  const inp = form.querySelector('.sub-search input');
+  form.querySelector('[name="Citation"]').value = p ? p.cit : '';
+  form.querySelector('[name="DOI"]').value = p ? p.doi : '';
+  form.querySelector('[name="Page"]').value = p && p.slug ? location.origin + location.pathname + '#paper/' + p.slug : '';
+  if (p) inp.value = p.cit;
+  const picked = form.querySelector('.sub-picked');
+  picked.innerHTML = p ? `${escHtml(p.title)}${p.doi ? ' · DOI ' + escHtml(p.doi) : ''}` : '';
+}
+function submitWireSearch(form) {
+  const inp = form.querySelector('.sub-search input'), sug = form.querySelector('.sub-search .rsel-sugg');
+  let hits = [], cur = 0;
+  const show = () => {
+    const q = inp.value.trim().toLowerCase();
+    form.querySelector('[name="Citation"]').value = '';
+    form.querySelector('.sub-picked').textContent = '';
+    if (q.length < 2) { sug.hidden = true; return; }
+    const toks = q.split(/\s+/);
+    hits = submitPapers().filter(p => { const h = (p.cit + ' ' + p.title + ' ' + p.doi).toLowerCase(); return toks.every(t => h.includes(t)); }).slice(0, 8);
+    cur = 0;
+    if (!hits.length) { sug.innerHTML = '<div style="color:var(--text-muted);cursor:default;">No paper in the study space matches.</div>'; sug.hidden = false; return; }
+    sug.innerHTML = hits.map((p, k) => `<div data-k="${k}" class="${k === 0 ? 'on' : ''}">${escHtml(p.cit)}<span class="rs-full">${escHtml(p.title.slice(0, 110))}</span></div>`).join('');
+    sug.hidden = false;
+  };
+  inp.addEventListener('input', show);
+  inp.addEventListener('keydown', e => {
+    if (sug.hidden || !hits.length) return;
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); cur = (cur + (e.key === 'ArrowDown' ? 1 : hits.length - 1)) % hits.length; sug.querySelectorAll('[data-k]').forEach((d, k) => d.classList.toggle('on', k === cur)); }
+    else if (e.key === 'Enter') { e.preventDefault(); submitPick(form, hits[cur]); sug.hidden = true; }
+    else if (e.key === 'Escape') sug.hidden = true;
   });
+  sug.addEventListener('mousedown', e => { const d = e.target.closest('[data-k]'); if (d) { e.preventDefault(); submitPick(form, hits[+d.dataset.k]); sug.hidden = true; } });
+  inp.addEventListener('blur', () => setTimeout(() => { sug.hidden = true; }, 150));
 }
-
-function downloadMarkdown(filename, lines, resultDivId) {
-  const blob = new Blob([lines.join('\n')], {type: 'text/markdown'});
-  const url = URL.createObjectURL(blob);
-  document.getElementById(resultDivId).innerHTML =
-    `<div style="background: var(--sage-light); padding: 1rem; border-radius: var(--radius);">
-       Submission generated. <a href="${url}" download="${filename}">Download ${filename}</a>
-       and email it to <strong>compsocialreview@gmail.com</strong>.
-     </div>`;
-}
-
-function generateSubmissionPaper(e) {
-  e.preventDefault();
-  const fd = new FormData(e.target);
-  const f = {}; fd.forEach((v, k) => f[k] = v);
-  const ts = new Date().toISOString().slice(0, 10);
-  const safeCit = (f.citation || 'untitled').slice(0, 24).replace(/[^a-z0-9]/gi, '_');
-  const filename = `paper_submission_${ts}_${safeCit}.md`;
-  const L = [];
-  L.push(`# Paper submission: ${f.citation || ''}`);
-  L.push('');
-  L.push(`*Generated ${ts} via the living-review submission portal.*`);
-  L.push(`Submitter: ${f.submitter || ''} <${f.email}>`);
-  L.push('');
-  L.push('## Identification');
-  L.push(`- citation: ${f.citation || ''}`);
-  L.push(`- doi: ${f.doi || ''}`);
-  L.push(`- publication_type: ${f.publication_type || ''}`);
-  L.push('');
-  L.push('## Computational level');
-  L.push(`- study_focus: ${f.study_focus || ''}`);
-  L.push(`- task_description: ${f.task_description || ''}`);
-  L.push(`- source_type: ${f.source_type || ''}`);
-  L.push(`- target_type: ${f.target_type || ''}`);
-  L.push(`- source_content: ${f.source_content || ''}`);
-  L.push(`- target_content: ${f.target_content || ''}`);
-  L.push(`- method: ${f.method || ''}`);
-  L.push('');
-  L.push('## Algorithmic level');
-  L.push(`- winning_model: ${f.winning_model || ''}`);
-  L.push(`- model_family: ${f.model_family || ''}`);
-  L.push(`- model_params: ${f.model_params || ''}`);
-  L.push(`- model_code_url: ${f.model_code_url || ''}`);
-  L.push(`- task_code_url: ${f.task_code_url || ''}`);
-  L.push(`- model_notes: ${f.model_notes || ''}`);
-  L.push('');
-  L.push('## Quality');
-  L.push(`- sample_size: ${f.sample_size || ''}`);
-  L.push(`- preregistered: ${f.preregistered || ''}`);
-  if (f.notes) { L.push(''); L.push('## Notes'); L.push(f.notes); }
-  downloadMarkdown(filename, L, 'submit-result-paper');
-}
-
-function generateSubmissionCorrection(e) {
-  e.preventDefault();
-  const fd = new FormData(e.target);
-  const f = {}; fd.forEach((v, k) => f[k] = v);
-  const ts = new Date().toISOString().slice(0, 10);
-  const safeCit = (f.citation || 'paper').slice(0, 24).replace(/[^a-z0-9]/gi, '_');
-  const filename = `correction_${ts}_${safeCit}.md`;
-  const L = [];
-  L.push(`# Correction request: ${f.citation || ''}`);
-  L.push('');
-  L.push(`*Generated ${ts} via the living-review correction portal.*`);
-  L.push(`Submitter: ${f.submitter || ''} <${f.email}>`);
-  L.push(`Author of the paper? ${f.is_author || ''}`);
-  L.push('');
-  L.push('## Affected paper');
-  L.push(`- citation: ${f.citation || ''}`);
-  L.push(`- doi: ${f.doi || ''}`);
-  L.push('');
-  L.push('## Request');
-  L.push(`- type: ${f.request_type || ''}`);
-  L.push('');
-  L.push('## Fields affected');
-  L.push(f.fields_affected || '');
-  L.push('');
-  if (f.correct_content) {
-    L.push('## Correct content');
-    L.push(f.correct_content);
+function submitCompose() {
+  const form = document.getElementById('submit-pane-' + SUBMIT_PANE);
+  const val = n => { const el = form.querySelector(`[name="${n}"]`); return el ? (el.type === 'checkbox' ? (el.checked ? 'yes' : 'no') : el.value.trim()) : ''; };
+  let missing = [];
+  form.querySelectorAll('[required]').forEach(el => { const bad = !el.value.trim() || (el.type === 'email' && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value.trim())); el.classList.toggle('invalid', bad); if (bad) missing.push(el); });
+  if (missing.length) { missing[0].focus(); return null; }
+  let subject, fields;
+  if (SUBMIT_PANE === 'add') {
+    subject = '[Add paper] ' + val('DOI');
+    fields = [['DOI', val('DOI')], ['Title', val('Title')], ['Code or data', val('Code or data')], ['Author of the paper', val('Author of the paper')], ['Email', val('Email')]];
+  } else if (SUBMIT_PANE === 'correct') {
+    const cit = val('Citation') || form.querySelector('.sub-search input').value.trim();
+    subject = '[Correction] ' + cit;
+    fields = [['Paper', cit], ['DOI', val('DOI')], ['Page', val('Page')], ['Part', val('Part')], ['Should say', val('Should say')], ['Author of the paper', val('Author of the paper')], ['Email', val('Email')]];
+  } else {
+    const typed = form.querySelector('.sub-search input').value.trim();
+    const cit = val('Citation') || typed;
+    subject = '[Removal] ' + cit;
+    fields = [['Paper', cit], ['DOI', val('DOI') || (/^10\./.test(typed) ? typed : '')], ['Page', val('Page')], ['Reason', val('Reason')], ['Author of the paper', val('Author of the paper')], ['Email', val('Email')]];
   }
-  downloadMarkdown(filename, L, 'submit-result-correction');
+  const text = fields.filter(f => f[1]).map(f => f[0] + ': ' + f[1]).join('\n');
+  return { subject, fields, text };
 }
+function submitMailto(m) {
+  const build = body => 'mailto:' + SUBMIT_TO + '?subject=' + encodeURIComponent(m.subject) + '&body=' + encodeURIComponent(body);
+  let url = build(m.text), cut = false;
+  // keep the link under about 1800 characters; the longest field is shortened, and Copy text keeps the full message
+  const long = m.fields.reduce((a, f) => (f[1].length > (a ? a[1].length : 0) ? f : a), null);
+  if (url.length > 1800 && long) {
+    let v = long[1];
+    while (url.length > 1800 && v.length > 40) {
+      v = v.slice(0, Math.floor(v.length * 0.85));
+      url = build(m.fields.filter(f => f[1]).map(f => f[0] + ': ' + (f === long ? v + ' [shortened; the full text was copied]' : f[1])).join('\n'));
+    }
+    cut = true;
+  }
+  return { url, cut };
+}
+function submitCopy(text) {
+  const done = ok => { const st = document.getElementById('sub-status'); if (st) st.textContent = ok ? 'Text copied. Send it to ' + SUBMIT_TO + '.' : 'Copying failed; select the text in the form instead.'; };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(() => done(true), () => done(false));
+  else { const t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (e) {} t.remove(); done(ok); }
+}
+(function () {
+  document.querySelectorAll('.submit-tab').forEach(t => {
+    t.addEventListener('click', () => { switchSubmitPane(t.dataset.pane); pushViewState({ page: 'submit', sub: t.dataset.pane === 'add' ? '' : t.dataset.pane, slug: '' }); });
+    t.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); t.click(); } });
+  });
+  ['submit-pane-correct', 'submit-pane-remove'].forEach(id => { const f = document.getElementById(id); if (f) submitWireSearch(f); });
+  const send = document.getElementById('sub-send'), copy = document.getElementById('sub-copy');
+  if (send) send.addEventListener('click', () => {
+    const m = submitCompose(); if (!m) return;
+    const r = submitMailto(m);
+    if (r.cut) submitCopy('Subject: ' + m.subject + '\n\n' + m.text);
+    window.location.href = r.url;
+  });
+  if (copy) copy.addEventListener('click', () => { const m = submitCompose(); if (m) submitCopy('To: ' + SUBMIT_TO + '\nSubject: ' + m.subject + '\n\n' + m.text); });
+})();
+// open Submit with one form selected and, for #submit/correct/<slug>, that paper filled in
+function openSubmit(sub, slug) {
+  switchSubmitPane(sub || 'add');
+  if (slug && (sub === 'correct' || sub === 'remove')) {
+    const pick = () => {
+      if (typeof STUDIES === 'undefined' || !STUDIES.length) { setTimeout(pick, 250); return; }
+      const p = submitPapers().find(x => x.slug === slug) || submitPapers().find(x => x.pid === slug);
+      if (p) submitPick(document.getElementById('submit-pane-' + sub), p);
+    };
+    pick();
+  }
+}
+// SUBMITEND
 
 
 
@@ -6213,6 +6156,7 @@ document.addEventListener('click', e => {
 (function () {
   function route() {
     var v = parseViewHash(location.hash);
+    if (v.page === 'submit') { if (viewHash(v) !== viewHash(VIEW_STATE)) applyViewState(v); return; }
     if (v.page !== 'paper') return;
     if (VIEW_STATE.page === 'paper' && VIEW_STATE.slug === v.slug && PAPER_PAGE_CUR) return;
     applyViewState(v);
@@ -7421,7 +7365,7 @@ function paperCard(p) {
       ${task ? `<div class="pc-row"><span class="pc-lab">Task</span>${pcMathHtml(task)}</div>` : ''}
       ${wm ? `<div class="pc-row"><span class="pc-lab">Model</span>${studyNote}${pcMathHtml(wm)}${eq}</div>` : ''}
       ${loop ? `<div class="pc-loop"><span class="pc-lab">Agent loop, Y = f(X; θ)</span> ${loop}</div>` : ''}
-      ${more ? `<div class="pc-more">${more}</div>` : ''}
+      <div class="pc-more">${more}${slug ? `<a class="pc-fix" href="#submit/correct/${slug}">Suggest a correction</a>` : ''}</div>
     </div>
   `;
 }
@@ -7558,7 +7502,7 @@ function openPaperPage(id) {
     .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
     .then(md => {
       if (PAPER_PAGE_CUR !== slug) return;
-      host.innerHTML = renderPaperMarkdown(md);
+      host.innerHTML = `<p class="paper-fix"><a href="#submit/correct/${slug}">Suggest a correction</a></p>` + renderPaperMarkdown(md);
       host.dataset.slug = slug;
       // links between the studies of one paper point at sibling .md files; inside the site they are routes
       host.querySelectorAll('a[href]').forEach(a => {
