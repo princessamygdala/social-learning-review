@@ -6,32 +6,36 @@
  select{font:13px inherit;padding:3px 6px;border:1px solid #cbc3b3;border-radius:6px;background:white}
  label{color:#6b655c;font-size:12px}
  #brain{width:100vw;height:calc(100vh - 44px)}
+ #more{position:relative}
+ #more>summary{cursor:pointer;color:#2C5F3F;font-size:12px;list-style:none;padding:3px 8px;border:1px solid #cbc3b3;border-radius:6px;background:white}
+ #more>summary::-webkit-details-marker{display:none}
+ #more>summary::after{content:' \25BE';color:#6b655c}
+ #morebox{position:absolute;top:calc(100% + 4px);right:0;z-index:20;background:white;border:1px solid #cbc3b3;border-radius:8px;
+  box-shadow:0 6px 18px rgba(0,0,0,.12);padding:8px 10px;display:grid;grid-template-columns:auto 1fr;gap:6px 8px;align-items:center;min-width:400px}
+ #morebox label{white-space:nowrap}
+ #morebox select{max-width:300px}
  #legend{font-size:11px;color:#6b655c;margin-left:auto}
  #banner{position:fixed;top:0;left:0;right:0;text-align:center;font:12px monospace;padding:5px;z-index:99;opacity:0;transition:opacity .2s}
 </style></head><body>
 <div id="bar">
- <label>Color by</label>
+ <label for="colorby">Color by</label>
  <select id="colorby"><option value="model">learning-algorithm class</option><option value="mbmf">model-based / model-free</option><option value="domain">topic (broad)</option>
   <option value="subtopic">topic (mid)</option><option value="region">brain region</option><option value="neuralspec">neural specificity</option></select>
- <select id="filterval"></select>
- <label>Keywords</label>
- <select id="keyword"><option value="__all__">all</option></select>
- <label>Analysis</label>
+ <label for="analysis">Analysis</label>
  <select id="analysis"><option value="__all__">all</option><option value="whole-brain">whole-brain</option><option value="ROI">ROI</option><option value="both (ROI + whole-brain)">both</option></select>
- <label>Weighting</label>
- <select id="viewmode"><option value="studies" selected>study count (one dot per study x region)</option><option value="peaks">peak count (every peak)</option></select>
- <label>Brain</label>
- <select id="outline"><option value="rings">glass outline (clickable)</option><option value="solid">solid surface (not clickable)</option><option value="off">none</option></select>
- <label>PE</label>
- <select id="pe"><option value="all">all</option><option value="self">self PE</option><option value="social">social / other PE</option><option value="both">both self &amp; social</option><option value="anype">any PE</option></select>
- <label>Contrast</label>
+ <label for="con">Contrast</label>
  <select id="con"><option value="all">all</option><option value="prediction error">prediction error</option><option value="value/expected">value / expected value</option><option value="outcome/feedback">outcome / feedback</option><option value="self vs other">self vs other</option><option value="social vs nonsocial">social vs non-social</option><option value="mentalizing/belief">mentalizing / belief</option><option value="observation/vicarious">observation / vicarious</option><option value="choice/action">choice / action</option></select>
- <label>Comparison</label>
- <select id="cclass"><option value="all">all</option><option value="social vs non-social">social vs non-social</option><option value="social regressor only">social regressor only</option><option value="non-social regressor only">non-social regressor only</option><option value="condition contrast, both social">condition contrast, both social</option><option value="task vs baseline">task vs baseline</option><option value="other">other</option><option value="__uncoded__">not coded</option></select>
- <label>Copied coordinates</label>
- <select id="copied"><option value="hide" selected>hide</option><option value="show">show</option></select>
- <label>match</label>
- <select id="pescope"><option value="study">study reported it</option><option value="coordinate">this coordinate</option></select>
+ <details id="more"><summary>More options</summary>
+  <div id="morebox">
+   <label for="filterval">Show only</label><select id="filterval"></select>
+   <label for="pe">PE</label><select id="pe"><option value="all">all</option><option value="self">self PE</option><option value="social">social / other PE</option><option value="both">both self &amp; social</option><option value="anype">any PE</option></select>
+   <label for="cclass">Comparison</label><select id="cclass"><option value="all">all</option><option value="social vs non-social">social vs non-social</option><option value="social regressor only">social regressor only</option><option value="non-social regressor only">non-social regressor only</option><option value="condition contrast, both social">condition contrast, both social</option><option value="task vs baseline">task vs baseline</option><option value="other">other</option><option value="__uncoded__">not coded</option></select>
+   <label for="keyword">Keywords</label><select id="keyword"><option value="__all__">all</option></select>
+   <label for="viewmode">Weighting</label><select id="viewmode"><option value="studies" selected>study count (one dot per study x region)</option><option value="peaks">peak count (every peak)</option></select>
+  </div>
+ </details>
+ <!-- removed from the bar 2026-12-14; their defaults are kept so the filters behave as before -->
+ <input type="hidden" id="outline" value="rings"><input type="hidden" id="copied" value="hide"><input type="hidden" id="pescope" value="study">
  <span id="legend"></span>
 </div>
 <div id="brain"></div><div id="banner"></div>
@@ -136,13 +140,16 @@ function fillKeywordFilter(){var s={};POINTS.forEach(p=>{(p.kw||[]).forEach(k=>{
  var keep=Object.entries(s).map(e=>[e[0],Object.keys(e[1]).length]).filter(e=>e[1]>=2).sort((a,b)=>b[1]-a[1]);
  document.getElementById('keyword').innerHTML='<option value="__all__">all</option>'+keep.map(e=>'<option value="'+e[0].replace(/"/g,'&quot;')+'">'+e[0]+' ('+e[1]+')</option>').join('');}
 function fillFilter(){var by=document.getElementById('colorby').value,sel=document.getElementById('filterval');
+ var cs=document.getElementById('colorby');var lab=document.querySelector('label[for="filterval"]');if(lab)lab.textContent='Show only ('+cs.options[cs.selectedIndex].text+')';
  var cur=sel.value;sel.innerHTML='<option value="__all__">all ('+POINTS.length+')</option>'+
   values(by).map(e=>'<option value="'+e[0].replace(/"/g,'&quot;')+'">'+e[0]+' ('+e[1]+')</option>').join('');
  if([...sel.options].some(o=>o.value===cur))sel.value=cur;}
 document.getElementById('colorby').addEventListener('change',()=>{fillFilter();draw();});
 ['filterval','viewmode','analysis','outline','pe','con','pescope','keyword','cclass','copied'].forEach(function(id){document.getElementById(id).addEventListener('change',draw);});
-fillFilter();fillKeywordFilter();draw();
-window.addEventListener('message',e=>{if(e.data&&e.data.type==='brainResize'){try{Plotly.Plots.resize('brain');}catch(err){}return;}
+function fitBrain(){var h=window.innerHeight-document.getElementById('bar').offsetHeight;document.getElementById('brain').style.height=Math.max(200,h)+'px';try{Plotly.Plots.resize('brain');}catch(e){}}
+window.addEventListener('resize',fitBrain);
+fitBrain();fillFilter();fillKeywordFilter();draw();setTimeout(fitBrain,50);
+window.addEventListener('message',e=>{if(e.data&&e.data.type==='brainResize'){fitBrain();return;}
  if(e.data&&e.data.type==='brainSelect'){
  RSEL=null;if(e.data.regions&&e.data.regions.length){RSEL={};e.data.regions.forEach(function(r){RSEL[r]=1;});}
  ALLOW=null;if(e.data.sids){ALLOW={};e.data.sids.forEach(function(x){ALLOW[x]=1;});}
