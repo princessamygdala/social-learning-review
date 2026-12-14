@@ -428,6 +428,7 @@ footer { padding: 2rem; text-align: center; color: var(--text-muted); font-size:
 @keyframes fadein { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 
 .nav-dropdown:hover .nav-submenu { display: flex !important; }
+.nav-submenu .nav-sub2:hover { border-bottom: 2px solid var(--amber) !important; padding-bottom: calc(0.3rem - 2px) !important; }
 .nav-submenu .nav-sub:hover { border-bottom: 2px solid var(--amber) !important; padding-bottom: calc(0.3rem - 2px) !important; }
 
 .sandbox-section { background: white; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 0.8rem 1.2rem; margin-bottom: 0.7rem; }
@@ -687,13 +688,48 @@ circle[data-cs]:hover, rect[data-cs]:hover { stroke: var(--deep-green); stroke-w
 .paper-md .katex-display, .paper-md .md-math { overflow-x: auto; overflow-y: hidden; }
 .paper-md img { max-width: 100%; border: 1px solid var(--border); border-radius: 6px; background: white; }
 .paper-md hr { border: none; border-top: 1px solid var(--border); margin: 1.6rem 0 0.8rem; }
+
+/* Papers result rows, summary-card modal, page-local filter panels, brain region selector (2026-12-14) */
+.prow { background: white; border: 1px solid var(--border); border-radius: var(--radius); padding: 0.5rem 0.8rem; margin: 0 0 0.4rem; cursor: pointer; }
+.prow:hover { border-color: var(--sage); background: #fffefa; }
+.prow .prow-head { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; font-size: 0.86rem; }
+.prow .prow-cit { font-weight: 700; color: var(--deep-green); }
+.prow .prow-year { color: var(--text-muted); }
+.prow .prow-n { color: var(--text-muted); font-size: 0.8rem; }
+.prow .prow-title { font-size: 0.95rem; color: #2b2b2b; margin: 0.1rem 0 0.05rem; line-height: 1.35; }
+.prow .prow-line { font-size: 0.84rem; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#scard-modal { position: fixed; inset: 0; background: rgba(45,42,38,0.5); z-index: 3000; display: none; align-items: flex-start; justify-content: center; overflow-y: auto; padding: 4.5rem 1rem 3rem; }
+#scard-modal.open { display: flex; }
+#scard-modal .scard-box { background: var(--cream); border-radius: var(--radius-lg); max-width: 860px; width: 100%; box-shadow: 0 8px 40px rgba(0,0,0,0.25); position: relative; padding: 0.4rem; }
+#scard-modal .scard-box .card { margin: 0; }
+#scard-modal .scard-close { position: absolute; top: -14px; right: -14px; background: var(--deep-green); color: white; border: 0; font-size: 1.1rem; width: 30px; height: 30px; border-radius: 50%; cursor: pointer; line-height: 1; box-shadow: 0 2px 6px rgba(0,0,0,0.2); }
+.sf-pill .sf-n { color: var(--text-muted); font-size: 0.78em; margin-left: 0.15rem; }
+.sf-pill.active .sf-n { color: inherit; opacity: 0.8; }
+#page-maps { max-width: 1340px; }
+.map-layout { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 1.2rem; align-items: start; }
+@media (max-width: 900px) { .map-layout { grid-template-columns: 1fr; } }
+.rsel { background: white; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 0.6rem 0.8rem; margin-bottom: 0.6rem; }
+.rsel-row { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; }
+.rsel-search { position: relative; flex: 1; min-width: 220px; }
+.rsel-search input { width: 100%; box-sizing: border-box; padding: 0.4rem 0.6rem; border: 1px solid var(--border); border-radius: var(--radius); font: inherit; font-size: 0.92rem; }
+.rsel-sugg { position: absolute; left: 0; right: 0; top: 100%; background: white; border: 1px solid var(--border); border-radius: 0 0 var(--radius) var(--radius); z-index: 20; box-shadow: 0 4px 12px rgba(0,0,0,0.12); max-height: 260px; overflow-y: auto; }
+.rsel-sugg div { padding: 0.35rem 0.6rem; cursor: pointer; font-size: 0.9rem; }
+.rsel-sugg div:hover, .rsel-sugg div.on { background: var(--sage-light); }
+.rsel-sugg .rs-full { color: var(--text-muted); font-size: 0.82rem; margin-left: 0.35rem; }
+.rchip { display: inline-flex; align-items: center; gap: 0.3rem; background: var(--deep-green); color: white; border-radius: 99px; padding: 0.15rem 0.35rem 0.15rem 0.65rem; font-size: 0.85rem; }
+.rchip button { background: rgba(255,255,255,0.2); border: 0; color: white; border-radius: 50%; width: 18px; height: 18px; line-height: 1; cursor: pointer; font-size: 0.8rem; padding: 0; }
+.rtop { font-size: 0.84rem; cursor: pointer; }
+.rtop.active { background: var(--deep-green); color: white; border-color: var(--deep-green); }
+.rsel-lab { font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--teal-dark); margin-right: 0.3rem; }
+details.notes-fold { margin: 0.8rem 0; background: white; border: 1px solid var(--border); border-radius: var(--radius); padding: 0.2rem 0.9rem; }
+details.notes-fold > summary { cursor: pointer; font-weight: 600; color: var(--deep-green); padding: 0.4rem 0; }
+details.notes-fold[open] > summary { border-bottom: 1px solid var(--border); margin-bottom: 0.5rem; }
 </style>
 </head>
 <body>
 
 <nav class="topnav">
   <a href="#" data-page="home" class="brand" style="color:white;border-bottom:none;">⌂ Home</a>
-  <a href="#" data-page="framework">What is social learning?</a>
   <a href="#" data-page="papers">Papers</a>
   <span class="nav-dropdown" style="position: relative; display: inline-block;">
     <a href="#" data-page="maps" class="maps-trigger">Study maps ▾</a>
@@ -708,7 +744,16 @@ circle[data-cs]:hover, rect[data-cs]:hover { stroke: var(--deep-green); stroke-w
     </span>
   </span>
   <a href="#" data-page="submit">Submit</a>
-  <a href="#" data-page="about">About</a>
+  <span class="nav-dropdown" style="position: relative; display: inline-block;">
+    <a href="#" data-page="about" class="maps-trigger">About ▾</a>
+    <span class="nav-submenu" style="position: absolute; top: 100%; left: 0; background: var(--deep-green-dark); padding: 0.4rem 0.6rem; border-radius: 0 0 var(--radius) var(--radius); display: none; flex-direction: column; min-width: 230px; z-index: 50; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+      <a href="#" class="nav-sub2" data-page="about" style="padding: 0.3rem 0.4rem; color: white; border-bottom: 0;">About the review</a>
+      <a href="#" class="nav-sub2" data-page="walkthrough" style="padding: 0.3rem 0.4rem; color: white; border-bottom: 0;">Walkthrough</a>
+      <a href="#" class="nav-sub2" data-page="film" style="padding: 0.3rem 0.4rem; color: white; border-bottom: 0;">Video</a>
+      <a href="#" class="nav-sub2" data-page="vocabulary" style="padding: 0.3rem 0.4rem; color: white; border-bottom: 0;">Source, Target and Setting Vocabulary</a>
+      <a href="#" class="nav-sub2" data-page="resources" style="padding: 0.3rem 0.4rem; color: white; border-bottom: 0;">Resources</a>
+    </span>
+  </span>
   <a href="#" id="nav-search" title="Search the site" aria-label="Search the site" style="display:inline-flex;align-items:center;border-bottom:none;">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
   </a>
@@ -726,11 +771,12 @@ circle[data-cs]:hover, rect[data-cs]:hover { stroke: var(--deep-green); stroke-w
   <div class="hero-net-scrim"></div>
   <div class="inner">
     <h1>Computational Models of Social Learning: <span style="color: var(--text-muted); font-weight: 400;">A Living Repository</span></h1>
-    <p class="prose hero-sub">Browse studies, visualize the study space, or submit your own research.</p>
+    <p class="prose hero-sub">Studies that fit computational models to human learning in social settings, coded at three levels of analysis.</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="#" data-page="papers">Start browsing</a>
-      <a class="btn btn-secondary" href="#" data-page="maps">Interactive visualizations</a>
-      <a class="hero-plain" href="#" data-page="submit">Submit your paper &rarr;</a>
+      <a class="btn btn-primary" href="#" data-page="papers">Papers</a>
+      <a class="btn btn-secondary" href="#" data-page="maps">Study maps</a>
+      <a class="btn btn-secondary" href="#" data-page="walkthrough">Walkthrough</a>
+      <a class="hero-plain" href="#" data-page="submit">Submit a paper &rarr;</a>
     </div>
   </div>
   <div class="hero-numline">
@@ -745,26 +791,10 @@ circle[data-cs]:hover, rect[data-cs]:hover { stroke: var(--deep-green); stroke-w
 
 
 <!-- ================= FRAMEWORK ================= -->
-<section class="page" id="page-framework">
-<h1>What is social learning?</h1>
+<section class="page" id="page-vocabulary">
+<h1>Source, Target and Setting Vocabulary</h1>
 <div class="prose">
-<p class="prose" style="font-size: 1.02rem; color: var(--text);">
-People learn <strong>from</strong> others, <strong>about</strong> others, and
-<strong>in the presence of</strong> others. This review organizes that capacity
-by David Marr's <strong>three levels of analysis</strong> (computational,
-algorithmic, and implementation) and by a shared vocabulary of
-<strong>source, target, and setting</strong>. The walk-through below shows how an
-individual learner becomes a social one, and the section after it defines the vocabulary.
-</p>
 
-<h3>A walk-through</h3>
-<div class="figure-wrap" style="padding: 0; overflow: hidden;">
-  <iframe src="walkthrough_v3_2026-09-22.html"
-          style="width: 100%; height: 700px; border: 0; display: block;"
-          title="Walk-through of social learning"></iframe>
-</div>
-
-<h3>Source, target, setting: the vocabulary</h3>
 <p>
 The <strong>source</strong> is who or what we learn <em>from</em>, the
 <strong>target</strong> who or what we learn <em>about</em>, and the
@@ -974,11 +1004,9 @@ source, the target, or the setting.
      padding: 0.6rem 0.9rem; background: var(--cream-dark); border-left: 4px solid var(--deep-green);
      border-radius: 4px; font-size: 0.92rem;">
   <div id="fw-examples-default" style="color: var(--text-muted); font-style: italic;">
-    Hover any chip in the figure (a type or a content option) to see examples, and
-    click it to select it: the studies that match your selection are listed below.
-    The little agent in the middle stands for the learner: information flows in
-    from the source, the agent updates internally (thought bubble above the head),
-    and the agent's representation about the target is what gets refined.
+    Hover a chip for examples, and select chips to list the matching studies below.
+    The agent in the center is the learner: input arrives from the source, the agent
+    updates its representation, and that representation concerns the target.
   </div>
   <div id="fw-examples-content" style="display: none;">
     <div style="font-size: 0.78rem; color: var(--text-muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;" id="fw-examples-label"></div>
@@ -1184,6 +1212,15 @@ parameters needed for cross-study synthesis.
 </div>
 </section>
 
+<!-- ================= WALKTHROUGH ================= -->
+<section class="page" id="page-walkthrough">
+<h1>Walkthrough</h1>
+<p class="prose" style="color: var(--text-muted);">Six steps from learning alone to learning about groups, each placed by the players involved and the computation the learner performs, with one example study per step.</p>
+<div class="figure-wrap" style="padding: 0; overflow: hidden;">
+  <iframe src="walkthrough_v4.html" style="width: 100%; height: 700px; border: 0; display: block;" title="Walkthrough of social learning"></iframe>
+</div>
+</section>
+
 <!-- ================= HIDDEN PAGES (reachable by URL hash, not linked from the nav) ================= -->
 <section class="page" id="page-why">
 <h1>Why this review, and what is in it</h1>
@@ -1211,8 +1248,75 @@ learns <strong>from, about, and in</strong>.
 </p>
 
 </div>
-<p><a href="#" data-page="framework">What is social learning?</a></p>
+<p><a href="#" data-page="vocabulary">Source, Target and Setting Vocabulary</a></p>
 </div>
+</section>
+
+<section class="page" id="page-toolbox">
+<!-- TOOLBOX:start (plan Module 4, 2026-09-22; source: scripts/site_fragments/toolbox.html, embedded by scripts/build_toolbox_data.py --apply) -->
+<h1 id="toolbox">Design toolbox</h1>
+<p class="prose" style="color:var(--text-muted);">
+Describe a planned study on the axes the site codes. The toolbox reports how many included studies already have that
+design and which, the nearest designs when the exact cell is thin, the recommendations from the review literature that
+apply to the design (each with the reviews that make the argument, quoted), and a first estimate of whether a social
+parameter is recoverable at the planned trial count for a delta-rule learner in a two-option task. Leave a field at
+<em>any</em> to ignore it.
+</p>
+<div id="tb-form" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:0.6rem 0.9rem;margin:0.6rem 0 0.8rem;"></div>
+<div style="display:flex;gap:0.6rem;flex-wrap:wrap;align-items:center;margin-bottom:0.8rem;">
+  <button id="tb-reset" class="btn btn-secondary" style="padding:0.35rem 0.8rem;">Reset</button>
+  <button id="tb-example" class="btn btn-secondary" style="padding:0.35rem 0.8rem;">Load an example design</button>
+  <span id="tb-summary" style="font-size:0.88rem;color:var(--text-muted);"></span>
+</div>
+
+<div class="card" style="padding:0.9rem 1rem;margin-bottom:0.8rem;">
+  <h3 style="margin:0 0 0.4rem;">(a) Studies with this design</h3>
+  <div id="tb-exact"></div>
+</div>
+<div class="card" style="padding:0.9rem 1rem;margin-bottom:0.8rem;">
+  <h3 style="margin:0 0 0.4rem;">(b) Nearest designs</h3>
+  <div id="tb-near"></div>
+</div>
+<div class="card" style="padding:0.9rem 1rem;margin-bottom:0.8rem;">
+  <h3 style="margin:0 0 0.4rem;">(c) What the reviews recommend for this design</h3>
+  <p style="font-size:0.86rem;color:var(--text-muted);margin:0 0 0.5rem;">
+    Each recommendation lists the reviews that argue for it, quoted from their full text (positions Q6, Q7 and Q9 and
+    the required-component coding of the meta-review). The coverage line says how much of the matching study space
+    already does it, where the site codes that property.
+  </p>
+  <div id="tb-recs"></div>
+</div>
+<div class="card" style="padding:0.9rem 1rem;margin-bottom:0.8rem;">
+  <h3 style="margin:0 0 0.4rem;">(d) Is the social parameter recoverable at this trial count?</h3>
+  <p style="font-size:0.86rem;color:var(--text-muted);margin:0 0 0.5rem;">
+    A two-option task with the contingency schedule chosen above. Each simulated participant is a delta-rule learner
+    with random true parameters; a social cue (another agent's recommended option) is shown on every trial when the
+    design has an observational, advice, instructed or evaluative channel. Parameters are recovered by maximum
+    likelihood on a grid and compared with the true values. This is a first check, not a substitute for a recovery
+    study on the actual task.
+  </p>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:0.5rem 0.9rem;align-items:end;">
+    <label style="font-size:0.88rem;">Trials per participant<br><input id="tb-sim-trials" type="number" min="20" max="1000" step="10" value="120" style="width:100%;padding:0.3rem;"></label>
+    <label style="font-size:0.88rem;">Simulated participants<br><input id="tb-sim-n" type="number" min="10" max="200" step="10" value="40" style="width:100%;padding:0.3rem;"></label>
+    <label style="font-size:0.88rem;">Where the social term enters<br>
+      <select id="tb-sim-model" style="width:100%;padding:0.3rem;">
+        <option value="bonus">choice bonus for the cued option (&omega;)</option>
+        <option value="lr">separate learning rate for the cue (&alpha;<sub>social</sub>)</option>
+        <option value="weight">integration weight own vs social value (w)</option>
+      </select></label>
+    <label style="font-size:0.88rem;">Cue reliability (P(cue = better option))<br><input id="tb-sim-q" type="number" min="0.5" max="1" step="0.05" value="0.75" style="width:100%;padding:0.3rem;"></label>
+    <label style="font-size:0.88rem;">Reward probability of the better option<br><input id="tb-sim-p" type="number" min="0.55" max="0.95" step="0.05" value="0.75" style="width:100%;padding:0.3rem;"></label>
+    <div><button id="tb-sim-run" class="btn btn-primary" style="padding:0.4rem 0.9rem;">Run simulation</button></div>
+  </div>
+  <div id="tb-sim-out" style="margin-top:0.7rem;"></div>
+  <p style="font-size:0.84rem;color:var(--text-muted);margin:0.7rem 0 0;">
+    For a recovery study on a richer task, or an online task built on a reinforcement-learning environment, see
+    <a href="https://github.com/KempnerInstitute/nicewebrl" target="_blank" rel="noopener">NiceWebRL</a>
+    (a Python library for browser experiments on RL environments) and the ten rules of Wilson and Collins (2019), which
+    the Papers tab codes per study.
+  </p>
+</div>
+<!-- TOOLBOX:end -->
 </section>
 
 <section class="page" id="page-marr">
@@ -1274,7 +1378,7 @@ timeline, and topic maps.
 </section>
 
 <section class="page" id="page-film">
-<h1>A day in the social world: the vocabulary in one learner's day</h1>
+<h1>Video</h1>
 <!-- ===== film + story, appended to the bottom of the framework page ===== -->
 <style>
 #fw-story{max-width:860px;margin:2.4rem auto 0;}
@@ -1293,21 +1397,14 @@ timeline, and topic maps.
 <div id="fw-story">
   
 <p class="prose" style="color:var(--text-muted);">
-A short animated film: one learner goes through an ordinary day, from home and school to work, friends,
-the city, mental health, and back home, and at each place the social-learning findings play out as the
-studies report them. Every scene is grounded in papers from this review. Press play, and turn on narration
-for the voiceover.
+An animated film of one learner's day, from home and school to work, friends and the city. Each scene is based on studies in the review.
 </p>
 <div class="figure-wrap" style="padding:0;overflow:hidden;">
   <iframe src="social_world_film.html" loading="lazy" style="width:100%;height:740px;border:0;display:block;" title="A day in the social world (animated film)"></iframe>
 </div>
-<p class="prose" style="color: var(--text-muted);">
-The path explorer (pick any source, content, target and setting and see the matching studies) is under
-<a href="#" onclick="showPage('maps');setTimeout(()=>switchMapsTab('network'),60);return false;">Study maps → Study topic maps</a>.
-</p>
-<details class="fw-fold" id="story-fold"><summary>The story of a social learner <span class="fw-fold-n">one learner, one question per section, built from the studies</span></summary>
+<details class="fw-fold" id="story-fold"><summary>Scenes and their studies <span class="fw-fold-n">the studies behind each scene of the film</span></summary>
 
-  <p class="prose">A scroll-driven read of the same day: each scene lists the most-cited papers that studied that step. Click a citation to open the paper.</p>
+  <p class="prose">Each scene lists the most-cited studies of that step. Click a citation to open the paper.</p>
   <div id="story-scenes"></div>
 
 
@@ -1439,7 +1536,7 @@ The path explorer (pick any source, content, target and setting and see the matc
       </select>
     </label>
 </div>
-<p class="pm-intro">One card per paper. The filters on the left narrow the list; the search covers the fields chosen under <em>Search in</em>.</p>
+<p class="pm-intro">One row per paper. Select a row for its summary.</p>
 <div class="filter-row" id="filter-row-active" style="display:none;">
     <label>Active filters:</label>
     <span id="active-filters"></span>
@@ -1475,7 +1572,7 @@ Review and perspective papers about the field, one line each: the question the p
 <section class="page" id="page-maps">
 <h1>Study maps</h1>
 <p class="prose" style="color: var(--text-muted);">
-Interactive views of the study space. Pick a sub-tab below.
+The included studies summarized by topic, brain region, period, paradigm and model.
 </p>
 <div class="filter-bar" style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:1rem;">
   <span class="pill maps-tab active" data-mtab="network">Study topic maps</span>
@@ -1507,39 +1604,14 @@ Interactive views of the study space. Pick a sub-tab below.
 <figcaption class="prose" style="font-size:0.88rem;color:var(--text-muted);margin-top:0.4rem;"><i>Note.</i> Rows group what changed: the learner's own preferences, choices, self-view, feelings and confidence; beliefs about individuals; beliefs about groups; behavior toward others; and group-level patterns. Columns show where the change was measured. Each cell gives the number of studies, and a study can appear in several cells. The last column counts studies that tested whether the change lasted. Changes were coded from the extracted results of the 698 included studies. An independent recode of 50 studies agreed on 88 to 100 percent of studies per code.</figcaption></figure>
 </div>
 <div class="maps-pane" id="maps-pane-network">
-<h2 style="margin-top: 0;">Full-Text Term Map</h2>
-<div class="howto"><b>How to read this.</b> Each circle is a term from the papers' full texts, sized by the number
-of studies that use it. Lines join terms that tend to occur in the same studies.
-Type one or more terms, separated by commas, to see them with the terms that most often occur alongside them.
-Click a term to list its studies in the Papers tab.</div>
-<div style="display:flex; gap:0.6rem; flex-wrap:wrap; align-items:center; margin:0.6rem 0;">
-  <input id="ft-input" type="text" placeholder="e.g. prediction error, theory of mind" autocomplete="off"
-         style="flex:1; min-width:260px; padding:0.45rem 0.6rem; border:1px solid var(--border); border-radius:var(--radius);">
-  <button id="ft-go" class="pill" style="cursor:pointer;">Show</button>
-  <button id="ft-reset" class="pill" style="cursor:pointer;">Default terms</button>
-  <button id="ft-reset2" class="pill" style="cursor:pointer;" title="The leading word and phrase of each of 14 topics that a topic model found in the full texts">Default terms 2 (from the texts)</button>
-  <label style="font-size:0.9rem; color:var(--text-muted);"><input type="checkbox" id="ft-disc"> Include discussion sections</label>
-</div>
-<div id="ft-suggest" style="font-size:0.85rem; color:var(--text-muted); min-height:1.2em;"></div>
-<div id="ft-status" style="font-size:0.9rem; margin:0.3rem 0;"></div>
-<div style="background:white; border:1px solid var(--border); border-radius:var(--radius-lg); position:relative; margin-bottom:0.6rem;">
-  <svg id="ft-svg" style="width:100%; height:560px; display:block;"></svg>
-  <div id="ft-tip" style="position:absolute; pointer-events:none; opacity:0; background:rgba(45,42,38,0.95); color:white; padding:0.4rem 0.6rem; border-radius:var(--radius); font-size:0.82rem; max-width:300px;"></div>
-</div>
-<p class="prose" style="color:var(--text-muted); font-size:0.85rem; margin-bottom:2rem;">Terms were counted in the
-abstract, methods, results and supplement of <span id="ft-npapers"></span> papers (<span id="ft-nstudies"></span> studies
-with a readable full text). Introductions and reference lists are left out. Common English words are removed, a term
-has to appear in at least three papers, and terms used in more than half of the papers are not used to draw lines.
-Studies from one paper share its text.</p>
-<h2>Study Frequency Map</h2>
-<div class="howto"><b>How to read this.</b> Each dot is a study, placed by similarity on the
-chosen attribute, with no underlying measurement. Only cluster membership is meaningful, distance is
-not. A study with several values sits where their combination puts it.</div>
-<p class="prose">
-Each dot is one study (n=<span id="net-n-total"></span>), clustered by the attribute you pick below.
-Hover a dot for citation, topic, and source &rarr; target. Drag to rearrange. Click a study
-to filter the Papers tab to it.
-</p>
+<div class="map-layout">
+<aside class="pm-side" id="net-side" data-sf-scope="net" aria-label="Filters for the network views"></aside>
+<div class="pm-main">
+<h2 style="margin-top:0;">Study Frequency Map</h2>
+<div class="howto"><b>How to read this.</b> Each dot is one of <span id="net-n-total"></span> studies, clustered by the
+selected attribute. Only cluster membership carries information; distance does not. A study with several values sits
+where their combination puts it. Selecting a dot opens the study's summary.</div>
+
 
 <div class="filter-bar" style="display: flex; flex-wrap: wrap; gap: 0.7rem; align-items: center;">
   <label style="font-size: 0.9rem; color: var(--text-muted);">Cluster &amp; color by:</label>
@@ -1619,7 +1691,241 @@ to filter the Papers tab to it.
 
 
 
+
+<div id="maps-pane-atlas"><h2 style="margin-top: 2.4rem;">Study Network Map</h2>
+<p class="prose" style="color: var(--text-muted);">
+Studies linked to the three studies with which they share the most tags in the dimension under <strong>Link by</strong>. Brain region links studies with a peak in the same canonical region.
+</p>
+<div class="filter-bar" style="display:flex;flex-wrap:wrap;gap:0.6rem;align-items:center;margin:0.4rem 0 0.6rem;">
+  <label>Link by:
+    <select id="atlas-link" style="padding:0.35rem 0.5rem;">
+      <option value="sps">Social parameter slot</option>
+      <option value="rf">Value class (Ruff &amp; Fehr)</option>
+      <option value="topic">Topic</option>
+      <option value="pop">Population</option>
+      <option value="mod">Modality</option>
+      <option value="model">Model</option>
+      <option value="domain">Domain</option>
+      <option value="region">Brain region</option>
+      <option value="keywords">Keywords (author-supplied)</option>
+      <option value="any">Any shared tag</option>
+      <option value="citations">Citations (who cites whom)</option>
+    </select>
+  </label>
+  <label>Color by:
+    <select id="atlas-color" style="padding:0.35rem 0.5rem;">
+      <option value="sps">Social parameter slot</option>
+      <option value="rf">Value class (Ruff &amp; Fehr)</option>
+      <option value="domain">Domain</option>
+      <option value="topic">Topic</option>
+      <option value="pop">Population</option>
+      <option value="mod">Modality</option>
+      <option value="model">Model</option>
+      <option value="region">Brain region</option>
+      <option value="keywords">Keywords (author-supplied)</option>
+      <option value="design">Design</option>
+    </select>
+  </label>
+  <span id="atlas-global-stats" style="color:var(--text-muted);font-size:0.85rem;"></span>
+</div>
+<div id="atlas-global-wrap" style="background:white;border:1px solid var(--border);border-radius:var(--radius-lg);position:relative;overflow:hidden;">
+  <svg id="atlas-global-svg" style="width:100%;height:600px;display:block;cursor:grab;"></svg>
+  <div id="atlas-global-legend" style="position:absolute;top:8px;right:8px;background:rgba(255,255,255,0.95);border:1px solid var(--border);border-radius:var(--radius);padding:0.5rem 0.7rem;font-size:0.76rem;max-height:560px;overflow-y:auto;max-width:210px;"></div>
+  <div id="atlas-global-tip" style="position:absolute;pointer-events:none;opacity:0;background:rgba(45,42,38,0.95);color:white;padding:0.4rem 0.6rem;border-radius:var(--radius);font-size:0.82rem;max-width:280px;transition:opacity 0.1s;"></div>
+</div>
+
+<div class="howto"><b>How to read this.</b> Links are shared tags. Two studies close here share
+description, which implies neither the same question nor replication.</div>
+<h2 style="margin-top: 2.4rem;">Study-to-Study Map</h2>
+<p class="prose" style="color: var(--text-muted);">
+The studies that share the most tags (topic, population, learning modality, model family, domain) with one selected study.
+</p>
+<div class="filter-bar" style="display:flex; flex-wrap:wrap; gap:0.6rem; align-items:center; margin:0.4rem 0 0.6rem;">
+  <label>Focus study:
+    <select id="atlas-focus" style="padding:0.35rem 0.5rem; min-width:280px;"></select>
+  </label>
+</div>
+<div style="font-size:0.85rem;color:var(--text-muted);margin-bottom:0.3rem;">Count shared tags from:</div>
+<div id="atlas-dims" style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.8rem;"></div>
+<div id="atlas-ego" style="margin-bottom:1rem;"></div>
+<div id="atlas-list"></div>
+
+
+</div>
+</div>
+</div>
 </div><!--/maps-pane-network-->
+<!-- network views reachable by hash only: #maps/fulltext, #maps/explorer, #maps/selfother, #maps/flow -->
+<div class="maps-pane" id="maps-pane-fulltext" style="display:none;">
+<h2 style="margin-top: 0;">Full-Text Term Map</h2>
+<div class="howto"><b>How to read this.</b> Each circle is a term from the papers' full texts, sized by the number
+of studies that use it. Lines join terms that tend to occur in the same studies.
+Type one or more terms, separated by commas, to see them with the terms that most often occur alongside them.
+Click a term to list its studies in the Papers tab.</div>
+<div style="display:flex; gap:0.6rem; flex-wrap:wrap; align-items:center; margin:0.6rem 0;">
+  <input id="ft-input" type="text" placeholder="e.g. prediction error, theory of mind" autocomplete="off"
+         style="flex:1; min-width:260px; padding:0.45rem 0.6rem; border:1px solid var(--border); border-radius:var(--radius);">
+  <button id="ft-go" class="pill" style="cursor:pointer;">Show</button>
+  <button id="ft-reset" class="pill" style="cursor:pointer;">Default terms</button>
+  <button id="ft-reset2" class="pill" style="cursor:pointer;" title="The leading word and phrase of each of 14 topics that a topic model found in the full texts">Default terms 2 (from the texts)</button>
+  <label style="font-size:0.9rem; color:var(--text-muted);"><input type="checkbox" id="ft-disc"> Include discussion sections</label>
+</div>
+<div id="ft-suggest" style="font-size:0.85rem; color:var(--text-muted); min-height:1.2em;"></div>
+<div id="ft-status" style="font-size:0.9rem; margin:0.3rem 0;"></div>
+<div style="background:white; border:1px solid var(--border); border-radius:var(--radius-lg); position:relative; margin-bottom:0.6rem;">
+  <svg id="ft-svg" style="width:100%; height:560px; display:block;"></svg>
+  <div id="ft-tip" style="position:absolute; pointer-events:none; opacity:0; background:rgba(45,42,38,0.95); color:white; padding:0.4rem 0.6rem; border-radius:var(--radius); font-size:0.82rem; max-width:300px;"></div>
+</div>
+<p class="prose" style="color:var(--text-muted); font-size:0.85rem; margin-bottom:2rem;">Terms were counted in the
+abstract, methods, results and supplement of <span id="ft-npapers"></span> papers (<span id="ft-nstudies"></span> studies
+with a readable full text). Introductions and reference lists are left out. Common English words are removed, a term
+has to appear in at least three papers, and terms used in more than half of the papers are not used to draw lines.
+Studies from one paper share its text.</p>
+</div><!--/maps-pane-fulltext-->
+<div class="maps-pane" id="maps-pane-explorer" style="display:none;">
+<h2 style="margin-top: 0;">Studies by source, target and setting</h2>
+<p style="color: var(--text-muted);">
+Pick any path: who or what the agent learns from and which content it takes in, who or what it learns about and
+which content is updated, and the social setting. The explorer shows a one-sentence example of that configuration,
+the count of studies in that cell, and the matching papers.
+</p>
+<div class="filter-bar" style="display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin: 0.4rem 0 0.8rem;">
+  <label>Source type:
+    <select id="fexp-src" style="padding: 0.35rem 0.5rem;"></select>
+  </label>
+  <label>Source content:
+    <select id="fexp-scontent" style="padding: 0.35rem 0.5rem;">
+      <option value="any">any</option>
+      <option>stimulus</option>
+      <option>state</option>
+      <option>action / policy</option>
+      <option>outcome</option>
+    </select>
+  </label>
+  <span style="color: var(--text-muted);">&rarr;</span>
+  <label>Target type:
+    <select id="fexp-tgt" style="padding: 0.35rem 0.5rem;"></select>
+  </label>
+  <label>Target content:
+    <select id="fexp-content" style="padding: 0.35rem 0.5rem;">
+      <option value="any">any</option>
+      <option>stimulus</option>
+      <option>state</option>
+      <option>action / policy</option>
+      <option>outcome</option>
+    </select>
+  </label>
+  <label>Setting:
+    <select id="fexp-setting" style="padding: 0.35rem 0.5rem;">
+      <option value="any">any</option>
+      <option value="ctx_copresence">co-presence</option>
+      <option value="ctx_audience">audience</option>
+      <option value="ctx_joint_setting">joint setting</option>
+    </select>
+  </label>
+</div>
+<div id="fexp-output"></div>
+
+<hr style="margin:1.6rem 0;border:none;border-top:1px solid var(--border);">
+
+</div><!--/maps-pane-explorer-->
+<div class="maps-pane" id="maps-pane-selfother" style="display:none;">
+<div id="selfother-block">
+
+  <h2 style="margin-top:0;">Self versus other learning</h2>
+  <p class="prose" style="color: var(--text-muted); max-width:60rem;">
+    One question: when a study contrasts learning about, for or from oneself with learning about, for or
+    from someone else, how is that contrast built into the task and the model? Every study here makes the
+    contrast explicit, in any model family. The matrix is the overview; the filters and the second block
+    are there when a particular cut is needed. Click a cell or a chip to narrow the list, and a study to
+    open it.
+  </p>
+<div id="so-stats" class="so-stats" style="display:flex; flex-wrap:wrap; gap:0.8rem; margin:1rem 0;"></div>
+
+
+  <div id="so-view-1">
+  <div style="display:grid; grid-template-columns: minmax(0,1fr); gap:1.4rem;">
+    <div>
+      <h3 style="margin:0 0 0.3rem;">Operationalization &times; outcome valence</h3>
+      <p class="prose" style="color:var(--text-muted); font-size:0.9rem; margin:0 0 0.6rem;">
+        Rows: what is learned for or about whom. Columns: valence of the learned outcome. A study can appear in
+        more than one cell. Click a cell to filter.</p>
+      <div id="so-matrix" style="overflow-x:auto;"></div>
+    </div>
+
+    <details class="filter-dd" style="margin-top:0.2rem;">
+      <summary><span class="filter-name">Narrow the list: operationalization, cost, what is learned, model scope</span></summary>
+      <div class="filter-dd-body" style="display:flex; flex-direction:column; gap:0.8rem; padding-top:0.5rem;">
+        <div><div style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0.25rem;">Headline operationalization</div>
+          <div id="so-named" class="filter-bar" style="display:flex; flex-wrap:wrap; gap:0.5rem;"></div></div>
+        <div style="display:flex; flex-wrap:wrap; gap:1.6rem;">
+          <div><div style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0.25rem;">Cost borne by the learner</div>
+            <div id="so-cost" class="filter-bar" style="display:flex; flex-wrap:wrap; gap:0.4rem;"></div></div>
+          <div><div style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0.25rem;">What is learned</div>
+            <div id="so-learn" class="filter-bar" style="display:flex; flex-wrap:wrap; gap:0.4rem;"></div></div>
+          <div><div style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0.25rem;">Model and scope</div>
+            <div id="so-flags" class="filter-bar" style="display:flex; flex-wrap:wrap; gap:0.4rem;"></div></div>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  </div>
+  <details id="so-view-2-wrap" style="margin-top:1rem;"><summary style="cursor:pointer; font-weight:600; color:var(--deep-green);">What each party receives, and the conflict structure</summary><div id="so-view-2">
+  <div style="margin-top:1.6rem; border-top:1px solid var(--border,#dde3e1); padding-top:1.1rem;">
+    <h3 style="margin:0 0 0.3rem;">Self vs other outcome structure</h3>
+    <p class="prose" style="color:var(--text-muted); font-size:0.9rem; margin:0 0 0.7rem;">
+      How the two parties' outcomes are coupled. <strong>Independent-blocked</strong>: self and other learned in separate blocks.
+      <strong>Single-party</strong>: only one party has an outcome (vicarious or mentalizing). <strong>Joint-conflict</strong>: one
+      choice trades the learner's benefit against a cost to the other, as in the moral-conflict designs (Rhoads, Fornari, Christopoulos&hellip;).</p>
+    <div id="so-coupling" class="filter-bar" style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.8rem;"></div>
+    <h4 style="margin:0 0 0.4rem;">Conflict quadrants presented <span style="font-weight:normal; color:var(--text-muted); font-size:0.85rem;">(joint-conflict designs)</span></h4>
+    <div id="so-quad" class="filter-bar" style="display:flex; flex-wrap:wrap; gap:0.4rem;"></div>
+  </div>
+
+  <div style="margin-top:1.3rem; display:flex; flex-wrap:wrap; gap:1.8rem;">
+    <div>
+      <h3 style="margin:0 0 0.3rem;">Self&ndash;other boundary subtype</h3>
+      <p class="prose" style="color:var(--text-muted); font-size:0.85rem; margin:0 0 0.5rem; max-width:26rem;">
+        For studies whose core question is the self&ndash;other <em>representational</em> distinction.</p>
+      <div id="so-boundary" class="filter-bar" style="display:flex; flex-wrap:wrap; gap:0.4rem;"></div>
+    </div>
+    <div>
+      <h3 style="margin:0 0 0.3rem;">What each party receives</h3>
+      <p class="prose" style="color:var(--text-muted); font-size:0.85rem; margin:0 0 0.5rem; max-width:24rem;">
+        Learner's outcome (rows) &times; other's outcome (cols). Off-diagonal = asymmetric designs (e.g. self-money / other-pain). Click to filter.</p>
+      <div id="so-outcome-grid" style="overflow-x:auto;"></div>
+      <p class="prose" style="color:var(--text-muted); font-size:0.78rem; margin:0.5rem 0 0; max-width:24rem;">
+        <strong>pain</strong> = pain/electric shock &middot; <strong>noise</strong> = aversive noise &middot;
+        <strong>perf.&nbsp;fb</strong> = performance feedback (e.g. percentile rank on an estimation task) &middot;
+        <strong>social&nbsp;fb</strong> = social feedback (e.g. approval, trait ratings) &middot;
+        <strong>none</strong> = no material outcome to that party (pure belief / mentalizing).</p>
+    </div>
+  </div>
+
+  </div>
+  <div style="display:flex; align-items:center; gap:0.8rem; margin:1.4rem 0 0.5rem;">
+    <h3 style="margin:0;">Studies <span id="so-count" style="color:var(--text-muted); font-weight:normal;"></span></h3>
+    <span id="so-clear" class="pill" style="cursor:pointer;">Clear filters</span>
+  </div>
+  <div id="so-list" class="so-list"></div>
+
+</div>
+</div><!--/maps-pane-selfother-->
+<div class="maps-pane" id="maps-pane-flow" style="display:none;">
+<h2 style="margin-top: 0;">Topic, task, algorithm, social parameter and region</h2>
+<p class="prose" style="color: var(--text-muted); margin-bottom: 0.5rem;">
+Each study is traced from its topic, through its task and the winning class of learning algorithm, to where the
+social variable enters the model and, for studies with peak coordinates, the regions with a reported peak. Hover a
+block to trace its studies across the columns, or click it to open them in the Papers tab. A study with several
+topics or regions is counted under each, so column totals exceed the study count.
+</p>
+<div id="maps-flow-wrap" style="background: white; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 0.6rem 0.8rem; position: relative; overflow-x: auto; margin-bottom: 2rem;">
+  <svg id="maps-flow" style="width: 100%; min-width: 900px; height: 560px; display: block;"></svg>
+  <div id="maps-flow-tip" style="position:absolute; pointer-events:none; opacity:0; background: rgba(45,42,38,0.95); color: white; padding: 0.4rem 0.6rem; border-radius: var(--radius); font-size: 0.82rem; max-width: 300px; transition: opacity 0.1s;"></div>
+</div>
+</div><!--/maps-pane-flow-->
+
 <div class="maps-pane" id="maps-pane-time" style="display:none;">
 <h2 style="margin-top: 0;">Field over time</h2>
 <p class="prose">
@@ -1779,137 +2085,43 @@ parameters depended on it. Click to open the paper.
   <span id="design-int-count" style="color:var(--text-muted);font-size:0.86rem;"></span>
 </div>
 <div id="design-interventions" style="max-height:420px;overflow-y:auto;border:1px solid #eee;border-radius:6px;padding:0.4rem 0.6rem;"></div>
-<!-- TOOLBOX:start (plan Module 4, 2026-09-22; source: scripts/site_fragments/toolbox.html, embedded by scripts/build_toolbox_data.py --apply) -->
-<hr style="margin:2.6rem 0 1.4rem;border:none;border-top:1px solid var(--border);">
-<h2 id="toolbox" style="margin-top:0;">Task toolbox: plan a design against the study space</h2>
-<p class="prose" style="color:var(--text-muted);">
-Describe a planned study on the axes the site codes. The toolbox reports how many included studies already have that
-design and which, the nearest designs when the exact cell is thin, the recommendations from the review literature that
-apply to the design (each with the reviews that make the argument, quoted), and a first estimate of whether a social
-parameter is recoverable at the planned trial count for a delta-rule learner in a two-option task. Leave a field at
-<em>any</em> to ignore it.
-</p>
-<div id="tb-form" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:0.6rem 0.9rem;margin:0.6rem 0 0.8rem;"></div>
-<div style="display:flex;gap:0.6rem;flex-wrap:wrap;align-items:center;margin-bottom:0.8rem;">
-  <button id="tb-reset" class="btn btn-secondary" style="padding:0.35rem 0.8rem;">Reset</button>
-  <button id="tb-example" class="btn btn-secondary" style="padding:0.35rem 0.8rem;">Load an example design</button>
-  <span id="tb-summary" style="font-size:0.88rem;color:var(--text-muted);"></span>
-</div>
 
-<div class="card" style="padding:0.9rem 1rem;margin-bottom:0.8rem;">
-  <h3 style="margin:0 0 0.4rem;">(a) Studies with this design</h3>
-  <div id="tb-exact"></div>
-</div>
-<div class="card" style="padding:0.9rem 1rem;margin-bottom:0.8rem;">
-  <h3 style="margin:0 0 0.4rem;">(b) Nearest designs</h3>
-  <div id="tb-near"></div>
-</div>
-<div class="card" style="padding:0.9rem 1rem;margin-bottom:0.8rem;">
-  <h3 style="margin:0 0 0.4rem;">(c) What the reviews recommend for this design</h3>
-  <p style="font-size:0.86rem;color:var(--text-muted);margin:0 0 0.5rem;">
-    Each recommendation lists the reviews that argue for it, quoted from their full text (positions Q6, Q7 and Q9 and
-    the required-component coding of the meta-review). The coverage line says how much of the matching study space
-    already does it, where the site codes that property.
-  </p>
-  <div id="tb-recs"></div>
-</div>
-<div class="card" style="padding:0.9rem 1rem;margin-bottom:0.8rem;">
-  <h3 style="margin:0 0 0.4rem;">(d) Is the social parameter recoverable at this trial count?</h3>
-  <p style="font-size:0.86rem;color:var(--text-muted);margin:0 0 0.5rem;">
-    A two-option task with the contingency schedule chosen above. Each simulated participant is a delta-rule learner
-    with random true parameters; a social cue (another agent's recommended option) is shown on every trial when the
-    design has an observational, advice, instructed or evaluative channel. Parameters are recovered by maximum
-    likelihood on a grid and compared with the true values. This is a first check, not a substitute for a recovery
-    study on the actual task.
-  </p>
-  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:0.5rem 0.9rem;align-items:end;">
-    <label style="font-size:0.88rem;">Trials per participant<br><input id="tb-sim-trials" type="number" min="20" max="1000" step="10" value="120" style="width:100%;padding:0.3rem;"></label>
-    <label style="font-size:0.88rem;">Simulated participants<br><input id="tb-sim-n" type="number" min="10" max="200" step="10" value="40" style="width:100%;padding:0.3rem;"></label>
-    <label style="font-size:0.88rem;">Where the social term enters<br>
-      <select id="tb-sim-model" style="width:100%;padding:0.3rem;">
-        <option value="bonus">choice bonus for the cued option (&omega;)</option>
-        <option value="lr">separate learning rate for the cue (&alpha;<sub>social</sub>)</option>
-        <option value="weight">integration weight own vs social value (w)</option>
-      </select></label>
-    <label style="font-size:0.88rem;">Cue reliability (P(cue = better option))<br><input id="tb-sim-q" type="number" min="0.5" max="1" step="0.05" value="0.75" style="width:100%;padding:0.3rem;"></label>
-    <label style="font-size:0.88rem;">Reward probability of the better option<br><input id="tb-sim-p" type="number" min="0.55" max="0.95" step="0.05" value="0.75" style="width:100%;padding:0.3rem;"></label>
-    <div><button id="tb-sim-run" class="btn btn-primary" style="padding:0.4rem 0.9rem;">Run simulation</button></div>
-  </div>
-  <div id="tb-sim-out" style="margin-top:0.7rem;"></div>
-  <p style="font-size:0.84rem;color:var(--text-muted);margin:0.7rem 0 0;">
-    For a recovery study on a richer task, or an online task built on a reinforcement-learning environment, see
-    <a href="https://github.com/KempnerInstitute/nicewebrl" target="_blank" rel="noopener">NiceWebRL</a>
-    (a Python library for browser experiments on RL environments) and the ten rules of Wilson and Collins (2019), which
-    the Papers tab codes per study.
-  </p>
-</div>
-<!-- TOOLBOX:end -->
 </div><!--/maps-pane-tasks-->
 
 <div class="maps-pane" id="maps-pane-brain" style="display:none;">
-<div class="howto"><b>How to read this.</b> Regions are peak coordinates reported by the original
-papers, with no meta-analysis. About a third of studies here report neural data, and a third of those
-report no peaks, so an absent region means only that it was not reported. This maps what the
-literature has looked at.</div>
-<div style="margin:0.4rem 0 1rem;display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center;font-size:0.93em;">
-  <label><input type="checkbox" id="brainOnlyNeural"> only studies with neural data</label>
-  <label><input type="checkbox" id="brainOnlyCoords"> only studies reporting peak coordinates</label>
-  <span id="brainFilterCount" style="color:var(--text-muted);"></span>
-</div>
-
-<p class="prose">
-3D glass brain rendered with nilearn. Each dot is a reported peak
-from one fMRI study in the study space:
-<strong id="peak-stat">3,073 peaks clustered into 432 hotspots (12&thinsp;mm radius)</strong>, from 159 fMRI studies, in MNI space.
-Colors mark model family
-(<span style="color:#6B8F71;">&#9679;</span> Bayesian/HGF,
-<span style="color:#3A8A8C;">&#9679;</span> Rescorla&ndash;Wagner / Q-learning,
-<span style="color:#C4923E;">&#9679;</span> utility,
-<span style="color:#9B9590;">&#9679;</span> other).
-Drag to rotate, scroll to zoom, hover a peak for citation, contrast
-label, and model family. The panel below aggregates peaks
-into canonical anatomical regions. Click a region for its paper list.
-</p>
-
-<div class="figure-wrap" style="text-align:left; background: var(--amber-light); border-left: 4px solid var(--amber); padding: 0.7rem 1.1rem; margin: 0.6rem 0; font-size:0.9rem;">
-Each dot is one reported peak coordinate, so this map shows <em>where</em> the field
-has reported effects, not their size or reliability. It is a tool for exploration,
-not for localization conclusions. For quantitative claims, run a
-proper meta-analysis on the coordinates and effect sizes we extracted.
-</div>
-
-<!-- External brain controls replaced by the in-frame explorer controls (color-by + filter). -->
-<div id="brain-current-view" style="display:none;"><span id="brain-view-name"></span><button id="brain-reset" style="display:none;" onclick="resetBrainView()"></button></div>
-<p style="font-size: 0.85rem; color: var(--text-muted); margin: 0.2rem 0 0.7rem;">
-  Use the controls above the brain to color and filter markers, or click a region card below to highlight that region.
-</p>
-<div class="figure-wrap" style="padding: 0; overflow: hidden;">
-  <iframe id="brain-iframe" src="brain_explorer.html"
-          style="width: 100%; height: 640px; border: 0; display: block;"
-          title="Interactive 3D brain explorer"></iframe>
-  <div class="figure-cap" style="padding: 0.7rem 1rem;">
-    Every fMRI peak (MNI coordinates) plotted as a clickable marker on a 3D brain
-    with translucent cortical, subcortical/limbic (thalamus, striatum, pallidum,
-    hippocampus, amygdala, accumbens) and cerebellar meshes. Use the in-frame
-    controls to color by model family, domain, subtopic, or brain region, or
-    filter to one value; <strong>click any marker to open the paper</strong>.
-    Region assignment uses the AAL atlas.
+<h2 style="margin-top:0;">Brain map</h2>
+<p class="prose" style="color: var(--text-muted); margin-top:0;">Peak coordinates reported by the included neuroimaging studies, in MNI space, assigned to canonical regions with the AAL atlas.</p>
+<div class="map-layout">
+<aside class="pm-side" id="brain-side" data-sf-scope="brain" aria-label="Filters for the brain map"></aside>
+<div class="pm-main">
+<div class="rsel">
+  <div class="rsel-row"><span class="rsel-lab">Regions</span>
+    <div class="rsel-search"><input id="rsel-input" type="text" placeholder="Search regions, e.g. TPJ or ventral striatum" autocomplete="off" aria-label="Search brain regions"><div class="rsel-sugg" id="rsel-sugg" hidden></div></div>
+    <button type="button" class="pill" id="rsel-clear" style="cursor:pointer;display:none;">Clear</button>
   </div>
+  <div class="rsel-row" id="rsel-chips" style="margin-top:0.45rem;"></div>
+  <div class="rsel-row" style="margin-top:0.45rem;"><span class="rsel-lab">Most reported</span><span id="rsel-top" style="display:flex;flex-wrap:wrap;gap:0.3rem;"></span></div>
 </div>
-
-<h3>Regions and their papers</h3>
-<p style="color: var(--text-muted); font-size: 0.92rem;">
-Click a region to list the fMRI studies that report it. A study can appear under
-several regions. Peaks are assigned to these canonical regions by coordinate with
-the <strong>AAL atlas</strong>, independent of the authors' labels.
-</p>
-<div id="region-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 0.7rem; margin-top: 1rem;"></div>
-<div id="region-detail" style="margin-top: 1.4rem;"></div>
+<div id="brain-current-view" style="display:none;"><span id="brain-view-name"></span><button id="brain-reset" style="display:none;" onclick="resetBrainView()"></button></div>
+<div class="figure-wrap" style="padding: 0; overflow: hidden; margin-top:0;">
+  <iframe id="brain-iframe" src="brain_explorer.html"
+          style="width: 100%; height: 600px; border: 0; display: block;"
+          title="Interactive 3D brain map"></iframe>
+</div>
+<details class="notes-fold"><summary>Legend and notes</summary>
+<p style="font-size:0.9rem;">Each dot is a peak reported by one study: <strong id="peak-stat">3,073 peaks clustered into 432 hotspots (12&thinsp;mm radius)</strong>, from 159 fMRI studies. The controls above the brain set the color and filter the markers. Selecting a peak adds its region to the selection and opens the study's summary. Meshes show cortex, subcortical and limbic structures (thalamus, striatum, pallidum, hippocampus, amygdala, accumbens) and cerebellum; regions are assigned with the AAL atlas, independent of the authors' labels.</p>
+<p style="font-size:0.9rem;">The map shows where effects were reported, not their size or reliability, and it is not a meta-analysis. About a third of the studies report neural data, and a third of those report no peaks, so an absent region means only that no peak was reported there. Quantitative claims need a meta-analysis of the extracted coordinates and effect sizes.</p>
+</details>
+<h3 style="margin-top:1.2rem;">Studies in the selected regions</h3>
+<div id="region-detail"></div>
+<details class="notes-fold" style="margin-top:1.4rem;"><summary>Region summaries</summary>
+<p style="color: var(--text-muted); font-size: 0.9rem;">Studies reporting each region, colored by network. A study can report several regions.</p>
+<div id="region-network-chart" style="margin: 0.6rem 0 1rem;"></div>
 <div style="margin-top: 1.6rem;"><!-- ====== (4) Translation pipeline calculator ====== -->
 <details class="sandbox-section">
-  <summary>What the study space says about a region: <em>what does the study space say about a brain region's profile?</em></summary>
+  <summary>Profile of one region</summary>
   <div style="padding: 0.8rem 0;">
-    <p style="font-size: 0.92rem; color: var(--text-muted);">Pick a canonical region from the Brain map. The widget lists every study reporting it, with topic and paradigm distribution, dominant model families, and framework cells. This shows whether a region is reported for one phenomenon or many, a rough indicator of generalization across settings.</p>
+    <p style="font-size: 0.92rem; color: var(--text-muted);">For one canonical region: the studies that report it, with their topics, paradigms, model families and source and target cells.</p>
     <label style="display: block; max-width: 320px;">Brain region:<br><select id="trans-region" style="width:100%; padding:0.4rem;"></select></label>
     <div id="trans-output" style="margin-top: 0.9rem;"></div>
   </div>
@@ -1917,13 +2129,10 @@ the <strong>AAL atlas</strong>, independent of the authors' labels.
 
 </div>
 
-<h3 style="margin-top: 2.4rem;">Where social-learning peaks cluster</h3>
-<p style="color: var(--text-muted); font-size: 0.92rem;">
-The reported peaks concentrate in <strong>three networks</strong>. Bars count studies
-reporting each region, colored by network (a study can report several regions).
-</p>
-<div id="region-network-chart" style="margin: 0.6rem 0 1.6rem;"></div>
 
+</details>
+</div>
+</div>
 </div><!--/maps-pane-brain-->
 
 
@@ -1933,89 +2142,23 @@ reporting each region, colored by network (a study can report several regions).
 
 
 <div class="maps-pane" id="maps-pane-models" style="display:none;">
-<div class="howto"><b>How to read this.</b> Counts are of models that <em>won</em> a comparison in
-their paper, so they reflect what was tested as well as what fit. Rescorla-Wagner is most frequent
-partly because it is most often the comparison model.</div>
-<h2 style="margin-top: 0;">Models &amp; parameters</h2>
+<h2 style="margin-top: 0;">Models and parameters</h2>
 <p class="prose" style="color: var(--text-muted);">
-How the study space models social learning: the model families, how they differ, the
-parameters fitted, and which of them are social.
+The winning models of the included studies, the parameters they fit, and the model component through which the social variable enters.
+Counts are of models that won a comparison in their paper, so they reflect what was tested as well as what fit.
 </p>
-
-
-
 <h3>Model family hierarchy</h3>
 <p class="prose" style="color: var(--text-muted);">
-Each study's winning (or single) model is filed by its update rule on a closed list of families, read from the paper's
-equations. Extensions are what the model adds on top of that rule (a social value term, a separate learning rate for social
-information, a mentalizing term, and so on). Click a family for its studies with the update rule and the term where the
-social variable enters, copied as the paper writes them.
+Winning models grouped by update rule, read from each paper's equations, with the extensions each adds to that rule. Select a family for its studies.
 </p>
 <div id="mf-hierarchy"></div>
 <div id="mf-studies" style="margin-top:0.8rem;"></div>
 
-<h3 style="margin-top: 2rem;">Model family by topic and by learning target</h3>
-<p class="prose" style="color: var(--text-muted);">
-Studies per cell; a study counts under each topic it carries. Switch between broad and mid-level topics.
-</p>
-<div class="filter-bar" style="display:flex; flex-wrap:wrap; gap:0.6rem; align-items:center; margin:0.4rem 0 0.8rem;">
-  <label>Rows:
-    <select id="mf-heat-rows" style="padding:0.35rem 0.5rem;">
-      <option value="broad">broad topic</option><option value="mid">mid-level topic</option>
-      <option value="target">learning target (type)</option><option value="source">learning source (type)</option>
-    </select>
-  </label>
-</div>
-<div id="mf-heatmap" style="overflow-x:auto; margin-bottom: 0.4rem;"></div>
-
-
-<h3 style="margin-top: 2rem;">Rigor of the model comparisons</h3>
-<p class="prose" style="color: var(--text-muted);">
-Fitting several models is common, but most studies compare <em>variants of one family</em>,
-and few compare families. A family can be the most frequent winner without ever being tested
-against the others.
-</p>
-<div id="model-comparison-stats"></div>
-
-<h3 style="margin-top: 2rem;">Model family by domain</h3>
-<p class="prose" style="color: var(--text-muted);">
-Winning model family by social-learning domain, with the most used family darkest in each row.
-Bayesian / belief models concentrate where the target is another mind or a volatile latent state
-(inference, uncertainty), and reinforcement-learning models in the reward, exchange, self, and
-affective domains.
-</p>
-<div id="domain-model-heatmap" style="overflow-x:auto; margin-bottom: 0.4rem;"></div>
-
-
-<h3 style="margin-top: 2rem;">Shared computational principles</h3>
-<p class="prose" style="color: var(--text-muted);">
-The families share a few computational principles. For example,
-<strong>Rescorla-Wagner and Bayesian models both update an estimate in
-proportion to a prediction error</strong>. They differ in what scales the update:
-a fixed learning rate in RW, <em>precision</em> (how certain the current belief is)
-in Bayesian / Hierarchical Gaussian Filter models. Click a principle to see which
-families use it.
-</p>
-<div id="model-principles"></div>
-
-<h3 style="margin-top: 2rem;">Model explorer</h3>
-<p class="prose" style="color: var(--text-muted);">Pick a family to see what it is, a
-canonical update rule, the parameter types it tends to fit, and example studies.</p>
-<label>Family:
-  <select id="model-explorer-select" style="padding: 0.35rem 0.5rem;"></select>
-</label>
-<div id="model-explorer-output" style="margin-top: 0.8rem;"></div>
-
 <h3 style="margin-top: 2rem;">Parameter explorer</h3>
 <p class="prose" style="color: var(--text-muted);">
-Fitted parameter values reported in the papers (means, medians, modes or group-level
-estimates; values fixed a priori are left out), grouped by <strong>function</strong>, so α, η and a all count as
-a learning rate. Each value is tagged <strong>social</strong> when the paper's model description marks the parameter as
-carrying social information (a social learning rate, a weight on advice, a social value term) and
-<strong>general</strong> otherwise (a softmax temperature, a decay rate, a learning rate for one's own outcomes). Hover a
-category name for its definition. <strong>Cluster by</strong> regroups the plot by topic, population, model family,
-publication period, or brain network/region.
+Fitted parameter values reported in the papers, grouped by function (α, η and a all count as a learning rate) and tagged social when the parameter carries social information.
 </p>
+<details class="notes-fold"><summary>Notes on the values</summary><p style="font-size:0.9rem;">Values are means, medians, modes or group-level estimates; values fixed a priori are left out. A parameter is tagged <strong>social</strong> when the paper's model description marks it as carrying social information (a social learning rate, a weight on advice, a social value term) and <strong>general</strong> otherwise (a softmax temperature, a decay rate, a learning rate for one's own outcomes). Hover a category name for its definition.</p></details>
 <div class="filter-bar" style="display:flex; flex-wrap:wrap; gap:0.6rem; align-items:center; margin:0.4rem 0 0.8rem;">
   <label>Category:
     <select id="paramcat-cat" style="padding:0.35rem 0.5rem;"><option value="__all__">all</option></select>
@@ -2044,7 +2187,70 @@ publication period, or brain network/region.
 <div id="param-cat-desc" style="margin-top:0.8rem;"></div>
 <div id="param-cat-plot" style="margin-top:1rem;"></div>
 
-<h3 style="margin-top: 2.4rem;">Latent learning signals (not fitted parameters)</h3>
+<h3 style="margin-top: 2.4rem;">Where the social parameter enters the model</h3>
+<p class="prose" style="color: var(--text-muted);">
+The model component through which each study's social variable enters, and whether that term is specific to the social element.
+</p>
+<details class="notes-fold"><summary>Coding rules</summary><p style="font-size:0.9rem;">
+Each study was coded for the model component its social variable enters: a learning
+rate (sensitivity to prediction errors from another person's outcome, action or advice),
+an integration weight (how much observed social information counts against one's own),
+a value or utility term (a bonus, an other-regarding weight, inequity aversion), a prior,
+a belief state that is itself inferred, a decision-stage bias, an uncertainty or
+volatility term, the depth of recursive mentalizing, or an assumption about how the
+social source generates its data. A second code marks the term as structural (it exists
+only because of the social element) or generic (a standard parameter applied to social
+outcomes or compared across social conditions). Coding used each study's social-parameter
+and model-parameter fields, without returning to the papers, in one coder's pass. Rules:
+<code>data/qa/SOCIAL_PARAM_SLOT_VOCAB.md</code> in the data repository.
+</p></details>
+<div id="social-param-slot"></div>
+
+
+
+<details class="notes-fold" id="models-more" style="margin-top:2rem;"><summary>Further views of models and parameters</summary>
+<h3 style="margin-top: 0.6rem;">Model family by topic and by learning target</h3>
+<p class="prose" style="color: var(--text-muted);">
+Studies per cell; a study counts under each topic it carries. Switch between broad and mid-level topics.
+</p>
+<div class="filter-bar" style="display:flex; flex-wrap:wrap; gap:0.6rem; align-items:center; margin:0.4rem 0 0.8rem;">
+  <label>Rows:
+    <select id="mf-heat-rows" style="padding:0.35rem 0.5rem;">
+      <option value="broad">broad topic</option><option value="mid">mid-level topic</option>
+      <option value="target">learning target (type)</option><option value="source">learning source (type)</option>
+    </select>
+  </label>
+</div>
+<div id="mf-heatmap" style="overflow-x:auto; margin-bottom: 0.4rem;"></div>
+
+
+<h3 style="margin-top: 1.6rem;">Model family by domain</h3>
+<p class="prose" style="color: var(--text-muted);">
+Winning model family by social-learning domain; the most used family in each row is darkest.
+</p>
+<div id="domain-model-heatmap" style="overflow-x:auto; margin-bottom: 0.4rem;"></div>
+
+
+<h3 style="margin-top: 1.6rem;">Shared computational principles</h3>
+<p class="prose" style="color: var(--text-muted);">
+The families share a few computational principles. For example,
+<strong>Rescorla-Wagner and Bayesian models both update an estimate in
+proportion to a prediction error</strong>. They differ in what scales the update:
+a fixed learning rate in RW, <em>precision</em> (how certain the current belief is)
+in Bayesian / Hierarchical Gaussian Filter models. Click a principle to see which
+families use it.
+</p>
+<div id="model-principles"></div>
+
+<h3 style="margin-top: 1.6rem;">Model explorer</h3>
+<p class="prose" style="color: var(--text-muted);">Pick a family to see what it is, a
+canonical update rule, the parameter types it tends to fit, and example studies.</p>
+<label>Family:
+  <select id="model-explorer-select" style="padding: 0.35rem 0.5rem;"></select>
+</label>
+<div id="model-explorer-output" style="margin-top: 0.8rem;"></div>
+
+<h3 style="margin-top: 1.6rem;">Latent learning signals (not fitted parameters)</h3>
 <p class="prose" style="color: var(--text-muted);">
 Prediction errors are computed by most models in the study space, yet rarely
 appear in the explorer above. A prediction error (δ) is a <em>computed signal</em>
@@ -2057,24 +2263,7 @@ latent signal, and how many do so in a social setting.
 </p>
 <div id="latent-signals"></div>
 
-<h3 style="margin-top: 2.4rem;">Where the social parameter enters the model</h3>
-<p class="prose" style="color: var(--text-muted);">
-Each study was coded for the model component its social variable enters: a learning
-rate (sensitivity to prediction errors from another person's outcome, action or advice),
-an integration weight (how much observed social information counts against one's own),
-a value or utility term (a bonus, an other-regarding weight, inequity aversion), a prior,
-a belief state that is itself inferred, a decision-stage bias, an uncertainty or
-volatility term, the depth of recursive mentalizing, or an assumption about how the
-social source generates its data. A second code marks the term as structural (it exists
-only because of the social element) or generic (a standard parameter applied to social
-outcomes or compared across social conditions). Coding used each study's social-parameter
-and model-parameter fields, without returning to the papers, in one coder's pass. Rules:
-<code>data/qa/SOCIAL_PARAM_SLOT_VOCAB.md</code> in the data repository.
-</p>
-<div id="social-param-slot"></div>
-
-
-<h3 style="margin-top: 2.4rem;">Parameters &amp; self-report measures</h3>
+<h3 style="margin-top: 1.6rem;">Parameters &amp; self-report measures</h3>
 <p class="prose" style="color: var(--text-muted);">
 Studies reporting a correlation between a fitted parameter and a self-report,
 questionnaire or symptom measure. Scroll or search, and click a study to open it.
@@ -2086,29 +2275,15 @@ The slice is small (about 47 studies) and not a meta-analysis.
 </div>
 <div id="sr-table" style="max-height:440px;overflow-y:auto;border:1px solid #eee;border-radius:6px;"></div>
 
-<h3 style="margin-top: 2.2rem;">Parameters over time (longitudinal / test-retest)</h3>
+<h3 style="margin-top: 1.6rem;">Parameters over time (longitudinal / test-retest)</h3>
 <p class="prose" style="color: var(--text-muted);">
 Few studies follow the same people over time. Those that do, and how their model
 parameters changed across sessions, are listed here.
 </p>
 <div id="longitudinal-list"></div>
-
-
-
-<hr style="border:0; border-top:2px solid var(--deep-green); opacity:0.25; margin:2.4rem 0 1.2rem;">
-
-
-<hr style="border:0; border-top:2px solid var(--deep-green); opacity:0.25; margin:2.4rem 0 1.2rem;">
-
-
-<hr style="border:0; border-top:2px solid var(--deep-green); opacity:0.25; margin:2.4rem 0 1.2rem;">
-
-
-<hr style="border:0; border-top:2px solid var(--deep-green); opacity:0.25; margin:2.4rem 0 1.2rem;">
-
 <!-- WILKASTART -->
 <div id="wilka-block">
-  <h2 style="margin-top:0;">What model, and what social parameter, for what kind of problem</h2>
+  <h3 style="margin-top:1.6rem;">Model and social parameter by problem type</h3>
   <p class="prose" style="color:var(--text-muted);">
     Six views over the same studies. The filters are the columns of the reference table, so the figure and
     the printed table cut the space the same way: review chapter, draft heading, topic, task, model, social
@@ -2132,6 +2307,8 @@ parameters changed across sessions, are listed here.
   <div id="wk-detail" style="margin-top:0.9rem;"></div>
 </div>
 <!-- WILKAEND -->
+
+</details>
 </div><!--/maps-pane-models-->
 
 
@@ -2241,7 +2418,7 @@ click a question to open its paper.
 <details class="sandbox-section">
   <summary>Where does my study land? <em>tell us your design, see its framework cell + neighbors</em></summary>
   <div style="padding: 0.8rem 0;">
-    <p style="font-size: 0.92rem; color: var(--text-muted);">Pick the source and target type of your planned study. The widget reports its cell in the shared vocabulary, how many studies share that cell, which models and regions are most common there, and which adjacent cells are sparse. For the full design (setting, information channels, partner, contingency, outcome) and the recommendations from the reviews, use the <a href="#" id="land-to-toolbox" style="color:var(--deep-green);">Task toolbox</a> under Paradigms.</p>
+    <p style="font-size: 0.92rem; color: var(--text-muted);">Pick the source and target type of your planned study. The widget reports its cell in the shared vocabulary, how many studies share that cell, which models and regions are most common there, and which adjacent cells are sparse.</p>
     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 0.6rem;">
       <label>Source type:<br><select id="land-src" style="width:100%; padding:0.4rem;"></select></label>
       <label>Target type:<br><select id="land-tgt" style="width:100%; padding:0.4rem;"></select></label>
@@ -2253,222 +2430,14 @@ click a question to open its paper.
 </div>
 </div><!--/maps-pane-frontier-->
 
-<div class="maps-pane" id="maps-pane-atlas"><h3 style="margin-top: 2rem;">Study Network Map</h3>
-<p class="prose" style="color: var(--text-muted);">
-All studies at once. Two studies are linked when they share tags in the dimension chosen
-under <strong>Link by</strong>, so changing it rebuilds the network. <strong>Brain
-region</strong> links studies that report a peak in the same one of the 25 canonical
-regions. <strong>Color by</strong> tints the nodes. Drag nodes, hover for the citation,
-click to open the paper. Filters active on the Papers tab (for example ROI-only or
-whole-brain-only analyses, or one population or task paradigm) also apply here.
-</p>
-<div class="filter-bar" style="display:flex;flex-wrap:wrap;gap:0.6rem;align-items:center;margin:0.4rem 0 0.6rem;">
-  <label>Link by:
-    <select id="atlas-link" style="padding:0.35rem 0.5rem;">
-      <option value="sps">Social parameter slot</option>
-      <option value="rf">Value class (Ruff &amp; Fehr)</option>
-      <option value="topic">Topic</option>
-      <option value="pop">Population</option>
-      <option value="mod">Modality</option>
-      <option value="model">Model</option>
-      <option value="domain">Domain</option>
-      <option value="region">Brain region</option>
-      <option value="keywords">Keywords (author-supplied)</option>
-      <option value="any">Any shared tag</option>
-      <option value="citations">Citations (who cites whom)</option>
-    </select>
-  </label>
-  <label>Color by:
-    <select id="atlas-color" style="padding:0.35rem 0.5rem;">
-      <option value="sps">Social parameter slot</option>
-      <option value="rf">Value class (Ruff &amp; Fehr)</option>
-      <option value="domain">Domain</option>
-      <option value="topic">Topic</option>
-      <option value="pop">Population</option>
-      <option value="mod">Modality</option>
-      <option value="model">Model</option>
-      <option value="region">Brain region</option>
-      <option value="keywords">Keywords (author-supplied)</option>
-      <option value="design">Design</option>
-    </select>
-  </label>
-  <span id="atlas-global-stats" style="color:var(--text-muted);font-size:0.85rem;"></span>
-</div>
-<div id="atlas-global-wrap" style="background:white;border:1px solid var(--border);border-radius:var(--radius-lg);position:relative;overflow:hidden;">
-  <svg id="atlas-global-svg" style="width:100%;height:600px;display:block;cursor:grab;"></svg>
-  <div id="atlas-global-legend" style="position:absolute;top:8px;right:8px;background:rgba(255,255,255,0.95);border:1px solid var(--border);border-radius:var(--radius);padding:0.5rem 0.7rem;font-size:0.76rem;max-height:560px;overflow-y:auto;max-width:210px;"></div>
-  <div id="atlas-global-tip" style="position:absolute;pointer-events:none;opacity:0;background:rgba(45,42,38,0.95);color:white;padding:0.4rem 0.6rem;border-radius:var(--radius);font-size:0.82rem;max-width:280px;transition:opacity 0.1s;"></div>
-</div>
 
-<div class="howto"><b>How to read this.</b> Links are shared tags. Two studies close here share
-description, which implies neither the same question nor replication.</div>
-<hr style="margin:2.4rem 0 1.4rem;border:none;border-top:1px solid var(--border);">
-<h2 style="margin-top: 0;">Study-to-Study Map</h2>
-<p class="prose" style="color: var(--text-muted);">
-This section links studies by <em>shared tags</em> (topic, population, learning modality,
-model family, domain). Pick a study to rank all others by shared tags, or use the whole-field
-network below. A study tagged with both cooperation and trust links to both. Click a neighbor
-to re-center, or a citation to open the paper.
-</p>
-<div class="filter-bar" style="display:flex; flex-wrap:wrap; gap:0.6rem; align-items:center; margin:0.4rem 0 0.6rem;">
-  <label>Focus study:
-    <select id="atlas-focus" style="padding:0.35rem 0.5rem; min-width:280px;"></select>
-  </label>
-</div>
-<div style="font-size:0.85rem;color:var(--text-muted);margin-bottom:0.3rem;">Count shared tags from:</div>
-<div id="atlas-dims" style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.8rem;"></div>
-<div id="atlas-ego" style="margin-bottom:1rem;"></div>
-<div id="atlas-list"></div>
-
-
-<hr style="border:0; border-top:1px solid var(--border); margin:2rem 0 1.2rem;">
-<h2 style="margin-top: 0;">Source, target and setting explorer: pick a path, see what is in the study space</h2>
-<p style="color: var(--text-muted);">
-Pick any path: who or what the agent learns from and which content it takes in, who or what it learns about and
-which content is updated, and the social setting. The explorer shows a one-sentence example of that configuration,
-the count of studies in that cell, and the matching papers.
-</p>
-<div class="filter-bar" style="display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin: 0.4rem 0 0.8rem;">
-  <label>Source type:
-    <select id="fexp-src" style="padding: 0.35rem 0.5rem;"></select>
-  </label>
-  <label>Source content:
-    <select id="fexp-scontent" style="padding: 0.35rem 0.5rem;">
-      <option value="any">any</option>
-      <option>stimulus</option>
-      <option>state</option>
-      <option>action / policy</option>
-      <option>outcome</option>
-    </select>
-  </label>
-  <span style="color: var(--text-muted);">&rarr;</span>
-  <label>Target type:
-    <select id="fexp-tgt" style="padding: 0.35rem 0.5rem;"></select>
-  </label>
-  <label>Target content:
-    <select id="fexp-content" style="padding: 0.35rem 0.5rem;">
-      <option value="any">any</option>
-      <option>stimulus</option>
-      <option>state</option>
-      <option>action / policy</option>
-      <option>outcome</option>
-    </select>
-  </label>
-  <label>Setting:
-    <select id="fexp-setting" style="padding: 0.35rem 0.5rem;">
-      <option value="any">any</option>
-      <option value="ctx_copresence">co-presence</option>
-      <option value="ctx_audience">audience</option>
-      <option value="ctx_joint_setting">joint setting</option>
-    </select>
-  </label>
-</div>
-<div id="fexp-output"></div>
-
-<hr style="margin:1.6rem 0;border:none;border-top:1px solid var(--border);">
-
-<hr style="border:0; border-top:2px solid var(--deep-green); opacity:0.25; margin:2.4rem 0 1.2rem;">
-<div id="selfother-block">
-
-  <hr style="border:0; border-top:2px solid var(--deep-green,#2a6e70); opacity:0.25; margin:2rem 0 1.4rem;">
-  <h2 style="margin-top:0;">Self versus other learning</h2>
-  <p class="prose" style="color: var(--text-muted); max-width:60rem;">
-    One question: when a study contrasts learning about, for or from oneself with learning about, for or
-    from someone else, how is that contrast built into the task and the model? Every study here makes the
-    contrast explicit, in any model family. The matrix is the overview; the filters and the second block
-    are there when a particular cut is needed. Click a cell or a chip to narrow the list, and a study to
-    open it.
-  </p>
-<div id="so-stats" class="so-stats" style="display:flex; flex-wrap:wrap; gap:0.8rem; margin:1rem 0;"></div>
-
-
-  <div id="so-view-1">
-  <div style="display:grid; grid-template-columns: minmax(0,1fr); gap:1.4rem;">
-    <div>
-      <h3 style="margin:0 0 0.3rem;">Operationalization &times; outcome valence</h3>
-      <p class="prose" style="color:var(--text-muted); font-size:0.9rem; margin:0 0 0.6rem;">
-        Rows: what is learned for or about whom. Columns: valence of the learned outcome. A study can appear in
-        more than one cell. Click a cell to filter.</p>
-      <div id="so-matrix" style="overflow-x:auto;"></div>
-    </div>
-
-    <details class="filter-dd" style="margin-top:0.2rem;">
-      <summary><span class="filter-name">Narrow the list: operationalization, cost, what is learned, model scope</span></summary>
-      <div class="filter-dd-body" style="display:flex; flex-direction:column; gap:0.8rem; padding-top:0.5rem;">
-        <div><div style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0.25rem;">Headline operationalization</div>
-          <div id="so-named" class="filter-bar" style="display:flex; flex-wrap:wrap; gap:0.5rem;"></div></div>
-        <div style="display:flex; flex-wrap:wrap; gap:1.6rem;">
-          <div><div style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0.25rem;">Cost borne by the learner</div>
-            <div id="so-cost" class="filter-bar" style="display:flex; flex-wrap:wrap; gap:0.4rem;"></div></div>
-          <div><div style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0.25rem;">What is learned</div>
-            <div id="so-learn" class="filter-bar" style="display:flex; flex-wrap:wrap; gap:0.4rem;"></div></div>
-          <div><div style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0.25rem;">Model and scope</div>
-            <div id="so-flags" class="filter-bar" style="display:flex; flex-wrap:wrap; gap:0.4rem;"></div></div>
-        </div>
-      </div>
-    </details>
-  </div>
-
-  </div>
-  <details id="so-view-2-wrap" style="margin-top:1rem;"><summary style="cursor:pointer; font-weight:600; color:var(--deep-green);">What each party receives, and the conflict structure</summary><div id="so-view-2">
-  <div style="margin-top:1.6rem; border-top:1px solid var(--border,#dde3e1); padding-top:1.1rem;">
-    <h3 style="margin:0 0 0.3rem;">Self vs other outcome structure</h3>
-    <p class="prose" style="color:var(--text-muted); font-size:0.9rem; margin:0 0 0.7rem;">
-      How the two parties' outcomes are coupled. <strong>Independent-blocked</strong>: self and other learned in separate blocks.
-      <strong>Single-party</strong>: only one party has an outcome (vicarious or mentalizing). <strong>Joint-conflict</strong>: one
-      choice trades the learner's benefit against a cost to the other, as in the moral-conflict designs (Rhoads, Fornari, Christopoulos&hellip;).</p>
-    <div id="so-coupling" class="filter-bar" style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.8rem;"></div>
-    <h4 style="margin:0 0 0.4rem;">Conflict quadrants presented <span style="font-weight:normal; color:var(--text-muted); font-size:0.85rem;">(joint-conflict designs)</span></h4>
-    <div id="so-quad" class="filter-bar" style="display:flex; flex-wrap:wrap; gap:0.4rem;"></div>
-  </div>
-
-  <div style="margin-top:1.3rem; display:flex; flex-wrap:wrap; gap:1.8rem;">
-    <div>
-      <h3 style="margin:0 0 0.3rem;">Self&ndash;other boundary subtype</h3>
-      <p class="prose" style="color:var(--text-muted); font-size:0.85rem; margin:0 0 0.5rem; max-width:26rem;">
-        For studies whose core question is the self&ndash;other <em>representational</em> distinction.</p>
-      <div id="so-boundary" class="filter-bar" style="display:flex; flex-wrap:wrap; gap:0.4rem;"></div>
-    </div>
-    <div>
-      <h3 style="margin:0 0 0.3rem;">What each party receives</h3>
-      <p class="prose" style="color:var(--text-muted); font-size:0.85rem; margin:0 0 0.5rem; max-width:24rem;">
-        Learner's outcome (rows) &times; other's outcome (cols). Off-diagonal = asymmetric designs (e.g. self-money / other-pain). Click to filter.</p>
-      <div id="so-outcome-grid" style="overflow-x:auto;"></div>
-      <p class="prose" style="color:var(--text-muted); font-size:0.78rem; margin:0.5rem 0 0; max-width:24rem;">
-        <strong>pain</strong> = pain/electric shock &middot; <strong>noise</strong> = aversive noise &middot;
-        <strong>perf.&nbsp;fb</strong> = performance feedback (e.g. percentile rank on an estimation task) &middot;
-        <strong>social&nbsp;fb</strong> = social feedback (e.g. approval, trait ratings) &middot;
-        <strong>none</strong> = no material outcome to that party (pure belief / mentalizing).</p>
-    </div>
-  </div>
-
-  </div>
-  <div style="display:flex; align-items:center; gap:0.8rem; margin:1.4rem 0 0.5rem;">
-    <h3 style="margin:0;">Studies <span id="so-count" style="color:var(--text-muted); font-weight:normal;"></span></h3>
-    <span id="so-clear" class="pill" style="cursor:pointer;">Clear filters</span>
-  </div>
-  <div id="so-list" class="so-list"></div>
-
-</div>
-<h2 style="margin-top: 2.4rem;">How the study space fits together</h2>
-<p class="prose" style="color: var(--text-muted); margin-bottom: 0.5rem;">
-Each study is traced from its topic, through its task and the winning class of learning algorithm, to where the
-social variable enters the model and, for studies with peak coordinates, the regions with a reported peak. Hover a
-block to trace its studies across the columns, or click it to open them in the Papers tab. A study with several
-topics or regions is counted under each, so column totals exceed the study count.
-</p>
-<div id="maps-flow-wrap" style="background: white; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 0.6rem 0.8rem; position: relative; overflow-x: auto; margin-bottom: 2rem;">
-  <svg id="maps-flow" style="width: 100%; min-width: 900px; height: 560px; display: block;"></svg>
-  <div id="maps-flow-tip" style="position:absolute; pointer-events:none; opacity:0; background: rgba(45,42,38,0.95); color: white; padding: 0.4rem 0.6rem; border-radius: var(--radius); font-size: 0.82rem; max-width: 300px; transition: opacity 0.1s;"></div>
-</div>
-</div><!--/maps-pane-atlas-->
 
 <!-- Open questions / empty-cells view moved to the "What is social learning?" tab (below the explorer). -->
 
 
 <div class="maps-pane" id="maps-pane-sandbox" style="display:none;">
 <hr style="border:0; border-top:2px solid var(--deep-green,#2a6e70); opacity:0.25; margin:2rem 0 1.4rem;">
-<h2 style="margin-top: 0;">Simulation Sandbox: interactive widgets</h2>
+<h2 style="margin-top: 0;">Simulations</h2>
 <p class="prose" style="color: var(--text-muted);">
 Three interactive tools for the study space, the shared vocabulary and the data.
 Click a heading to expand or collapse a section.
@@ -2552,7 +2521,6 @@ Click a heading to expand or collapse a section.
 </details>
 
 </div><!--/maps-pane-sandbox-->
-<!--/maps-pane-selfother-->
 
 <!-- Selected readings sub-tab removed from Study maps (now on the "What is social learning?" tab). -->
 
@@ -2725,7 +2693,7 @@ Email it to
 
 <!-- ================= ABOUT ================= -->
 <section class="page" id="page-about">
-<h1>About this review</h1>
+<h1>About the review</h1>
 <div class="prose">
 <p>
 This living systematic review covers computational models of social learning:
@@ -2737,8 +2705,8 @@ with <strong><span class="live-n-studies">699</span> studies</strong>, <span cla
 three levels of analysis</a> (computational, algorithmic, implementation) and
 by a shared <strong>source, target, and setting</strong> vocabulary, which
 exposes gaps and cross-cutting patterns. The
-<a href="#" data-page="framework">What is social learning?</a> tab describes
-the vocabulary and gives a walk-through.
+<a href="#" data-page="vocabulary">vocabulary page</a> defines the source, target and setting categories, and
+the <a href="#" data-page="walkthrough">walkthrough</a> steps through them.
 </p>
 
 <h3>People</h3>
@@ -2798,65 +2766,7 @@ USA.
 <h3>Generating new research questions</h3>
 <p>To <strong>find open questions</strong>, start with the Open questions section under <a href="#" onclick="showPage('maps');setTimeout(()=>switchMapsTab('frontier'),60);return false;">Study maps &rarr; Research frontier</a>, which lists empty cells in the source/target vocabulary, under-sampled brain regions, and studies that do not yet isolate a social parameter. The Task paradigms heatmap shows which paradigms have and have not been used for which topics. The Models &amp; parameters tab shows how learning has been modeled and where models are few. The Timeline shows when the field grew and when its methods shifted.</p>
 
-<div id="resources">
-<h3>Resources: getting started with computational modeling of social learning</h3>
-<p>The resources we most often recommend to a reader new to this area,
-starting with this review.</p>
 
-<h4 style="margin-top: 1rem; color: var(--teal-dark);">This review</h4>
-<ul>
-  <li><strong>This website.</strong> Every study card links to the original
-    paper and, where the authors shared them, to <strong>task code and
-    data</strong>. Use the <a href="#" data-page="papers">Papers</a> tab to
-    find paradigms and implementations.</li>
-</ul>
-
-<h4 style="margin-top: 1rem; color: var(--teal-dark);">Courses &amp; tutorials</h4>
-<ul>
-  <li><a href="https://github.com/shawnrhoads/gu-psyc-347" target="_blank"><strong>Computational Models of Human Social Behavior &amp; Neuroscience</strong></a>
-    (PSYC 347, Shawn Rhoads, Georgetown): full course materials with lecture
-    notes, code labs, and reading lists, a starting point for the kinds of
-    models in this study space.</li>
-  <li><a href="https://compneuro.neuromatch.io/tutorials/intro.html" target="_blank"><strong>Neuromatch Academy: Computational Neuroscience</strong></a>:
-    free interactive tutorials on linear systems, reinforcement learning,
-    Bayesian models, fMRI analysis, and decision-making.</li>
-  <li><a href="https://compsoc.neuromatch.io/" target="_blank"><strong>Neuromatch Academy: Computational Social Science</strong></a>:
-    a second track on agent-based and game-theoretic models.</li>
-  <li><a href="https://principlesofcomputation.com/" target="_blank"><strong>Principles of Computation in Neuroscience</strong></a>
-    (Anne Churchland and colleagues): interactive textbook on the
-    computational level of brain analysis.</li>
-</ul>
-
-<h4 style="margin-top: 1rem; color: var(--teal-dark);">Modeling toolboxes</h4>
-<ul>
-  <li><a href="https://github.com/sjgershm/mfit" target="_blank"><strong>mfit</strong></a>:
-    model-fitting toolbox by Sam Gershman, used by many studies in the study
-    space for likelihood-based parameter estimation.</li>
-  <li><a href="https://github.com/shawnrhoads/pyEM" target="_blank"><strong>pyEM</strong></a>:
-    Python implementation of expectation–maximization hierarchical Bayesian
-    model fitting, useful for parameter and model recovery.</li>
-  <li><a href="https://www.tnu.ethz.ch/en/software/tapas.html" target="_blank"><strong>TAPAS / HGF toolbox</strong></a>:
-    Hierarchical Gaussian Filter implementations, used by the HGF studies in
-    the study space.</li>
-</ul>
-
-<h4 style="margin-top: 1rem; color: var(--teal-dark);">Other resources</h4>
-<ul>
-  <li><a href="https://github.com/KempnerInstitute/nicewebrl" target="_blank"><strong>nicewebrl</strong></a>
-    (Wilka Carvalho, Kempner Institute): Python framework for deploying
-    naturalistic cognitive-science experiments and AI agents in the
-    browser.</li>
-  <li><a href="https://andysbrainbook.readthedocs.io/" target="_blank"><strong>Andy's Brain Book</strong></a>:
-    fMRI analysis tutorials in AFNI, FSL, SPM, and fMRIPrep.</li>
-  <li><a href="https://nilearn.github.io/" target="_blank"><strong>nilearn</strong></a>:
-    Python neuroimaging toolbox, used to render the brain maps on this
-    site.</li>
-</ul>
-<p style="font-size: 0.88rem; color: var(--text-muted);">
-To suggest a resource, email
-<a href="mailto:compsocialreview@gmail.com">compsocialreview@gmail.com</a>.
-</p>
-</div><!--/rd-resources-->
 
 <h3>Want to contribute or collaborate?</h3>
 <p>We welcome help. Get in touch if you want to:</p>
@@ -2927,6 +2837,70 @@ the linked paper, the primary source. The site is its companion.
 </div>
 </section>
 
+<section class="page" id="page-resources">
+<h1>Resources</h1>
+<div class="prose">
+<div id="resources">
+<p class="prose" style="color: var(--text-muted);">Courses, tutorials and software for computational modeling of social learning.</p>
+
+<h4 style="margin-top: 1rem; color: var(--teal-dark);">This review</h4>
+<ul>
+  <li><strong>This website.</strong> Every study card links to the original
+    paper and, where the authors shared them, to <strong>task code and
+    data</strong>. Use the <a href="#" data-page="papers">Papers</a> tab to
+    find paradigms and implementations.</li>
+</ul>
+
+<h4 style="margin-top: 1rem; color: var(--teal-dark);">Courses &amp; tutorials</h4>
+<ul>
+  <li><a href="https://github.com/shawnrhoads/gu-psyc-347" target="_blank"><strong>Computational Models of Human Social Behavior &amp; Neuroscience</strong></a>
+    (PSYC 347, Shawn Rhoads, Georgetown): full course materials with lecture
+    notes, code labs, and reading lists, a starting point for the kinds of
+    models in this study space.</li>
+  <li><a href="https://compneuro.neuromatch.io/tutorials/intro.html" target="_blank"><strong>Neuromatch Academy: Computational Neuroscience</strong></a>:
+    free interactive tutorials on linear systems, reinforcement learning,
+    Bayesian models, fMRI analysis, and decision-making.</li>
+  <li><a href="https://compsoc.neuromatch.io/" target="_blank"><strong>Neuromatch Academy: Computational Social Science</strong></a>:
+    a second track on agent-based and game-theoretic models.</li>
+  <li><a href="https://principlesofcomputation.com/" target="_blank"><strong>Principles of Computation in Neuroscience</strong></a>
+    (Anne Churchland and colleagues): interactive textbook on the
+    computational level of brain analysis.</li>
+</ul>
+
+<h4 style="margin-top: 1rem; color: var(--teal-dark);">Modeling toolboxes</h4>
+<ul>
+  <li><a href="https://github.com/sjgershm/mfit" target="_blank"><strong>mfit</strong></a>:
+    model-fitting toolbox by Sam Gershman, used by many studies in the study
+    space for likelihood-based parameter estimation.</li>
+  <li><a href="https://github.com/shawnrhoads/pyEM" target="_blank"><strong>pyEM</strong></a>:
+    Python implementation of expectation–maximization hierarchical Bayesian
+    model fitting, useful for parameter and model recovery.</li>
+  <li><a href="https://www.tnu.ethz.ch/en/software/tapas.html" target="_blank"><strong>TAPAS / HGF toolbox</strong></a>:
+    Hierarchical Gaussian Filter implementations, used by the HGF studies in
+    the study space.</li>
+</ul>
+
+<h4 style="margin-top: 1rem; color: var(--teal-dark);">Other resources</h4>
+<ul>
+  <li><a href="https://github.com/KempnerInstitute/nicewebrl" target="_blank"><strong>nicewebrl</strong></a>
+    (Wilka Carvalho, Kempner Institute): Python framework for deploying
+    naturalistic cognitive-science experiments and AI agents in the
+    browser.</li>
+  <li><a href="https://andysbrainbook.readthedocs.io/" target="_blank"><strong>Andy's Brain Book</strong></a>:
+    fMRI analysis tutorials in AFNI, FSL, SPM, and fMRIPrep.</li>
+  <li><a href="https://nilearn.github.io/" target="_blank"><strong>nilearn</strong></a>:
+    Python neuroimaging toolbox, used to render the brain maps on this
+    site.</li>
+</ul>
+<p style="font-size: 0.88rem; color: var(--text-muted);">
+To suggest a resource, email
+<a href="mailto:compsocialreview@gmail.com">compsocialreview@gmail.com</a>.
+</p>
+</div><!--/rd-resources-->
+</div>
+</section>
+
+
 
 <div id="paper-modal" onclick="if(event.target===this) closePaperModal()" role="dialog" aria-modal="true">
   <div class="modal-card">
@@ -2939,6 +2913,9 @@ the linked paper, the primary source. The site is its companion.
     </div>
     <div class="modal-body" id="modal-body"></div>
   </div>
+</div>
+<div id="scard-modal" onclick="if(event.target===this) closeSummaryCard()" role="dialog" aria-modal="true" aria-label="Paper summary">
+  <div class="scard-box"><button class="scard-close" onclick="closeSummaryCard()" aria-label="Close">×</button><div id="scard-body"></div></div>
 </div>
 <footer>
 <div style="max-width:760px;margin:0 auto 0.6rem;color:var(--text-muted);font-size:0.8rem;line-height:1.45;">
@@ -3046,8 +3023,11 @@ const FILTER_STATE = {
 // ==========================================================
 // Routing (single-page)
 // ==========================================================
+// Retired page names and where they now lead (2026-12-14)
+const PAGE_ALIAS = { framework: 'vocabulary', 'what-is-social-learning': 'vocabulary', walk: 'walkthrough', video: 'film' };
 function showPage(name, push=true) {
   if (name === 'home2') name = 'home';   // the second home page was retired 2026-10-22
+  name = PAGE_ALIAS[name] || name;        // retired routes (2026-12-14)
   document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
   const target = document.getElementById('page-' + name);
   if (target) target.classList.add('active');
@@ -3055,7 +3035,7 @@ function showPage(name, push=true) {
     a.classList.toggle('active', a.dataset.page === name);
   });
   window.scrollTo({top: 0, behavior: 'auto'});
-  if (name === 'framework') {
+  if (name === 'vocabulary') {
     try { renderFrameworkReadings(); } catch (e) {}
     setTimeout(() => {
       try {
@@ -3071,6 +3051,7 @@ function showPage(name, push=true) {
   // the hidden pages that were split off the framework page (2026-12-14)
   if (name === 'readings') { try { renderFrameworkReadings(); } catch (e) {} }
   if (name === 'film') { setTimeout(() => { try { renderStory(); } catch (e) {} }, 50); }
+  if (name === 'toolbox') { setTimeout(() => { try { initToolbox(); } catch (e) { console.error('toolbox:', e); } }, 50); }
   if (push && name === 'paper') return;
   if (push) pushViewState({page: name});
 }
@@ -3093,6 +3074,8 @@ var BOOT_PAPER = ((location.hash || '').match(/^#paper\/([A-Za-z0-9_]+)$/) || []
 function parseViewHash(h) {
   const parts = (h || '').replace(/^#/, '').split('/');
   const v = { page: parts[0] || 'home', mtab: 'network', region: '' };
+  if (PAGE_ALIAS[v.page]) v.page = PAGE_ALIAS[v.page];
+  if (v.page === 'maps' && parts[1] === 'tasks' && parts[2] === 'toolbox') return { page: 'toolbox', mtab: 'network', region: '' };
   if (v.page === 'paper') v.slug = parts[1] || '';
   if (v.page === 'maps') { v.mtab = parts[1] || 'network'; const m = (parts[2] || '').match(/^region=(.*)$/); if (m) { try { v.region = decodeURIComponent(m[1]); } catch (e) { v.region = m[1]; } } }
   return v;
@@ -3146,10 +3129,11 @@ const SITE_DESTINATIONS = [
   { label: 'Models & parameters', sub: 'model families, parameters, interventions', kw: ['model', 'parameter', 'family', 'rl', 'bayesian', 'intervention', 'learning rate', 'self-report'], run: () => { showPage('maps'); switchMapsTab('models'); } },
   { label: 'Research frontier', sub: 'gaps, open questions, replicated findings', kw: ['frontier', 'gap', 'gaps', 'future', 'open question', 'consensus', 'finding', 'replicated'], run: () => { showPage('maps'); switchMapsTab('frontier'); } },
   { label: 'Study-to-Study Map and Study Network Map', sub: 'shared-tag links between studies (Study topic maps)', kw: ['atlas', 'related', 'similar', 'shared tags', 'connections', 'relate'], run: () => { showPage('maps'); switchMapsTab('network'); setTimeout(() => { const a = document.getElementById('maps-pane-atlas'); if (a) a.scrollIntoView({ behavior: 'smooth' }); }, 200); } },
-  { label: 'Simulation sandbox', sub: 'interactive widgets', kw: ['sandbox', 'simulation', 'pooling', 'widget'], run: () => { showPage('maps'); switchMapsTab('models'); setTimeout(() => { const a = document.getElementById('maps-pane-sandbox'); if (a) a.scrollIntoView({ behavior: 'smooth' }); }, 200); } },
-  { label: 'Self versus other learning', sub: 'operationalizations, conflict, boundary', kw: ['self', 'other', 'prosocial', 'harm', 'altruism', 'conflict', 'boundary'], run: () => { showPage('maps'); switchMapsTab('selfother'); } },
-  { label: 'What is social learning?', sub: 'walk-through and the source, target and setting vocabulary', kw: ['framework', 'learn', 'intro', 'definition', 'vocabulary', 'source', 'target', 'setting', 'walk-through'], run: () => { showPage('framework'); } },
-  { label: 'Resources', sub: 'courses, tutorials and modeling toolboxes (About page)', kw: ['resource', 'course', 'tutorial', 'toolbox', 'getting started', 'reading'], run: () => { showPage('about'); setTimeout(() => { const r = document.getElementById('resources'); if (r) r.scrollIntoView({ behavior: 'smooth' }); }, 80); } },
+  { label: 'Walkthrough', sub: 'six steps from learning alone to learning about groups', kw: ['walkthrough', 'walk-through', 'intro', 'learn', 'step'], run: () => { showPage('walkthrough'); } },
+  { label: 'Source, Target and Setting Vocabulary', sub: 'the categories each study is coded on', kw: ['framework', 'vocabulary', 'source', 'target', 'setting', 'definition', 'content'], run: () => { showPage('vocabulary'); } },
+  { label: 'Video', sub: 'an animated film of one learner\'s day', kw: ['video', 'film', 'movie', 'story', 'day'], run: () => { showPage('film'); } },
+  { label: 'About the review', sub: 'scope, people, citation', kw: ['about', 'people', 'cite', 'citation', 'team', 'contact'], run: () => { showPage('about'); } },
+  { label: 'Resources', sub: 'courses, tutorials and modeling software', kw: ['resource', 'course', 'tutorial', 'toolbox', 'getting started', 'reading', 'software'], run: () => { showPage('resources'); } },
   { label: 'Submit a paper or correction', sub: '', kw: ['submit', 'correction', 'add', 'error', 'contribute'], run: () => { showPage('submit'); } },
 ];
 function siteSearchToggle(open) {
@@ -3819,7 +3803,7 @@ function clearAllFilters() {
   FILTER_STATE.cellSource = null;
   FILTER_STATE.cellTarget = null;
   FILTER_STATE.idLabel = '';
-  document.querySelectorAll('.pill.active:not(.maps-tab):not(.net-sub)').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.pill.active:not(.maps-tab):not(.net-sub):not(.sf-pill):not(.rtop)').forEach(p => p.classList.remove('active'));
   const si = document.getElementById('search-input'); if (si) si.value = '';
   const ymin = document.getElementById('year-min'); if (ymin) ymin.value = '';
   const ymax = document.getElementById('year-max'); if (ymax) ymax.value = '';
@@ -4042,6 +4026,113 @@ document.addEventListener('click', e => {
   if (!t) return;
   const c = CLICK_SETS[+t.dataset.cs];
   if (c) { e.preventDefault(); e.stopPropagation(); openStudiesInPapers(c.ids, c.label); }
+}, true);
+
+// SIDEFILTERSTART: page-local filter panels for Study topic maps and the Brain map (2026-12-14).
+// Each scope keeps its own selections. Nothing here reads or writes FILTER_STATE, so the Papers
+// filters no longer change other pages.
+const SIDE_FILTERS = {};
+function sfNorm(v) { return String(v == null ? '' : v).trim(); }
+function sfTally(d) {
+  const m = new Map();
+  STUDIES.forEach(s => { new Set((d.get(s) || []).map(sfNorm).filter(Boolean)).forEach(v => m.set(v, (m.get(v) || 0) + 1)); });
+  let arr = [...m.entries()].filter(e => e[1] >= (d.min || 1));
+  if (d.order) arr.sort((a, b) => { const ia = d.order.indexOf(a[0]), ib = d.order.indexOf(b[0]); return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib); });
+  else arr.sort((a, b) => b[1] - a[1]);
+  return arr;
+}
+function sideFilterInit(scope, hostId, groups, onChange) {
+  const host = document.getElementById(hostId);
+  if (!host) return;
+  const st = SIDE_FILTERS[scope] || { sel: {}, yearMin: null, yearMax: null };
+  SIDE_FILTERS[scope] = st;
+  st.onChange = onChange;
+  if (st.built) { sideFilterCounts(scope); return; }
+  st.defs = groups.flatMap(g => g.defs);
+  st.defs.forEach(d => { if (!st.sel[d.key]) st.sel[d.key] = new Set(); });
+  let html = '<div class="pm-side-label">Filters</div><div class="pm-hint" style="margin:0.15rem 0 0.6rem;">These filters apply to this page only.</div>'
+    + '<div class="pm-year-row" style="margin-bottom:0.7rem;"><span>Years</span><input type="number" class="year-input" data-sfy="min" placeholder="from" min="1990" max="2030"><span>to</span><input type="number" class="year-input" data-sfy="max" placeholder="to" min="1990" max="2030"></div>';
+  groups.forEach(g => {
+    html += `<div class="filter-group"><div class="filter-group-label">${escHtml(g.label)}</div><div class="filter-grid">`;
+    g.defs.forEach(d => {
+      const vals = sfTally(d);
+      html += `<details class="filter-dd"><summary><span class="filter-name">${escHtml(d.label)}</span><span class="filter-counter" data-sfc="${escHtml(d.key)}"></span></summary>`
+        + `<div class="filter-dd-body"${vals.length > 14 ? ' style="max-height:240px;overflow-y:auto;"' : ''}>`
+        + vals.map(([v, n]) => `<span class="pill sf-pill" data-sfk="${escHtml(d.key)}" data-sfv="${escHtml(v)}">${escHtml(v)}<span class="sf-n">${n}</span></span>`).join('')
+        + '</div></details>';
+    });
+    html += '</div></div>';
+  });
+  html += '<div class="pm-hint" data-sf-status></div><button type="button" class="pill" data-sf-clear style="margin-top:0.4rem;cursor:pointer;">Clear filters</button>';
+  host.innerHTML = html;
+  st.built = true;
+  host.addEventListener('click', e => {
+    const p = e.target.closest('.sf-pill');
+    if (p) {
+      const set = st.sel[p.dataset.sfk], v = p.dataset.sfv;
+      if (set.has(v)) set.delete(v); else set.add(v);
+      p.classList.toggle('active', set.has(v));
+      sideFilterChanged(scope);
+      return;
+    }
+    if (e.target.closest('[data-sf-clear]')) {
+      Object.values(st.sel).forEach(x => x.clear()); st.yearMin = st.yearMax = null;
+      host.querySelectorAll('.sf-pill.active').forEach(x => x.classList.remove('active'));
+      host.querySelectorAll('[data-sfy]').forEach(x => { x.value = ''; });
+      sideFilterChanged(scope);
+    }
+  });
+  host.querySelectorAll('[data-sfy]').forEach(inp => inp.addEventListener('change', () => {
+    const v = inp.value ? parseInt(inp.value, 10) : null;
+    if (inp.dataset.sfy === 'min') st.yearMin = v; else st.yearMax = v;
+    sideFilterChanged(scope);
+  }));
+  sideFilterCounts(scope);
+}
+function sideFilterPass(scope, s) {
+  const st = SIDE_FILTERS[scope];
+  if (!st || !st.defs) return true;
+  if (st.yearMin !== null || st.yearMax !== null) {
+    const y = parseInt(s.year, 10);
+    if (!y) return false;
+    if (st.yearMin !== null && y < st.yearMin) return false;
+    if (st.yearMax !== null && y > st.yearMax) return false;
+  }
+  for (const d of st.defs) {
+    const set = st.sel[d.key];
+    if (!set || !set.size) continue;
+    if (!(d.get(s) || []).map(sfNorm).some(v => set.has(v))) return false;
+  }
+  return true;
+}
+function sideFilterActive(scope) {
+  const st = SIDE_FILTERS[scope];
+  if (!st || !st.defs) return 0;
+  let n = Object.values(st.sel).reduce((a, x) => a + x.size, 0);
+  if (st.yearMin !== null) n++;
+  if (st.yearMax !== null) n++;
+  return n;
+}
+function sideFilterCounts(scope) {
+  const st = SIDE_FILTERS[scope];
+  if (!st || !st.built) return;
+  const host = document.querySelector(`[data-sf-scope="${scope}"]`);
+  if (!host) return;
+  host.querySelectorAll('[data-sfc]').forEach(el => { const n = (st.sel[el.dataset.sfc] || new Set()).size; el.textContent = n ? n : ''; });
+  const n = STUDIES.filter(x => sideFilterPass(scope, x)).length;
+  const stEl = host.querySelector('[data-sf-status]');
+  if (stEl) stEl.textContent = sideFilterActive(scope) ? `${n} of ${STUDIES.length} studies match.` : `All ${STUDIES.length} studies.`;
+}
+function sideFilterChanged(scope) {
+  sideFilterCounts(scope);
+  const st = SIDE_FILTERS[scope];
+  try { if (st && st.onChange) st.onChange(); } catch (e) { console.error('side filter ' + scope + ':', e); }
+}
+// SIDEFILTEREND
+document.addEventListener('toggle', e => {
+  if (e.target && e.target.id === 'models-more' && e.target.open) {
+    setTimeout(() => { try { renderDomainModelHeatmap(); } catch (err) {} try { initWilka(); } catch (err) {} }, 30);
+  }
 }, true);
 
 function passesFilters(s) {
@@ -4625,11 +4716,11 @@ function renderStudies() {
   const byPaper = groupByPaper(filtered);
   sortPapers(byPaper);
   const list = document.getElementById('study-list');
-  list.innerHTML = byPaper.slice(0, 300).map(paperCard).join('');
+  list.innerHTML = byPaper.slice(0, 300).map(paperRow).join('');
   if (byPaper.length > 300) {
     list.innerHTML += `<div class="loading">Showing first 300 papers; refine filters to see more.</div>`;
   }
-  typesetTex(list);
+  bindPaperRows(list);
   try { renderYearHist(); } catch (e) { console.warn('year histogram:', e); }
   // Update count to show papers + studies
   document.getElementById('study-count').innerHTML =
@@ -5072,64 +5163,133 @@ function renderRegionGrid() {
   });
 }
 
-function clearRegionDetail() {
-  document.getElementById('region-detail').innerHTML = '';
-  document.querySelectorAll('.region-card').forEach(c => { c.style.borderColor = 'var(--border)'; c.style.background = 'white'; });
-  const iframe = document.getElementById('brain-iframe');
-  if (iframe && iframe.contentWindow) iframe.contentWindow.postMessage({ type: 'brainFilter', by: 'region', value: '__all__' }, '*');
+// BRAINSELSTART: region selector, page-local filters and the study rows under the brain (2026-12-14)
+let BRAIN_SEL = [];
+let STUDY_REGIONS = null;   // study_id -> [region names]
+const REGION_FULL = {
+  vmPFC: 'ventromedial prefrontal cortex', mPFC: 'medial prefrontal cortex', dmPFC: 'dorsomedial prefrontal cortex',
+  OFC: 'orbitofrontal cortex', ACC: 'anterior cingulate cortex', sgACC: 'subgenual anterior cingulate cortex',
+  dACC: 'dorsal anterior cingulate cortex', AI: 'anterior insula', insula: 'insula', TPJ: 'temporoparietal junction',
+  rTPJ: 'right temporoparietal junction', pSTS: 'posterior superior temporal sulcus', striatum: 'striatum',
+  caudate: 'caudate nucleus', putamen: 'putamen', VS: 'ventral striatum', NAcc: 'nucleus accumbens',
+  amygdala: 'amygdala', hippocampus: 'hippocampus', dlPFC: 'dorsolateral prefrontal cortex', IFG: 'inferior frontal gyrus',
+  PCC: 'posterior cingulate cortex', precuneus: 'precuneus', thalamus: 'thalamus', cerebellum: 'cerebellum'
+};
+function brainRegionsData() {
+  if (!BRAIN_REGIONS) { try { BRAIN_REGIONS = decodeB64Json(BRAIN_REGIONS_B64); } catch (e) { BRAIN_REGIONS = { regions: [] }; } }
+  if (!STUDY_REGIONS) {
+    STUDY_REGIONS = {};
+    BRAIN_REGIONS.regions.forEach(r => r.papers.forEach(p => { (STUDY_REGIONS[p.study_id] = STUDY_REGIONS[p.study_id] || []).push(r.name); }));
+  }
+  return BRAIN_REGIONS;
 }
-function showRegionDetail(regionName, push = true) {
-  if (!BRAIN_REGIONS) { try { BRAIN_REGIONS = decodeB64Json(BRAIN_REGIONS_B64); } catch (e) { return; } }
-  const r = BRAIN_REGIONS.regions.find(x => x.name === regionName);
-  if (!r) return;
-  if (push) pushViewState({page: 'maps', mtab: 'brain', region: regionName}); else VIEW_STATE.region = regionName;
-  // 1) Swap the iframe to the per-region brain map
-  const iframe = document.getElementById('brain-iframe');
-  if (iframe && iframe.contentWindow) {
-    // Filter the 3D explorer to this region (no iframe reload).
-    iframe.contentWindow.postMessage({ type: 'brainFilter', by: 'region', value: regionName }, '*');
-  }
-  const tsel = document.getElementById('topic-select');
-  if (tsel) tsel.value = '';
-  const viewName = document.getElementById('brain-view-name');
-  if (viewName) {
-    viewName.textContent = `${regionName} only · ${r.papers.length} stud${r.papers.length===1?'y':'ies'}`;
-  }
-  const reset = document.getElementById('brain-reset');
-  if (reset) reset.style.display = '';
-  // Highlight the active card
-  document.querySelectorAll('.region-card').forEach(c => {
-    c.style.borderColor = c.dataset.region === regionName ? 'var(--sage-dark)' : 'var(--border)';
-    c.style.background = c.dataset.region === regionName ? 'var(--sage-light)' : 'white';
+function initBrainSideFilters() {
+  brainRegionsData();
+  sideFilterInit('brain', 'brain-side', [
+    { label: 'Regions', defs: [
+      { key: 'net', label: 'Network of the reported regions', get: s => [...new Set((STUDY_REGIONS[s.study_id] || []).flatMap(r => regionNetworks(r).map(n => n.name)))] },
+      { key: 'analysis', label: 'fMRI analysis', get: s => [s.analysis_type_clean].filter(x => x && x !== 'N/A') },
+      { key: 'coords', label: 'Peak coordinates', get: s => [String(s.has_coordinates).toUpperCase() === 'TRUE' ? 'reported' : 'not reported'], order: ['reported', 'not reported'] },
+    ] },
+    { label: 'Papers', defs: [
+      { key: 'topic', label: 'Topic (broad)', get: s => sfList(s.v4_topic_broad_list).filter(t => t !== 'uncategorized') },
+      { key: 'fam', label: 'Model family', get: s => [s.NEW_mf_family] },
+      { key: 'pop', label: 'Population', get: s => [s.NEW_population_class].filter(x => x && x !== 'Unclear') },
+      { key: 'method', label: 'Method', get: s => [shortMethod(s)] },
+    ] },
+  ], () => { brainPostSelection(); brainRenderStudies(); });
+}
+function initRegionSelector() {
+  const R = brainRegionsData();
+  const top = document.getElementById('rsel-top');
+  if (!top) return;
+  const sorted = [...R.regions].sort((a, b) => b.papers.length - a.papers.length);
+  top.innerHTML = sorted.slice(0, 10).map(r => `<span class="pill rtop" data-r="${escHtml(r.name)}" title="${escHtml(REGION_FULL[r.name] || r.name)}">${escHtml(r.name)}</span>`).join('');
+  if (top._wired) return;
+  top._wired = true;
+  const bif = document.getElementById('brain-iframe');
+  if (bif) bif.addEventListener('load', () => setTimeout(brainPostSelection, 300));
+  top.addEventListener('click', e => { const c = e.target.closest('.rtop'); if (c) brainToggleRegion(c.dataset.r); });
+  const inp = document.getElementById('rsel-input'), sug = document.getElementById('rsel-sugg');
+  let hits = [], cur = 0;
+  const show = () => {
+    const q = inp.value.trim().toLowerCase();
+    if (!q) { sug.hidden = true; return; }
+    hits = sorted.filter(r => r.name.toLowerCase().includes(q) || (REGION_FULL[r.name] || '').toLowerCase().includes(q));
+    cur = 0;
+    if (!hits.length) { sug.innerHTML = '<div style="color:var(--text-muted);cursor:default;">No region matches.</div>'; sug.hidden = false; return; }
+    sug.innerHTML = hits.map((r, k) => `<div data-r="${escHtml(r.name)}" class="${k === 0 ? 'on' : ''}">${escHtml(r.name)}<span class="rs-full">${escHtml(REGION_FULL[r.name] || '')} · ${r.papers.length} studies</span></div>`).join('');
+    sug.hidden = false;
+  };
+  const pick = name => { if (name && !BRAIN_SEL.includes(name)) brainToggleRegion(name); inp.value = ''; sug.hidden = true; };
+  inp.addEventListener('input', show);
+  inp.addEventListener('focus', show);
+  inp.addEventListener('keydown', e => {
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault(); if (!hits.length) return;
+      cur = (cur + (e.key === 'ArrowDown' ? 1 : hits.length - 1)) % hits.length;
+      sug.querySelectorAll('[data-r]').forEach((d, k) => d.classList.toggle('on', k === cur));
+    } else if (e.key === 'Enter') { e.preventDefault(); if (hits[cur]) pick(hits[cur].name); }
+    else if (e.key === 'Escape') { sug.hidden = true; }
   });
-  // 2) Render paper list as before
-  const detail = document.getElementById('region-detail');
-  // Sort papers alphabetically by citation
-  const papers = [...r.papers].sort((a,b) => (a.citation || '').localeCompare(b.citation || ''));
-  const cards = papers.map(p => {
-    const doiLink = p.doi && p.doi.startsWith('10.')
-      ? `<a href="https://doi.org/${escapeHtml(p.doi)}" target="_blank" style="font-size: 0.82rem; margin-left: 0.5rem;">DOI</a>`
-      : '';
-    const famShort = (p._studies && p._studies[0] && p._studies[0].NEW_mf_family) || p.model_family;
-    const fam = famShort ? `<span class="badge badge-gray" style="margin-left: 0.5rem;">${escapeHtml(famShort)}</span>` : '';
-    return `
-      <div class="card clickable" data-cit="${escapeHtml(p.citation)}" onclick="applyBrainClick(this.dataset.cit)" style="padding: 0.7rem 0.95rem; cursor: pointer;" title="Open this paper in the Papers tab">
-        <div style="font-weight: 700; color: var(--deep-green);">
-          ${escapeHtml(p.citation)}${doiLink}${fam}
-        </div>
-        <div style="font-size: 0.88rem; color: var(--text); margin-top: 0.2rem;">${escapeHtml(p.focus || '')}</div>
-      </div>
-    `;
-  }).join('');
-  detail.innerHTML = `
-    <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-top: 0.4rem;">
-      <h3 style="margin: 0;">${escapeHtml(regionName)} — ${papers.length} stud${papers.length === 1 ? 'y' : 'ies'}</h3>
-      <button class="btn btn-secondary" onclick="resetBrainView()" style="font-size: 0.85rem; padding: 0.3rem 0.7rem;">Close</button>
-    </div>
-    <div style="margin-top: 0.6rem;">${cards}</div>
-  `;
-  detail.scrollIntoView({behavior: 'smooth', block: 'start'});
+  sug.addEventListener('mousedown', e => { const d = e.target.closest('[data-r]'); if (d) { e.preventDefault(); pick(d.dataset.r); } });
+  inp.addEventListener('blur', () => setTimeout(() => { sug.hidden = true; }, 120));
+  document.getElementById('rsel-chips').addEventListener('click', e => { const b = e.target.closest('button[data-r]'); if (b) brainToggleRegion(b.dataset.r); });
+  document.getElementById('rsel-clear').addEventListener('click', () => { BRAIN_SEL = []; brainSelectionChanged(true); });
 }
+function brainToggleRegion(name) {
+  const k = BRAIN_SEL.indexOf(name);
+  if (k >= 0) BRAIN_SEL.splice(k, 1); else BRAIN_SEL.push(name);
+  brainSelectionChanged(true);
+}
+function brainSelectionChanged(push) {
+  const region = BRAIN_SEL.join(',');
+  if (push) pushViewState({ page: 'maps', mtab: 'brain', region: region }); else VIEW_STATE.region = region;
+  const chips = document.getElementById('rsel-chips');
+  if (chips) chips.innerHTML = BRAIN_SEL.length
+    ? '<span class="rsel-lab">Selected</span>' + BRAIN_SEL.map(r => `<span class="rchip" title="${escHtml(REGION_FULL[r] || r)}">${escHtml(r)}<button type="button" data-r="${escHtml(r)}" aria-label="Remove ${escHtml(r)}">×</button></span>`).join('')
+    : '<span style="font-size:0.85rem;color:var(--text-muted);">No region selected. Search for a region, select one below, or select a peak on the brain.</span>';
+  const clr = document.getElementById('rsel-clear');
+  if (clr) clr.style.display = BRAIN_SEL.length ? '' : 'none';
+  document.querySelectorAll('.rtop').forEach(c => c.classList.toggle('active', BRAIN_SEL.includes(c.dataset.r)));
+  brainPostSelection();
+  brainRenderStudies();
+}
+function brainPostSelection() {
+  const iframe = document.getElementById('brain-iframe');
+  if (!iframe || !iframe.contentWindow) return;
+  const sids = sideFilterActive('brain') ? STUDIES.filter(x => sideFilterPass('brain', x)).map(x => x.study_id) : null;
+  iframe.contentWindow.postMessage({ type: 'brainSelect', regions: BRAIN_SEL.length ? BRAIN_SEL.slice() : null, sids: sids }, '*');
+}
+function brainRenderStudies() {
+  const detail = document.getElementById('region-detail');
+  if (!detail) return;
+  const R = brainRegionsData();
+  if (!BRAIN_SEL.length) { detail.innerHTML = '<p style="color:var(--text-muted);font-size:0.9rem;">Select one or more regions to list the studies that report a peak there.</p>'; return; }
+  const ids = new Set();
+  R.regions.filter(r => BRAIN_SEL.includes(r.name)).forEach(r => r.papers.forEach(p => ids.add(p.study_id)));
+  const rows = STUDIES.filter(x => ids.has(x.study_id) && sideFilterPass('brain', x));
+  const byPaper = groupByPaper(rows);
+  byPaper.sort((a, b) => String(a.citation_short || '').localeCompare(String(b.citation_short || '')));
+  detail.innerHTML = `<p style="font-size:0.88rem;color:var(--text-muted);margin:0 0 0.5rem;">${byPaper.length} paper${byPaper.length === 1 ? '' : 's'}, ${rows.length} stud${rows.length === 1 ? 'y' : 'ies'} with a peak in ${BRAIN_SEL.map(escHtml).join(', ')}${sideFilterActive('brain') ? ', after the filters' : ''}.</p>`
+    + byPaper.map(paperRow).join('');
+  bindPaperRows(detail);
+}
+// a peak selected on the brain adds its region and opens the study's summary
+window.brainPeakClicked = function (d) {
+  if (!d) return;
+  if (d.region && !BRAIN_SEL.includes(d.region) && brainRegionsData().regions.some(r => r.name === d.region)) { BRAIN_SEL.push(d.region); brainSelectionChanged(true); }
+  const st = d.sid ? STUDIES.find(x => x.study_id === d.sid) : null;
+  const pid = st ? st.paper_id : (STUDIES.find(x => x.citation_short === d.cit) || {}).paper_id;
+  if (pid) openSummaryCard(pid);
+};
+function clearRegionDetail() { BRAIN_SEL = []; brainSelectionChanged(false); }
+function showRegionDetail(regionName, push = true) {
+  const R = brainRegionsData();
+  BRAIN_SEL = String(regionName || '').split(',').map(x => x.trim()).filter(n => R.regions.some(r => r.name === n));
+  brainSelectionChanged(push);
+}
+// BRAINSELEND
 
 
 
@@ -5220,7 +5380,7 @@ document.querySelectorAll('.pill.brain-weight').forEach(p => {
 });
 
 function resetBrainView() {
-  clearRegionDetail();
+  BRAIN_SEL = []; brainSelectionChanged(false);
   document.getElementById('brain-view-name').textContent = 'study space overview';
   document.getElementById('brain-reset').style.display = 'none';
   const sel = document.getElementById('topic-select');
@@ -5364,19 +5524,12 @@ function netRender() {
   svg.selectAll('*').remove();
   const W = svg.node().clientWidth || 800;
   const H = svg.node().clientHeight || 640;
-  // Subset filter — respects the SAME FILTER_STATE as the Papers tab, so any
-  // combination of filters set there (population, topic, model, method, etc.)
-  // also restricts the network. The behavioral/fMRI quick-toggle stacks on top.
-  let subset = STUDIES.filter(passesFilters);
+  // the page's own side-panel filters (2026-12-14); the Papers filters no longer apply here
+  let subset = STUDIES.filter(x => sideFilterPass('net', x));
   if (NET_STATE.subset === 'behavioral') subset = subset.filter(s => !isNeural(s));
   if (NET_STATE.subset === 'fmri') subset = subset.filter(isNeural);
-  const nActiveFilters = countActiveFilters();
   const fsEl = document.getElementById('net-filter-status');
-  if (fsEl) {
-    fsEl.innerHTML = nActiveFilters > 0
-      ? `<strong>${nActiveFilters}</strong> filter${nActiveFilters === 1 ? '' : 's'} active from the Papers tab (${subset.length} of ${STUDIES.length} studies shown) — <a href="#" onclick="event.preventDefault();showPage('papers');">edit in Papers</a> · <a href="#" onclick="event.preventDefault();clearAllFilters();netRender();">clear</a>`
-      : `No filters active — showing all ${subset.length} studies. Set filters on the <a href="#" onclick="event.preventDefault();showPage('papers');">Papers tab</a> to narrow this view; they apply here too.`;
-  }
+  if (fsEl) fsEl.textContent = sideFilterActive('net') ? `${subset.length} of ${STUDIES.length} studies shown.` : '';
   const groupKey = NET_STATE.groupKey;
   // Build node array (clone so simulation positions don't mutate STUDIES)
   function nodeGroup(s) {
@@ -5405,7 +5558,7 @@ function netRender() {
     return s[groupKey] || '—';
   }
   const nodes = subset.map((s, i) => ({
-    id: s.paper_id + '/' + s.study_id,
+    id: s.paper_id + '/' + s.study_id, paper_id: s.paper_id,
     cit: s.citation_short, focus: s.study_focus,
     topic: s.topic, primary_source: s.primary_source, primary_target: s.primary_target,
     model_family: s.NEW_mf_family || s.model_family || '—', method: s.method || '—',
@@ -5522,12 +5675,14 @@ function netRender() {
       document.getElementById('net-tooltip').style.opacity = 0;
     })
     .on('click', function(e, d) {
-      // Filter the Papers tab to this single citation, then route there
+      const pid = d.paper_id || (d.s && d.s.paper_id) || (STUDIES.find(x => x.citation_short === d.cit) || {}).paper_id;
+      if (pid) { openSummaryCard(pid); return; }
+      // fallback: filter the Papers tab to this single citation, then route there
       FILTER_STATE.search = d.cit.toLowerCase();
       FILTER_STATE.source.clear(); FILTER_STATE.target.clear();
       FILTER_STATE.model.clear(); FILTER_STATE.method.clear();
       FILTER_STATE.flags.clear(); FILTER_STATE.cellSource = null;
-      document.querySelectorAll('.pill.active:not(.maps-tab):not(.net-sub)').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.pill.active:not(.maps-tab):not(.net-sub):not(.sf-pill):not(.rtop)').forEach(p => p.classList.remove('active'));
       document.getElementById('search-input').value = d.cit;
       renderStudies();
       showPage('papers');
@@ -5573,6 +5728,25 @@ function netRender() {
 }
 
 // Wire pill controls
+function sfList(v) { return Array.isArray(v) ? v : String(v == null ? '' : v).split(';').map(x => x.trim()).filter(Boolean); }
+function initNetSideFilters() {
+  sideFilterInit('net', 'net-side', [
+    { label: 'Studies', defs: [
+      { key: 'topic', label: 'Topic (broad)', get: s => sfList(s.v4_topic_broad_list).filter(t => t !== 'uncategorized') },
+      { key: 'pop', label: 'Population', get: s => [s.NEW_population_class].filter(x => x && x !== 'Unclear') },
+      { key: 'method', label: 'Method', get: s => [shortMethod(s)] },
+      { key: 'analysis', label: 'fMRI analysis', get: s => [s.analysis_type_clean].filter(x => x && x !== 'N/A') },
+    ] },
+    { label: 'Source and target', defs: [
+      { key: 'src', label: 'Source type', get: s => sfList(s.source_types) },
+      { key: 'tgt', label: 'Target type', get: s => sfList(s.target_types) },
+    ] },
+    { label: 'Model', defs: [
+      { key: 'fam', label: 'Model family', get: s => [s.NEW_mf_family] },
+      { key: 'alg', label: 'Learning algorithm class', get: s => [s.NEW_learning_algorithm_class] },
+    ] },
+  ], () => { netRender(); try { renderAtlasGlobal(); } catch (e) {} });
+}
 function initNetwork() {
   document.querySelectorAll('.pill.net-grp').forEach(p => {
     p.addEventListener('click', () => {
@@ -5604,7 +5778,7 @@ function tpSplit(v) { return String(v || '').split(';').map(x => x.trim()).filte
 function renderTaskDesignSpace() {
   const el = document.getElementById('tp-designspace');
   if (!el || typeof STUDIES === 'undefined' || !STUDIES.length) return;
-  const subset = STUDIES.filter(passesFilters);
+  const subset = STUDIES;
   const N = subset.length;
 
   const tally = (field, multi) => {
@@ -6681,19 +6855,22 @@ function switchMapsTab(name, push = true) {
   else VIEW_STATE.mtab = name;
   if (name === 'nulls') { try { renderNullFindings(); } catch (e) {} }
   // the flow figure sits at the foot of Study topic maps since 2026-10-22, so it is drawn when that tab opens
-  if (name === 'network') setTimeout(() => { try { renderHomeFlow('maps-flow', 'maps-flow-tip'); } catch (e) { console.error('maps flow:', e); } }, 80);
+  if (name === 'atlas') name = 'network';
+  if (name === 'flow') setTimeout(() => { try { renderHomeFlow('maps-flow', 'maps-flow-tip'); } catch (e) { console.error('maps flow:', e); } }, 80);
   document.querySelectorAll('.maps-pane').forEach(p => {
     // the Study-atlas pane now lives inside the Study-network tab
     const show = (p.id === 'maps-pane-' + name)
-      || (name === 'network' && p.id === 'maps-pane-atlas')
-      || (name === 'models' && p.id === 'maps-pane-sandbox');
+
     p.style.display = show ? '' : 'none';
   });
   // Trigger resize-sensitive renders
-  if (name === 'network') setTimeout(() => { try { initFulltextMap(); } catch (e) { console.error('full-text map:', e); } }, 60);
-  if (name === 'network') setTimeout(() => { try { initFexp(); } catch (e) { console.error('path explorer:', e); } initNetwork(); netRender(); renderAtlas(); try { renderSelfOther(); } catch (e) { console.error('self versus other:', e); } }, 50);
-  if (name === 'tasks') setTimeout(() => { try { initToolbox(); } catch (e) { console.error('toolbox:', e); } try { renderTaskDesignSpace(); } catch (e) { console.error('design space:', e); } renderTasksHeatmap(); try { renderDesignPanel(); } catch (e) {} }, 50);
-  if (name === 'models') setTimeout(() => { try { initWilka(); } catch (e) { console.error('wilka:', e); } renderModelsPane(); ensureSandbox(); try { renderModelComparisonStats(); } catch (e) {} try { renderDomainModelHeatmap(); } catch (e) {} }, 50);
+  if (name === 'fulltext') setTimeout(() => { try { initFulltextMap(); } catch (e) { console.error('full-text map:', e); } }, 60);
+  if (name === 'explorer') setTimeout(() => { try { initFexp(); } catch (e) { console.error('path explorer:', e); } }, 50);
+  if (name === 'selfother') setTimeout(() => { try { renderSelfOther(); } catch (e) { console.error('self versus other:', e); } }, 50);
+  if (name === 'network') setTimeout(() => { try { initNetSideFilters(); } catch (e) { console.error('network filters:', e); } initNetwork(); netRender(); renderAtlas(); }, 50);
+  if (name === 'tasks') setTimeout(() => { try { renderTaskDesignSpace(); } catch (e) { console.error('design space:', e); } renderTasksHeatmap(); try { renderDesignPanel(); } catch (e) {} }, 50);
+  if (name === 'models') setTimeout(() => { try { initWilka(); } catch (e) { console.error('wilka:', e); } renderModelsPane(); try { renderDomainModelHeatmap(); } catch (e) {} }, 50);
+  if (name === 'sandbox') setTimeout(() => { ensureSandbox(); }, 50);
 
   if (name === 'wilka') setTimeout(() => { try { initWilka(); } catch (e) { console.error('wilka:', e); } }, 60);
   if (name === 'frontier') setTimeout(() => { ensureSandbox(); renderFrontier(); }, 50);
@@ -6704,7 +6881,7 @@ function switchMapsTab(name, push = true) {
     renderHistory();
     try { renderMilestones(); } catch (e) {}
   }, 50);
-  if (name === 'brain') setTimeout(() => { ensureSandbox(); renderRegionNetworks(); renderRegionGrid(); populateTopicSelect(); const f = document.getElementById('brain-iframe'); if (f && f.contentWindow) f.contentWindow.postMessage({ type: 'brainResize' }, '*'); }, 50);
+  if (name === 'brain') setTimeout(() => { ensureSandbox(); renderRegionNetworks(); try { initBrainSideFilters(); initRegionSelector(); if (!VIEW_STATE.region) brainSelectionChanged(false); } catch (e) { console.error('brain selector:', e); } populateTopicSelect(); const f = document.getElementById('brain-iframe'); if (f && f.contentWindow) f.contentWindow.postMessage({ type: 'brainResize' }, '*'); }, 50);
   // 'empty' (Open questions) sub-tab removed — moved to the framework tab.
 }
 
@@ -6803,7 +6980,7 @@ function renderStory() {
   end.className = 'story-scene';
   end.innerHTML = `<div class="story-act">Coda</div><div class="story-title">One vocabulary underneath it all</div>` +
     `<div class="story-narr">Every scene was the same shape in disguise: a learner updating a representation of some <strong>target</strong>, from some <strong>source</strong>, shaped by a <strong>context</strong>. Explore the full study space to see how ${STUDIES.length} studies fill in that map.</div>` +
-    `<div class="story-studies"><div class="story-card" onclick="showPage('maps');setTimeout(()=>switchMapsTab('network'),60)">Open the Study topic maps &rarr;</div><div class="story-card" onclick="showPage('framework')">See the shared vocabulary &rarr;</div></div>`;
+    `<div class="story-studies"><div class="story-card" onclick="showPage('maps');setTimeout(()=>switchMapsTab('network'),60)">Open the Study topic maps &rarr;</div><div class="story-card" onclick="showPage('vocabulary')">Source, target and setting vocabulary &rarr;</div></div>`;
   host.appendChild(end);
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.12 });
   host.querySelectorAll('.story-scene').forEach(el => io.observe(el));
@@ -6940,7 +7117,7 @@ function renderModelComparisonStats() {
   });
 })();
 
-['brainOnlyNeural','brainOnlyCoords','hideHealthyBulk'].forEach(id => {
+['hideHealthyBulk'].forEach(id => {
   const el = document.getElementById(id);
   if (!el) return;
   el.addEventListener('change', () => {
@@ -7152,6 +7329,40 @@ function pcStudiesOfPaper(pid) {
   }
   return PC_ALL_BY_PAPER.get(pid) || [];
 }
+
+// PAPERROWSTART: one compact row per paper (citation, title, year, badges, one line); a click opens the summary card (2026-12-14)
+function paperRow(p) {
+  const all = pcStudiesOfPaper(p.paper_id);
+  const s = p._studies[0];
+  const line = pcSentences(s.takeaway || s.research_question || s.study_focus || '', 220);
+  const n = all.length > 1 ? `<span class="prow-n">${all.length} studies</span>` : '';
+  return `<div class="prow" data-pid="${escapeHtml(p.paper_id)}" tabindex="0" role="button">
+    <div class="prow-head"><span class="prow-cit">${escapeHtml(p.citation_short || '(no citation)')}</span>${n}${verificationBadges(all.length ? all : p._studies)}</div>
+    ${p.title ? `<div class="prow-title">${escapeHtml(p.title)}</div>` : ''}
+    ${line ? `<div class="prow-line">${escapeHtml(String(line).replace(/\$/g, ''))}</div>` : ''}
+  </div>`;
+}
+function bindPaperRows(root) {
+  if (!root) return;
+  root.querySelectorAll('.prow').forEach(r => {
+    r.addEventListener('click', e => { if (e.target.closest('a')) return; openSummaryCard(r.dataset.pid); });
+    r.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openSummaryCard(r.dataset.pid); } });
+  });
+}
+function openSummaryCard(paperId) {
+  const studies = STUDIES.filter(x => x.paper_id === paperId);
+  if (!studies.length) return;
+  const p = groupByPaper(studies)[0];
+  const body = document.getElementById('scard-body');
+  body.innerHTML = paperCard(p);
+  typesetTex(body);
+  document.getElementById('scard-modal').classList.add('open');
+}
+function closeSummaryCard() { const m = document.getElementById('scard-modal'); if (m) m.classList.remove('open'); }
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSummaryCard(); });
+window.addEventListener('hashchange', closeSummaryCard);
+document.addEventListener('click', e => { if (e.target.closest && e.target.closest('#scard-body a[href^="#paper/"]')) setTimeout(closeSummaryCard, 0); });
+// PAPERROWEND
 
 function paperCard(p) {
   const all = pcStudiesOfPaper(p.paper_id);
@@ -7944,7 +8155,7 @@ function renderRegionGaps() {
         <th style="text-align:right; padding:0.3rem 0.5rem; border-bottom:1px solid var(--border);">Studies</th></tr>
     ${bottom.map(r => `<tr>
       <td style="padding:0.25rem 0.5rem; cursor:pointer; color:var(--teal-dark);"
-          onclick="showPage('brain'); setTimeout(() => showRegionDetail('${r.name}'), 200);">${r.name}</td>
+          onclick="showPage('maps'); switchMapsTab('brain'); setTimeout(() => showRegionDetail('${r.name}'), 200);">${r.name}</td>
       <td style="padding:0.25rem 0.5rem; text-align:right; color:var(--text-muted);">${r.papers.length}</td>
     </tr>`).join('')}
   </table>`;
@@ -8003,7 +8214,7 @@ function applyBrainClick(cit) {
   FILTER_STATE.model.clear(); FILTER_STATE.method.clear();
   FILTER_STATE.flags.clear();
   FILTER_STATE.cellSource = null; FILTER_STATE.cellTarget = null;
-  document.querySelectorAll('.pill.active:not(.maps-tab):not(.net-sub)').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.pill.active:not(.maps-tab):not(.net-sub):not(.sf-pill):not(.rtop)').forEach(p => p.classList.remove('active'));
   const sb = document.getElementById('search-input');
   if (sb) sb.value = cit;
   const ymin = document.getElementById('year-min');
@@ -9942,8 +10153,8 @@ function renderAtlasGlobal() {
   // Keep original STUDIES indices as node ids (d3 only needs them unique, not
   // sequential), so downstream lookups (tags[i], atlasColorKey(i,...),
   // STUDIES[i]) stay unchanged; just restrict which indices participate.
-  const idx = STUDIES.map((s, i) => i).filter(i => passesFilters(STUDIES[i]));
-  const nActiveFilters = countActiveFilters();
+  const idx = STUDIES.map((s, i) => i).filter(i => sideFilterPass('net', STUDIES[i]));
+  const nActiveFilters = sideFilterActive('net');
   // KNN backbone: link each study to its top-3 partners by shared tags in `dim`
   const shareCount = (i, j) => {
     if (dim === 'any') { let n = 0; ATLAS_DIMS.forEach(d => { n += tags[i][d.key].filter(x => tags[j][d.key].includes(x)).length; }); return n; }
@@ -10024,7 +10235,7 @@ function renderAtlasGlobal() {
   document.getElementById('atlas-global-stats').textContent = (dim === 'citations'
     ? `${N} studies · ${links.length} citations within this review · node size = times cited here`
     : `${N} studies · ${links.length} links by shared ${dim === 'any' ? 'tags' : dim}`)
-    + (nActiveFilters > 0 ? ` · ${nActiveFilters} filter${nActiveFilters === 1 ? '' : 's'} active from the Papers tab (of ${STUDIES.length} total)` : '');
+    + (nActiveFilters > 0 ? ` of ${STUDIES.length}` : '');
 }
 
 // ---------------- Init the sandbox tab ----------------
@@ -10891,13 +11102,13 @@ function initFexp() {
 // Run when framework page is shown
 (function () {
   function checkFw() {
-    const fwPage = document.getElementById('page-framework');
+    const fwPage = document.getElementById('page-vocabulary');
     if (fwPage && fwPage.classList.contains('active')) initFrameworkPage();
   }
   // Always init on load if framework is the visible page
   document.addEventListener('DOMContentLoaded', checkFw);
   // And run when nav-link to framework is clicked
-  document.querySelectorAll('[data-page="framework"]').forEach(a => {
+  document.querySelectorAll('[data-page="vocabulary"]').forEach(a => {
     a.addEventListener('click', () => setTimeout(initFrameworkPage, 60));
   });
   // Lazy: also init on first showPage call (if showPage is hooked elsewhere)
@@ -11212,9 +11423,9 @@ function tbScatter(name, x, y, rng) {
     <text x="10" y="${H / 2}" font-size="10" text-anchor="middle" fill="#555" transform="rotate(-90 10 ${H / 2})">recovered</text>
     <text x="${W / 2}" y="12" font-size="10.5" text-anchor="middle" fill="#333">${escHtml(name)}</text></svg>`;
 }
-function tbGoto() { switchMapsTab('tasks'); setTimeout(() => { const el = document.getElementById('toolbox'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 200); }
+function tbGoto() { showPage('toolbox'); }
 document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('#land-to-toolbox'); if (a) { e.preventDefault(); tbGoto(); } });
-if (/^#maps\/tasks\/toolbox/.test(location.hash)) setTimeout(tbGoto, 400);
+
 function initToolbox() {
   if (!document.getElementById('tb-form')) return;
   tbBuildForm(); tbReadForm(); tbRender();

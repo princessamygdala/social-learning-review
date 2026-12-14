@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Social learning walk-through (v4 prototype)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.js"></script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700&display=swap');
+:root{
+  --ink:#2D2A26; --ink2:#4F4A44; --ink3:#6B6560;
+  --bg:#FAF7F2; --bg2:#F0EBE3; --line:#E0DBD4;
+  --teal:#5DCAA5; --teal-d:#0F6E56; --teal-bg:#E1F5EE;
+  --pink:#ED93B1; --pink-d:#993556; --pink-bg:#FBEAF0;
+  --purple:#7F77DD; --purple-d:#3C3489; --purple-bg:#EEEDFE;
+  --input:#B03A2E; --update:#2A6B9E; --update-bg:#E8F2F9;
+  --est:#3D7A54; --est-bg:#F4FAF6; --resp:#8A7D6A; --resp-bg:#F3EFE7;
+  --task:#7B62A3; --task-bg:#F3EEFA;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);
+  font-family:'Source Sans 3',system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow:hidden}
+.wt{display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,33vw,390px);gap:18px;height:100vh;max-height:700px;padding:12px 16px}
+.stage-col{position:relative;min-width:0;display:flex;align-items:center;justify-content:center}
+.stage{position:absolute;left:50%;top:50%;width:720px;height:600px;transform-origin:center center}
+.stage svg{position:absolute;left:0;top:0}
+.lab{position:absolute;font-size:12.5px;line-height:1.25;white-space:nowrap}
+.box{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  border-radius:9px;border:1.5px solid;text-align:center;font-size:13px;line-height:1.2}
+.upd{border-color:var(--update);background:var(--update-bg);color:var(--update);font-weight:600}
+.card{border-color:var(--est);background:var(--est-bg);color:var(--est);font-size:12px}
+.card .katex{font-size:1.05em}
+.resp{border-color:var(--resp);background:var(--resp-bg);color:#5c5244;font-weight:600}
+.pill{border-color:var(--task);background:var(--task-bg);color:var(--task);border-radius:999px}
+.fade{transition:opacity .35s ease, box-shadow .35s ease}
+.hide{opacity:0 !important;pointer-events:none}
+.new{box-shadow:0 0 0 3px rgba(250,199,80,.55)}
+svg .fade{transition:opacity .35s ease}
+.mono{font-family:ui-monospace,'SF Mono',Menlo,monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink3)}
+
+/* side panel */
+.side{display:flex;flex-direction:column;gap:10px;min-height:0;padding-top:4px}
+.kicker{font-size:11px;color:var(--ink3);text-transform:uppercase;letter-spacing:.06em}
+.title{font-family:'Libre Baskerville',Georgia,serif;font-size:21px;line-height:1.25;color:var(--ink);margin:0}
+.body{font-size:15px;line-height:1.55;color:var(--ink2);margin:0}
+.body strong{color:var(--ink);font-weight:600}
+.eq{background:var(--bg2);border-radius:8px;padding:9px 12px;font-size:15px;min-height:44px;display:flex;align-items:center}
+.eqkey{font-size:11.5px;color:var(--ink3);margin-top:-4px}
+.ex{font-size:12.5px;color:var(--ink3);font-style:italic;line-height:1.45;min-height:18px}
+.ex b{font-style:normal;font-weight:600;color:var(--ink2)}
+.axes{margin-top:2px}
+.controls{display:flex;gap:8px;margin-top:auto}
+.controls button{flex:1;font:500 13px 'Source Sans 3',sans-serif;border-radius:999px;cursor:pointer;padding:9px 14px;border:1px solid transparent;transition:background .15s}
+#back{background:transparent;border-color:var(--line);color:var(--ink2)}
+#back:hover:not(:disabled){background:var(--bg2)}
+#next{background:var(--teal-d);color:#EAF6F1}
+#next:hover:not(:disabled){background:#0B5642}
+.controls button:disabled{opacity:.3;cursor:default}
+.dots{display:flex;gap:7px;justify-content:center;padding:4px 0 2px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--line);border:0;padding:0;cursor:pointer}
+.dot.on{background:var(--teal)}
+.dot.cur{background:var(--teal-d)}
+.hint{font-size:10.5px;color:var(--ink3);text-align:center}
+/* math toggle: math is hidden unless body has .math-on */
+body:not(.math-on) .mth{display:none !important}
+.tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tools button{font:500 12.5px 'Source Sans 3',sans-serif;border-radius:999px;cursor:pointer;padding:5px 12px;border:1px solid var(--line);background:#fff;color:var(--ink2)}
+.tools button:hover{background:var(--bg2)}
+#mathBtn[aria-pressed="true"]{background:var(--bg2);border-color:var(--ink3);color:var(--ink)}
+#trialCap{font-size:12px;color:var(--ink3);min-height:16px}
+/* trial animation */
+.upd{transition:transform .25s ease, background .25s ease}
+.upd.pulse{transform:scale(1.07);background:#CFE3F2}
+.card{transition:background .3s ease}
+.card.flash{background:#D7EEDF}
+.vbar{position:absolute;right:9px;top:6px;bottom:6px;width:5px;border-radius:3px;background:#DCEBE1;display:flex;flex-direction:column;justify-content:flex-end}
+.vbar i{display:block;width:100%;height:35%;border-radius:3px;background:var(--est);transition:height .45s ease}
+svg .tr{transition:opacity .3s ease}
+svg .off{opacity:0}
+.you-b{transition:transform .25s ease;transform-box:fill-box;transform-origin:center bottom}
+.you-b.hop{transform:translateY(-6px)}
+/* several estimates at once (step 4+) */
+@keyframes together{0%,100%{background:var(--est-bg)}50%{background:#DDEFE3}}
+.stage.together .card{animation:together 2.6s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.fade,svg .fade{transition:none}.stage.together .card{animation:none}}
+</style>
+</head>
+<body>
+<h2 style="position:absolute;left:-9999px">Walk-through: how a learning agent becomes a social one, shown as one input-update-output loop</h2>
+<div class="wt">
+
+<!-- ===================== DIAGRAM ===================== -->
+<div class="stage-col" id="stageCol">
+<div class="stage" id="stage">
+<svg width="720" height="600" viewBox="0 0 720 600" aria-hidden="true">
+<defs>
+  <marker id="ar-in" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="#B03A2E"/></marker>
+  <marker id="ar-up" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="#2A6B9E"/></marker>
+  <marker id="ar-est" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="#3D7A54"/></marker>
+  <marker id="ar-out" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="#8A7D6A"/></marker>
+  <marker id="ar-task" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="#7B62A3"/></marker>
+  <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0%" stop-color="#FFE9B0"/><stop offset="100%" stop-color="#FFE9B0" stop-opacity="0"/></radialGradient>
+  <clipPath id="sceneClip"><rect x="195" y="338" width="360" height="248" rx="14"/></clipPath>
+</defs>
+
+<!-- computation box -->
+<rect x="40" y="14" width="640" height="262" rx="16" fill="#FFFFFF" fill-opacity=".55" stroke="#2D2A26" stroke-width="1.5"/>
+
+<!-- previous estimate return arrow -->
+<path d="M335 62 V50 H150 V80" fill="none" stroke="#2A6B9E" stroke-width="1.6" marker-end="url(#ar-up)"/>
+
+<!-- update rule to estimate cards -->
+<g fill="none" stroke="#3D7A54" stroke-width="1.6">
+  <path class="fade" data-from="1" d="M230 105 H262 V82 H286" marker-end="url(#ar-est)"/>
+  <path class="fade" data-from="3" d="M262 105 V130 H286" marker-end="url(#ar-est)"/>
+  <path class="fade" data-from="4" d="M262 130 V178 H286" marker-end="url(#ar-est)"/>
+  <path class="fade" data-from="5" d="M262 178 V226 H286" marker-end="url(#ar-est)"/>
+</g>
+<!-- estimate cards to response rule -->
+<g fill="none" stroke="#3D7A54" stroke-width="1.6">
+  <path class="fade" data-from="1" d="M482 82 H500 V156 H516" marker-end="url(#ar-est)"/>
+  <path class="fade" data-from="3" d="M482 130 H500"/>
+  <path class="fade" data-from="4" d="M482 178 H500 V156"/>
+  <path class="fade" data-from="5" d="M482 226 H500 V178"/>
+</g>
+
+<!-- task selector (step 6) -->
+<g class="fade" data-from="6">
+  <path d="M160 200 V156" fill="none" stroke="#7B62A3" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#ar-task)"/>
+  <path d="M232 338 V244" fill="none" stroke="#7B62A3" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#ar-task)"/>
+</g>
+
+<!-- input X arrow -->
+<path d="M195 470 H16 V105 H66" fill="none" stroke="#B03A2E" stroke-width="2" marker-end="url(#ar-in)"/>
+<!-- output Y arrow -->
+<path d="M652 156 H702 V470 H559" fill="none" stroke="#8A7D6A" stroke-width="2" marker-end="url(#ar-out)"/>
+<g stroke="#8A7D6A" stroke-width="1.3" fill="#F3EFE7">
+  <circle cx="586" cy="356" r="11"/><circle cx="586" cy="384" r="11"/><circle cx="586" cy="412" r="11"/>
+</g>
+<!-- simple icons: action (pointer), time (clock), brain -->
+<path d="M582 350 L590 358 L586 358 L588 363" fill="none" stroke="#5c5244" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="586" cy="385" r="6" fill="none" stroke="#5c5244" stroke-width="1.2"/><path d="M586 385 V381 M586 385 H589" stroke="#5c5244" stroke-width="1.2"/>
+<path d="M580 413 Q579 405 586 405 Q593 405 592 413 Q592 419 586 418 Q580 419 580 413 Z M586 405 V418" fill="none" stroke="#5c5244" stroke-width="1.2"/>
+
+<!-- ===== environment scene ===== -->
+<g clip-path="url(#sceneClip)">
+  <rect x="195" y="338" width="360" height="248" fill="#F1E8D8"/>
+  <circle cx="512" cy="378" r="44" fill="url(#sun)"/>
+  <circle cx="512" cy="378" r="16" fill="#F8D67E" opacity=".65"/>
+  <g opacity=".45"><ellipse cx="452" cy="366" rx="28" ry="7" fill="#fff"/><ellipse cx="470" cy="360" rx="17" ry="6" fill="#fff"/></g>
+  <path d="M195 478 Q260 456 330 470 T470 466 T555 474 L555 586 L195 586 Z" fill="#E5DCC8" opacity=".8"/>
+  <path d="M195 500 Q290 484 380 496 T555 494 L555 586 L195 586 Z" fill="#D9E8C7"/>
+  <!-- environment change at the end of a trial -->
+  <rect id="envFlash" class="tr off" x="195" y="338" width="360" height="248" fill="#FFF1C2" opacity="0"/>
+</g>
+<rect x="195" y="338" width="360" height="248" rx="14" fill="none" stroke="#2D2A26" stroke-width="1.5"/>
+
+<!-- options: foods on a shelf (all steps except 3) -->
+<g class="fade" data-not="3">
+  <rect x="208" y="400" width="206" height="5" rx="2" fill="#C9A27A"/>
+  <path d="M222 405 v8 h6 M400 405 v8 h-6" fill="none" stroke="#A9825A" stroke-width="2"/>
+  <!-- apple -->
+  <g transform="translate(228 388)">
+    <path d="M0 -8 Q-11 -12 -11 0 Q-10 11 0 11 Q10 11 11 0 Q11 -12 0 -8 Z" fill="#E0604F"/>
+    <path d="M0 -8 Q1 -13 3 -15" fill="none" stroke="#6B4A2A" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M2 -11 Q8 -15 10 -10 Q5 -8 2 -11 Z" fill="#7FB069"/>
+    <ellipse cx="-5" cy="-2" rx="2" ry="3.5" fill="#fff" opacity=".35"/>
+  </g>
+  <!-- bread -->
+  <g transform="translate(264 389)">
+    <path d="M-14 10 V-1 Q-14 -10 0 -10 Q14 -10 14 -1 V10 Z" fill="#D9A35F"/>
+    <path d="M-6 -6 l-3 7 M0 -7 l-3 7 M6 -6 l-3 7" stroke="#A86F2E" stroke-width="1.3" stroke-linecap="round"/>
+  </g>
+  <!-- cheese -->
+  <g transform="translate(302 389)">
+    <path d="M-14 10 L-14 -2 L13 -9 L13 10 Z" fill="#F8D67E" stroke="#D9A53A" stroke-width="1"/>
+    <circle cx="-6" cy="4" r="2.4" fill="#E8B94E"/><circle cx="4" cy="1" r="2" fill="#E8B94E"/><circle cx="6" cy="7" r="1.5" fill="#E8B94E"/>
+  </g>
+  <!-- cupcake -->
+  <g transform="translate(338 388)">
+    <path d="M-9 1 L-7 11 H7 L9 1 Z" fill="#9FC7D9"/>
+    <path d="M-5 1 L-4 11 M0 1 V11 M5 1 L4 11" stroke="#6FA3BC" stroke-width="1"/>
+    <path d="M-11 2 Q-12 -6 -4 -7 Q0 -12 4 -7 Q12 -6 11 2 Z" fill="#FBF3E4" stroke="#E7D9C0" stroke-width="1"/>
+    <circle cx="0" cy="-11" r="3" fill="#C8463C"/>
+  </g>
+  <!-- carrot -->
+  <g transform="translate(374 389)">
+    <path d="M-5 -5 Q0 -8 5 -5 L1 11 Q0 12 -1 11 Z" fill="#EE8A3C"/>
+    <path d="M-3 -1 h3 M-2 4 h3" stroke="#C96B22" stroke-width="1" stroke-linecap="round"/>
+    <path d="M0 -6 L-4 -14 M0 -6 L0 -15 M0 -6 L4 -14" stroke="#7FB069" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="394" text-anchor="middle" font-size="15" font-weight="600" fill="#854F0B">…</text>
+  <text x="311" y="422" text-anchor="middle" font-size="11" fill="#854F0B">options</text>
+</g>
+
+<!-- options become people: advisers you could ask (step 3 only) -->
+<g class="fade" data-only="3">
+  <g transform="translate(232 384)"><path d="M-9 18 Q-9 8 0 8 Q9 8 9 18 Z" fill="#E0A53C"/><circle r="8" fill="#F2C46D"/><circle cx="-2.5" cy="-1" r="1.1" fill="#6B4A12"/><circle cx="2.5" cy="-1" r="1.1" fill="#6B4A12"/></g>
+  <g transform="translate(272 384)"><path d="M-9 18 Q-9 8 0 8 Q9 8 9 18 Z" fill="#6FA3BC"/><circle r="8" fill="#9FC7D9"/><circle cx="-2.5" cy="-1" r="1.1" fill="#1F4E6B"/><circle cx="2.5" cy="-1" r="1.1" fill="#1F4E6B"/></g>
+  <g transform="translate(312 384)"><path d="M-9 18 Q-9 8 0 8 Q9 8 9 18 Z" fill="#7FB069"/><circle r="8" fill="#A9CF8E"/><circle cx="-2.5" cy="-1" r="1.1" fill="#2F5420"/><circle cx="2.5" cy="-1" r="1.1" fill="#2F5420"/></g>
+  <g transform="translate(352 384)"><path d="M-9 18 Q-9 8 0 8 Q9 8 9 18 Z" fill="#A39A8E"/><circle r="8" fill="#C9C1B5"/><circle cx="-2.5" cy="-1" r="1.1" fill="#4F4A44"/><circle cx="2.5" cy="-1" r="1.1" fill="#4F4A44"/></g>
+  <text x="380" y="394" text-anchor="middle" font-size="15" font-weight="600" fill="#854F0B">…</text>
+  <text x="300" y="422" text-anchor="middle" font-size="11" fill="#854F0B">advisers you could ask</text>
+</g>
+
+<!-- trial animation marks -->
+<circle id="pickRing" class="tr off" cx="228" cy="388" r="16" fill="none" stroke="#0F6E56" stroke-width="2.2"/>
+<g id="spark" class="tr off" transform="translate(228 362)">
+  <path d="M0 -7 L2 -2 L7 0 L2 2 L0 7 L-2 2 L-7 0 L-2 -2 Z" fill="#E0A030"/>
+</g>
+<path id="outHl" class="tr off" d="M652 156 H702 V470 H559" fill="none" stroke="#E0A030" stroke-width="5" stroke-linejoin="round" opacity=".55"/>
+<path id="inHl" class="tr off" d="M195 470 H16 V105 H66" fill="none" stroke="#E07A6E" stroke-width="5" stroke-linejoin="round" opacity=".45"/>
+<circle id="inDot" class="off" r="6" fill="#B03A2E" stroke="#fff" stroke-width="1.5"/>
+<circle id="outDot" class="off" r="6" fill="#8A7D6A" stroke="#fff" stroke-width="1.5"/>
+
+<!-- lines between people -->
+<line class="fade" data-from="2" x1="392" y1="535" x2="472" y2="540" stroke="#2D2A26" stroke-width="1.2" stroke-dasharray="4 3" opacity=".7"/>
+<line class="fade" data-from="5" x1="358" y1="530" x2="318" y2="512" stroke="#2D2A26" stroke-width="1.2" stroke-dasharray="4 3" opacity=".7"/>
+
+<!-- group as a small network, one member ranked higher on a raised platform (step 5+) -->
+<g class="fade" data-from="5">
+  <g stroke="#534AB7" stroke-width="1.4" opacity=".8">
+    <line x1="248" y1="479" x2="222" y2="500"/><line x1="276" y1="479" x2="302" y2="500"/>
+    <line x1="222" y1="500" x2="240" y2="542"/><line x1="240" y1="542" x2="286" y2="542"/>
+    <line x1="302" y1="500" x2="286" y2="542"/>
+  </g>
+  <rect x="244" y="472" width="36" height="7" rx="2" fill="#7F77DD" stroke="#534AB7" stroke-width="1"/>
+  <g transform="translate(262 454)"><path d="M-9 18 Q-9 8 0 8 Q9 8 9 18 Z" fill="#534AB7"/><circle r="8" fill="#AFA9EC"/><circle cx="-2.5" cy="-1" r="1.1" fill="#3C3489"/><circle cx="2.5" cy="-1" r="1.1" fill="#3C3489"/></g>
+  <g transform="translate(222 496)"><path d="M-9 18 Q-9 8 0 8 Q9 8 9 18 Z" fill="#7F77DD"/><circle r="8" fill="#AFA9EC"/><circle cx="-2.5" cy="-1" r="1.1" fill="#3C3489"/><circle cx="2.5" cy="-1" r="1.1" fill="#3C3489"/></g>
+  <g transform="translate(302 496)"><path d="M-9 18 Q-9 8 0 8 Q9 8 9 18 Z" fill="#7F77DD"/><circle r="8" fill="#AFA9EC"/><circle cx="-2.5" cy="-1" r="1.1" fill="#3C3489"/><circle cx="2.5" cy="-1" r="1.1" fill="#3C3489"/></g>
+  <g transform="translate(240 538)"><path d="M-9 18 Q-9 8 0 8 Q9 8 9 18 Z" fill="#7F77DD"/><circle r="8" fill="#AFA9EC"/><circle cx="-2.5" cy="-1" r="1.1" fill="#3C3489"/><circle cx="2.5" cy="-1" r="1.1" fill="#3C3489"/></g>
+  <g transform="translate(286 538)"><path d="M-9 18 Q-9 8 0 8 Q9 8 9 18 Z" fill="#7F77DD"/><circle r="8" fill="#AFA9EC"/><circle cx="-2.5" cy="-1" r="1.1" fill="#3C3489"/><circle cx="2.5" cy="-1" r="1.1" fill="#3C3489"/></g>
+</g>
+
+<!-- you -->
+<g transform="translate(375 530)"><g class="you-b" id="youB">
+  <path d="M-17 30 Q-17 13 0 13 Q17 13 17 30 Z" fill="#5DCAA5"/>
+  <circle r="14" fill="#5DCAA5"/>
+  <circle cx="-4.5" cy="-2" r="1.7" fill="#085041"/><circle cx="4.5" cy="-2" r="1.7" fill="#085041"/>
+  <path d="M-4.5 4 Q0 8 4.5 4" stroke="#085041" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+</g></g>
+
+<!-- other (step 2+) -->
+<g class="fade" data-from="2" transform="translate(490 532)">
+  <path d="M-16 28 Q-16 12 0 12 Q16 12 16 28 Z" fill="#ED93B1"/>
+  <circle r="13" fill="#ED93B1"/>
+  <circle cx="-4" cy="-2" r="1.6" fill="#4B1528"/><circle cx="4" cy="-2" r="1.6" fill="#4B1528"/>
+  <path d="M-4 4 Q0 7 4 4" stroke="#4B1528" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+</g>
+
+<!-- advice bubble (step 3 only) -->
+<g class="fade" data-only="3">
+  <path d="M466 470 h58 a8 8 0 0 1 8 8 v16 a8 8 0 0 1 -8 8 h-26 l-8 9 l-1 -9 h-23 a8 8 0 0 1 -8 -8 v-16 a8 8 0 0 1 8 -8z" fill="#FFFFFF" stroke="#D4537E" stroke-width="1"/>
+  <text x="495" y="490" text-anchor="middle" font-size="11" fill="#993556">try the apple</text>
+</g>
+
+<!-- thought bubbles (step 4+) : you model the other; the other models you -->
+<g class="fade" data-from="4">
+  <circle cx="368" cy="508" r="2.5" fill="#fff" stroke="#0F6E56" stroke-width=".8"/>
+  <circle cx="362" cy="498" r="3.5" fill="#fff" stroke="#0F6E56" stroke-width=".8"/>
+  <ellipse cx="350" cy="474" rx="22" ry="17" fill="#fff" stroke="#0F6E56" stroke-width="1"/>
+  <g transform="translate(350 472)"><circle r="7" fill="#ED93B1"/><circle cx="-2.3" cy="-1" r="1" fill="#4B1528"/><circle cx="2.3" cy="-1" r="1" fill="#4B1528"/>
+    <ellipse cx="0" cy="-12" rx="0" ry="0"/></g>
+  <circle cx="498" cy="510" r="2.5" fill="#fff" stroke="#993556" stroke-width=".8"/>
+  <circle cx="504" cy="500" r="3.5" fill="#fff" stroke="#993556" stroke-width=".8"/>
+  <ellipse cx="516" cy="476" rx="22" ry="17" fill="#fff" stroke="#993556" stroke-width="1"/>
+  <g transform="translate(516 474)"><circle r="7" fill="#5DCAA5"/><circle cx="-2.3" cy="-1" r="1" fill="#085041"/><circle cx="2.3" cy="-1" r="1" fill="#085041"/></g>
+</g>
+</svg>
+
+<!-- ===== HTML labels over the diagram ===== -->
+<div class="lab mono" style="left:56px;top:24px">computation</div>
+<div class="lab mth" style="right:52px;top:22px;font-size:16px" data-tex="Y = f(X;\theta)"></div>
+<div class="lab" style="left:186px;top:34px;color:var(--update);font-size:11.5px">previous estimate, <i>t</i> → <i>t</i>+1</div>
+<div class="lab" id="estLab" style="left:344px;top:35px;color:var(--est);font-size:12px;font-weight:600">estimates</div>
+
+<div class="box upd" id="updBox" style="left:68px;top:82px;width:162px;height:46px">update rule</div>
+<div class="lab" id="updCap" style="left:68px;top:133px;width:162px;text-align:center;color:var(--update);font-size:11.5px;white-space:normal"></div>
+
+<div class="box card fade" id="vCard" data-from="1" style="left:290px;top:62px;width:190px;height:40px"><span class="mth" data-tex="V^{\self}"></span><span>how good each option is</span><span class="vbar"><i id="vBar"></i></span></div>
+<div class="box card fade" data-from="3" style="left:290px;top:110px;width:190px;height:40px"><span class="mth" data-tex="b^{\oth}"></span><span>how far you trust the adviser</span></div>
+<div class="box card fade" data-from="4" style="left:290px;top:158px;width:190px;height:40px"><span class="mth" data-tex="\pi^{\oth}(a^{\oth}\mid s^{\oth})"></span><span>the other's strategy and goals</span></div>
+<div class="box card fade" data-from="5" style="left:290px;top:206px;width:190px;height:40px"><span class="mth" data-tex="z^{\grp}"></span><span>the group's links and ranks</span></div>
+
+<div class="box resp" style="left:518px;top:130px;width:132px;height:52px">response rule<span class="mth" style="font-weight:400" data-tex="\pi"></span></div>
+
+<div class="box pill fade" data-from="6" style="left:74px;top:202px;width:172px;height:40px"><span class="mth" data-tex="p(f_n(X)\mid \text{task})"></span><span>which rule fits the task</span></div>
+<div class="lab fade" data-from="6" style="left:240px;top:284px;color:var(--task);font-size:11.5px">task structure, instructions, goal</div>
+
+<!-- input list -->
+<div class="lab" style="left:28px;top:296px;color:var(--input);font-weight:600;font-size:13.5px">input <span class="mth" data-tex="X"></span></div>
+<div class="lab fade" data-from="1" style="left:28px;top:322px;color:var(--input)"><span class="mth" data-tex="r^{\self}"></span> your outcome</div>
+<div class="lab fade" data-from="2" style="left:28px;top:346px;color:var(--input)"><span class="mth" data-tex="a^{\oth},r^{\oth}"></span> other's choice,<br><span style="padding-left:2px">and outcome</span></div>
+<div class="lab fade" data-from="3" style="left:28px;top:386px;color:var(--input)"><span class="mth" data-tex="d^{\oth}"></span> other's advice</div>
+<div class="lab fade" data-from="4" style="left:28px;top:410px;color:var(--input)"><span class="mth" data-tex="a^{\self}_{1:t}"></span> your past actions</div>
+<div class="lab fade" data-from="5" style="left:28px;top:436px;color:var(--input)"><span class="mth" data-tex="a^{\grp}"></span> group's choices</div>
+
+<!-- output list -->
+<div class="lab" style="left:572px;top:318px;color:#5c5244;font-weight:600;font-size:13.5px">output <span class="mth" data-tex="Y"></span></div>
+<div class="lab" style="left:603px;top:347px;color:#5c5244">action <span class="mth" data-tex="a^{\self}"></span></div>
+<div class="lab" style="left:603px;top:376px;color:#5c5244">response time</div>
+<div class="lab" style="left:603px;top:404px;color:#5c5244">brain activity</div>
+
+<!-- scene labels -->
+<div class="lab" style="left:375px;top:566px;transform:translateX(-50%);background:rgba(255,255,255,.75);border-radius:5px;padding:0 5px;color:var(--teal-d);font-size:12px">you <span class="mth" data-tex="\self"></span></div>
+<div class="lab fade" data-from="2" style="left:490px;top:566px;transform:translateX(-50%);background:rgba(255,255,255,.75);border-radius:5px;padding:0 5px;color:var(--pink-d);font-size:12px">other <span class="mth" data-tex="\oth"></span></div>
+<div class="lab fade" data-from="5" style="left:263px;top:566px;transform:translateX(-50%);background:rgba(255,255,255,.75);border-radius:5px;padding:0 5px;color:var(--purple-d);font-size:12px">group <span class="mth" data-tex="\grp"></span></div>
+<div class="lab fade" data-from="5" style="left:208px;top:442px;color:var(--purple-d);font-size:10.5px;line-height:1.15">ranked<br>higher</div>
+<div class="lab mono" style="left:195px;top:589px;font-size:10px">environment</div>
+</div>
+</div>
+
+<!-- ===================== SIDE PANEL ===================== -->
+<div class="side">
+  <div class="kicker" id="kicker">step 1 of 6</div>
+  <h3 class="title" id="title"></h3>
+  <p class="body" id="body"></p>
+  <div class="tools">
+    <button id="play" type="button">&#9654; play a trial</button>
+    <button id="mathBtn" type="button" aria-pressed="false">show the math</button>
+    <span id="trialCap" aria-live="polite"></span>
+  </div>
+  <div class="eq mth" id="eq"></div>
+  <div class="eqkey mth">superscripts: <span data-tex="\self"></span> you, <span data-tex="\oth"></span> another person, <span data-tex="\grp"></span> a group</div>
+  <div class="ex" id="ex"></div>
+
+  <svg class="axes" id="axes" width="370" height="178" viewBox="0 0 370 178" aria-label="Where this step sits: players and computation">
+    <text x="227" y="14" text-anchor="middle" font-size="11" fill="#6B6560" letter-spacing=".05em">PLAYERS</text>
+    <g id="grid"></g>
+  </svg>
+
+  <div class="controls">
+    <button id="back">back</button>
+    <button id="next">next</button>
+  </div>
+  <div class="dots" id="dots"></div>
+  <div class="hint">arrow keys also move between steps</div>
+</div>
+</div>
+
+<script>
+var STEPS = [
+  { t:'Learning alone',
+    b:'You try foods and learn <strong>from</strong> how each one tastes <strong>about</strong> which food is best. After each try, you adjust your estimate by how much the taste differed from what you expected.',
+    eq:'V^{\\self} \\leftarrow V^{\\self} + \\alpha\\,(r^{\\self} - V^{\\self})',
+    cap:'outcome minus expectation',
+    ex:'', who:0, mind:0 },
+  { t:'Learning from another person',
+    b:'You watch another person eat and learn <strong>from</strong> their choices and how they turn out <strong>about</strong> which food is best. You adjust your estimate in the same way, using their outcomes.',
+    eq:'V^{\\self} \\leftarrow V^{\\self} + \\alpha^{\\oth}\\,(r^{\\oth} - V^{\\self})',
+    cap:'their outcome minus your expectation',
+    ex:'Example: Burke et al. (2010), watching a partner play a two-armed bandit.', who:1, mind:0 },
+  { t:'Learning about another person',
+    b:'You ask an adviser which food to pick and learn <strong>from</strong> whether the advice was good <strong>about</strong> how far you can trust that adviser. You now keep an estimate of the person, along with how sure you are of it.',
+    eq:'b^{\\oth}_{t+1} = p(\\text{adviser reliable} \\mid X_{1:t})',
+    cap:'updating your trust in the adviser',
+    ex:'Example: Behrens et al. (2008), advice from a confederate during reward learning.', who:1, mind:1 },
+  { t:'Inferring the other’s mind',
+    b:'You play a game and learn <strong>from</strong> an opponent’s moves <strong>about</strong> their strategy, including how your own moves change what they do next. You keep all of these estimates at once, and together they shape a single choice.',
+    eq:'\\pi^{\\oth}(a^{\\oth}_{t+1} \\mid s^{\\oth},\\, a^{\\self}_{1:t})',
+    cap:'a guess at how the other learns about you',
+    ex:'Example: Hampton et al. (2008), an inspection game between two players.', who:1, mind:2 },
+  { t:'Learning about a group and its structure',
+    b:'You watch several people choose and learn <strong>from</strong> their choices <strong>about</strong> the group: who is connected to whom, and who ranks above whom. These estimates are updated together with the others and shape one choice.',
+    eq:'p(z^{\\grp} \\mid a^{\\grp}_{1:t})',
+    cap:'working out links and ranks',
+    ex:'Examples: Gershman et al. (2017), inferring which people belong together from their preferences; Kumaran et al. (2016), learning who ranks above whom in a social hierarchy from feedback on pairs.', who:2, mind:1 },
+  { t:'One loop, several functions',
+    b:'The same loop can hold each of these kinds of learning, and which one a person uses can depend on the task. In every case, the estimates are combined into one choice.',
+    eq:'Y = f_n(X;\\theta_n), \\quad n \\sim p(f_n(X) \\mid \\text{task})',
+    cap:'several update rules',
+    ex:'Example: Charpentier et al. (2020), arbitration between copying an action and inferring the goal behind it.', who:2, mind:2 }
+];
+
+var MACROS = {'\\self':'{\\color{#0F6E56}\\mathtt{s}}','\\oth':'{\\color{#B4446F}\\mathtt{o}}','\\grp':'{\\color{#534AB7}\\mathtt{g}}'};
+function tex(el, src){
+  if (window.katex) { try { katex.render(src, el, {macros:MACROS, throwOnError:false}); return; } catch(e){} }
+  el.textContent = src.replace(/\\self/g,'s').replace(/\\oth/g,'o').replace(/\\grp/g,'g');
+}
+
+var i = 1, N = STEPS.length;
+var dotsEl = document.getElementById('dots');
+for (var k = 1; k <= N; k++) {
+  var d = document.createElement('button'); d.className = 'dot'; d.setAttribute('aria-label','step '+k);
+  (function(kk){ d.addEventListener('click', function(){ go(kk); }); })(k);
+  dotsEl.appendChild(d);
+}
+
+/* two-axis indicator */
+var COLS = ['alone','one other','group'], ROWS = ['trial and error','a model of the world or a person','a model of the other\'s mind'];
+var ROWL = [['trial and error'],['a model of the world','or a person'],['a model of the','other\'s mind']];
+var GX = 122, GY = 24, CW = 70, CH = 42;
+function cx(w){ return GX + w*CW + CW/2; }
+function cy(m){ return GY + (2-m)*CH + CH/2; }
+function drawAxes(){
+  var g = document.getElementById('grid'), s = '';
+  for (var r = 0; r < 3; r++) for (var c = 0; c < 3; c++)
+    s += '<rect x="'+(GX+c*CW+2)+'" y="'+(GY+r*CH+2)+'" width="'+(CW-4)+'" height="'+(CH-4)+'" rx="6" fill="#F0EBE3"/>';
+  for (var r2 = 0; r2 < 3; r2++)
+  { var L = ROWL[r2], y0 = cy(r2) + 4 - (L.length-1)*6.5;
+    s += '<text text-anchor="end" font-size="11.5" fill="#4F4A44">';
+    for (var q = 0; q < L.length; q++) s += '<tspan x="'+(GX-8)+'" y="'+(y0+q*13)+'">'+L[q]+'</tspan>';
+    s += '</text>'; }
+  for (var c2 = 0; c2 < 3; c2++)
+    s += '<text x="'+cx(c2)+'" y="'+(GY+3*CH+14)+'" text-anchor="middle" font-size="11.5" fill="#4F4A44">'+COLS[c2]+'</text>';
+  s += '<text x="12" y="'+(GY+1.5*CH)+'" font-size="11" fill="#6B6560" letter-spacing=".05em" transform="rotate(-90 12 '+(GY+1.5*CH)+')" text-anchor="middle">COMPUTATION</text>';
+  var pts = [];
+  for (var j = 0; j < i; j++) pts.push(cx(STEPS[j].who)+','+cy(STEPS[j].mind));
+  if (pts.length > 1) s += '<polyline points="'+pts.join(' ')+'" fill="none" stroke="#5DCAA5" stroke-width="2" stroke-dasharray="4 3"/>';
+  for (var j2 = 0; j2 < N; j2++) {
+    var S = STEPS[j2], on = j2 < i, cur = j2 === i-1;
+    var r = cur ? 11 : 8, dx = 0;
+    s += '<circle cx="'+(cx(S.who)+dx)+'" cy="'+cy(S.mind)+'" r="'+r+'" fill="'+(cur?'#0F6E56':on?'#5DCAA5':'#FFFFFF')+'" stroke="'+(on?'#0F6E56':'#CFC8BE')+'" stroke-width="1.2"/>';
+    s += '<text x="'+(cx(S.who)+dx)+'" y="'+(cy(S.mind)+4)+'" text-anchor="middle" font-size="11" font-weight="600" fill="'+(on?'#FFFFFF':'#9A938A')+'">'+(j2+1)+'</text>';
+  }
+  g.innerHTML = s;
+}
+
+function render(){
+  var S = STEPS[i-1];
+  document.getElementById('kicker').textContent = 'step ' + i + ' of ' + N;
+  document.getElementById('title').textContent = S.t;
+  document.getElementById('body').innerHTML = S.b;
+  tex(document.getElementById('eq'), S.eq);
+  document.getElementById('ex').textContent = S.ex;
+  document.getElementById('updCap').textContent = S.cap;
+  document.querySelectorAll('[data-from]').forEach(function(el){
+    var f = +el.getAttribute('data-from');
+    el.classList.toggle('hide', i < f);
+    if (el.classList.contains('box')) el.classList.toggle('new', f === i && i > 1);
+  });
+  document.querySelectorAll('[data-only]').forEach(function(el){
+    el.classList.toggle('hide', +el.getAttribute('data-only') !== i);
+  });
+  document.querySelectorAll('.dot').forEach(function(d, idx){
+    d.classList.toggle('on', idx < i); d.classList.toggle('cur', idx === i-1);
+  });
+  document.querySelectorAll('[data-not]').forEach(function(el){
+    el.classList.toggle('hide', +el.getAttribute('data-not') === i);
+  });
+  document.getElementById('stage').classList.toggle('together', i >= 4);
+  document.getElementById('estLab').textContent = i >= 4 ? 'estimates, computed together' : 'estimates';
+  document.getElementById('back').disabled = i === 1;
+  document.getElementById('next').disabled = i === N;
+  drawAxes();
+  if (history.replaceState) history.replaceState(null, '', '#' + i);
+}
+function go(n){ n = Math.max(1, Math.min(N, n)); if (n !== i) { stopTrial(); i = n; render(); } }
+
+/* math toggle: off by default, kept across steps and visits */
+function setMath(on){
+  document.body.classList.toggle('math-on', on);
+  var b = document.getElementById('mathBtn');
+  b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  b.textContent = on ? 'hide the math' : 'show the math';
+  try { localStorage.setItem('wt4math', on ? '1' : '0'); } catch(e){}
+}
+document.getElementById('mathBtn').addEventListener('click', function(){ setMath(!document.body.classList.contains('math-on')); });
+
+/* one trial: input arrives, update rule pulses, estimate changes, you act, the environment changes */
+var timers = [], ivals = [], vVal = 35;
+function el(id){ return document.getElementById(id); }
+function later(ms, fn){ timers.push(setTimeout(fn, ms)); }
+function travel(dot, path, ms){
+  var P = el(path), L = P.getTotalLength(), t0 = Date.now(), D = el(dot);
+  var p0 = P.getPointAtLength(0); D.setAttribute('cx', p0.x); D.setAttribute('cy', p0.y);
+  D.classList.remove('off');
+  var h = setInterval(function(){
+    var f = Math.min(1, (Date.now() - t0) / ms), pt = P.getPointAtLength(f * L);
+    D.setAttribute('cx', pt.x); D.setAttribute('cy', pt.y);
+    if (f >= 1) { clearInterval(h); D.classList.add('off'); }
+  }, 16);
+  ivals.push(h);
+}
+function stopTrial(){
+  timers.forEach(clearTimeout); timers = [];
+  ivals.forEach(clearInterval); ivals = [];
+  ['inDot','outDot','inHl','outHl','pickRing','spark','envFlash'].forEach(function(id){ el(id).classList.add('off'); });
+  el('envFlash').setAttribute('opacity','0');
+  el('updBox').classList.remove('pulse'); el('vCard').classList.remove('flash'); el('youB').classList.remove('hop');
+  el('trialCap').textContent = '';
+}
+function playTrial(){
+  stopTrial();
+  var px = i === 3 ? 232 : 228, py = i === 3 ? 384 : 388;
+  el('pickRing').setAttribute('cx', px); el('pickRing').setAttribute('cy', py);
+  el('spark').setAttribute('transform', 'translate(' + px + ' ' + (py - 26) + ')');
+  var cap = el('trialCap');
+  cap.textContent = '1. the outcome comes in';
+  el('inHl').classList.remove('off'); travel('inDot', 'inHl', 900);
+  later(900, function(){ el('inHl').classList.add('off'); el('updBox').classList.add('pulse'); cap.textContent = '2. the estimate is updated'; });
+  later(1350, function(){ el('updBox').classList.remove('pulse'); el('vCard').classList.add('flash');
+    vVal = vVal >= 80 ? 35 : vVal + 15; el('vBar').style.height = vVal + '%'; });
+  later(1900, function(){ el('vCard').classList.remove('flash'); el('pickRing').classList.remove('off'); el('youB').classList.add('hop');
+    cap.textContent = i === 3 ? '3. you pick an adviser' : '3. you pick a food'; });
+  later(2250, function(){ el('youB').classList.remove('hop'); });
+  later(2400, function(){ el('outHl').classList.remove('off'); travel('outDot', 'outHl', 650); cap.textContent = '4. the world changes'; });
+  later(3050, function(){ el('envFlash').classList.remove('off'); el('envFlash').setAttribute('opacity','.55'); el('spark').classList.remove('off'); });
+  later(3700, function(){ stopTrial(); });
+}
+el('play').addEventListener('click', playTrial);
+document.getElementById('back').addEventListener('click', function(){ go(i-1); });
+document.getElementById('next').addEventListener('click', function(){ go(i+1); });
+document.addEventListener('keydown', function(e){
+  if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { go(i+1); e.preventDefault(); }
+  if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { go(i-1); e.preventDefault(); }
+});
+window.addEventListener('hashchange', function(){ var n = parseInt(location.hash.slice(1),10); if (n) go(n); });
+
+function fit(){
+  var col = document.getElementById('stageCol'), st = document.getElementById('stage');
+  var s = Math.min(col.clientWidth / 720, col.clientHeight / 600);
+  st.style.transform = 'translate(-50%,-50%) scale(' + s + ')';
+}
+window.addEventListener('resize', fit);
+
+function init(){
+  document.querySelectorAll('[data-tex]').forEach(function(el){ tex(el, el.getAttribute('data-tex')); });
+  var n = parseInt((location.hash || '').slice(1), 10) || parseInt(new URLSearchParams(location.search).get('step'), 10);
+  if (n >= 1 && n <= N) i = n;
+  var q = new URLSearchParams(location.search).get('math'), m = false;
+  try { m = localStorage.getItem('wt4math') === '1'; } catch(e){}
+  if (q !== null) m = q === '1';
+  setMath(m);
+  fit(); render();
+  if (i === 1 && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) setTimeout(playTrial, 500);
+}
+if (document.readyState === 'complete') init(); else window.addEventListener('load', init);
+</script>
+<script>
+/* Citations link to the site's paper cards when embedded (same behavior as walkthrough v3). */
+(function () {
+  var CITE = /\b([A-Z][A-Za-z.'’-]+(?:\s+et al\.| (?:&amp;|&|and) [A-Z][A-Za-z.'’-]+)?),?\s*\(?((?:19|20)\d{2})\)?/g;
+  function embedded() { try { return !!(window.parent && window.parent !== window && window.parent.brainStudyClicked); } catch (e) { return false; } }
+  function linkify(el) {
+    var text = el.textContent; if (!text || !/\d{4}/.test(text)) return;
+    CITE.lastIndex = 0; var frag = document.createDocumentFragment(), last = 0, m, emb = embedded();
+    while ((m = CITE.exec(text)) !== null) {
+      if (m.index > last) frag.appendChild(document.createTextNode(text.slice(last, m.index)));
+      var c = m[0], a = document.createElement('a');
+      a.textContent = c; a.style.color = 'inherit'; a.style.textDecoration = 'underline dotted';
+      a.href = emb ? '#' : 'https://scholar.google.com/scholar?q=' + encodeURIComponent(c);
+      if (emb) a.addEventListener('click', (function(cc){ return function(ev){ ev.preventDefault(); try { window.parent.brainStudyClicked(cc); } catch(e){} }; })(c));
+      else { a.target = '_blank'; a.rel = 'noopener'; }
+      frag.appendChild(a); last = m.index + c.length;
+    }
+    if (last === 0) return;
+    if (last < text.length) frag.appendChild(document.createTextNode(text.slice(last)));
+    el.textContent = ''; el.appendChild(frag);
+  }
+  var ex = document.getElementById('ex');
+  new MutationObserver(function(){ if (!ex.querySelector('a')) linkify(ex); }).observe(ex, { childList: true });
+})();
+</script>
+</body>
+</html>

@@ -42,7 +42,9 @@ const PALETTE=['#3A8A8C','#C4923E','#6B8F71','#9B5C8C','#993c1d','#5e7ce2','#2C5
 const SCATTER_IDX=MESHES.length;
 function banner(m,ok){var b=document.getElementById('banner');b.textContent=m;b.style.background=ok?'#dbecd9':'#ffd7d2';
  b.style.color=ok?'#1d4f23':'#8a1f15';b.style.opacity=1;clearTimeout(b._t);b._t=setTimeout(()=>b.style.opacity=0,1800);}
-function route(cit){if(!cit)return;banner('→ '+cit,true);
+var ALLOW=null,RSEL=null,DISP=[];
+function route(cit,pt){if(!cit)return;banner('→ '+cit,true);
+ try{if(window.parent&&window.parent!==window&&window.parent.brainPeakClicked){window.parent.brainPeakClicked({cit:cit,sid:pt&&pt.sid,region:pt&&pt.regions&&pt.regions[0]});return;}}catch(e){}
  try{if(window.parent&&window.parent.brainStudyClicked)window.parent.brainStudyClicked(cit);}catch(e){}
  try{window.parent.postMessage({type:'brainStudyClick',citation:cit},'*');}catch(e){}}
 function attr(p,by){return by==='region'?(p.regions[0]||'(outside)'):p[by];}
@@ -83,7 +85,7 @@ function subset(by,val){
  return POINTS.filter(function(p){
   var okv = val==='__all__' ? true : (by==='region'? p.regions.includes(val) : p[by]===val);
   var oka = an==='__all__' ? true : p.analysis===an;
-  return okv && oka && peOk(p) && conOk(p) && kwOk(p) && ccOk(p);
+  return okv && oka && peOk(p) && conOk(p) && kwOk(p) && ccOk(p) && (ALLOW===null||ALLOW[p.sid]) && (RSEL===null||p.regions.some(function(r){return RSEL[r];}));
  });
 }
 // study-weighting on a spatial map: keep ONE real peak per (study x AAL parcel),
@@ -103,7 +105,7 @@ function draw(){
  var by=document.getElementById('colorby').value, val=document.getElementById('filterval').value||'__all__';
  var mode=document.getElementById('viewmode').value, outline=document.getElementById('outline').value;
  var cmap=colorMap(by), base=subset(by,val);
- var disp = mode==='studies' ? studyAgg(base) : base;
+ var disp = mode==='studies' ? studyAgg(base) : base; DISP=disp;
  var sz = mode==='studies' ? 7 : 4.5;
  var sc={type:'scatter3d',mode:'markers',
   x:disp.map(p=>p.x),y:disp.map(p=>p.y),z:disp.map(p=>p.z),
@@ -128,7 +130,7 @@ function wire(){var gd=document.getElementById('brain');
  gd.on('plotly_click',function(d){if(!d||!d.points||!d.points.length)return;
   var p=d.points[0]; if(p.data&&p.data.type!=='scatter3d')return;
   var cit=p.customdata; if(!cit&&p.text)cit=p.text.split(' · ')[0];
-  route(cit);});
+  route(cit,DISP[p.pointNumber]);});
  gd.style.cursor='pointer';}
 function fillKeywordFilter(){var s={};POINTS.forEach(p=>{(p.kw||[]).forEach(k=>{(s[k]=s[k]||{})[p.sid]=1;});});
  var keep=Object.entries(s).map(e=>[e[0],Object.keys(e[1]).length]).filter(e=>e[1]>=2).sort((a,b)=>b[1]-a[1]);
@@ -141,6 +143,10 @@ document.getElementById('colorby').addEventListener('change',()=>{fillFilter();d
 ['filterval','viewmode','analysis','outline','pe','con','pescope','keyword','cclass','copied'].forEach(function(id){document.getElementById(id).addEventListener('change',draw);});
 fillFilter();fillKeywordFilter();draw();
 window.addEventListener('message',e=>{if(e.data&&e.data.type==='brainResize'){try{Plotly.Plots.resize('brain');}catch(err){}return;}
+ if(e.data&&e.data.type==='brainSelect'){
+ RSEL=null;if(e.data.regions&&e.data.regions.length){RSEL={};e.data.regions.forEach(function(r){RSEL[r]=1;});}
+ ALLOW=null;if(e.data.sids){ALLOW={};e.data.sids.forEach(function(x){ALLOW[x]=1;});}
+ draw();return;}
  if(e.data&&e.data.type==='brainFilter'){
  document.getElementById('colorby').value=e.data.by||'region';fillFilter();
  if(e.data.value){document.getElementById('filterval').value=e.data.value;}draw();}});
