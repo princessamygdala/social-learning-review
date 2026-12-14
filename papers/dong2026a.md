@@ -1,0 +1,207 @@
+# Dong et al. (2026), Study 1 of 2
+
+**The neurocomputational mechanisms underlying the impact of social comparison on effort investment**
+
+Dong, J., Rong, Y., Ma, S., Xu, Y., & Wei, P. (2026). The neurocomputational mechanisms underlying the impact of social comparison on effort investment. Communications Biology. Advance online publication. https://doi.org/10.1038/s42003-026-10229-5
+
+2026 · peer-reviewed journal (unedited accepted manuscript, Article in Press) · [DOI: 10.1038/s42003-026-10229-5](https://doi.org/10.1038/s42003-026-10229-5)
+
+Verification: RA verified: not yet · Author verified: not yet
+
+Fields flagged low or medium confidence by the extraction: 1
+
+Studies in this paper: Study 1 · [Study 2](dong2026b.md)
+
+Tags: behavioral, Healthy adults, Neuroscience
+
+Labels: fields marked "LLM generated" were written or categorized for this review by a language model; fields marked "from the paper" are taken from the paper. Unlabeled fields are extracted facts such as a sample size or a method.
+
+## Summary
+
+**Research question (LLM generated):** How performance-based social comparison feedback, stripped of monetary value, updates a person's self-efficacy and whether that updated efficacy drives how much effort they invest in the next round.
+
+**Study focus (LLM generated):** Self-efficacy updating from performance-based social comparison feedback (downward vs. upward comparison with a purported competitor) and its consequences for subsequent effort investment; self-belief learning / social comparison
+
+**Task description:** Experiment 1 (behavioral). Participants perform a self-paced continuous color-word Stroop task, completing as many trials as they choose within a randomly chosen time window on each of 144 rounds, believing they compete in real time against another person; after each round an arrow indicates whether their correct responses per second were better (downward comparison), worse (upward comparison) or equal to the competitor's, with no monetary consequence (fixed payment). Every 3-5 rounds they rate the probability (0-100) of winning the next round, which indexes self-efficacy; the feedback sequence is pseudo-randomized (66 better, 66 worse, 12 equal) except that worse feedback is forced when performance is very poor. Time windows were 8, 10 or 12 s.
+
+## Agent loop: Y = f(X; θ)
+
+| Part | This study |
+|---|---|
+| X, input (learns from) | other/joint; social comparison feedback (own performance better/worse/equal than a purported competitor's), non-monetary |
+| Target (learns about) | self; own efficacy (perceived probability of beating the competitor in the next round) |
+| f, model | Rescorla-Wagner or delta rule |
+| θ, parameters | alpha_pos, alpha_neg, E_1 |
+| Y, fit to | self-report ratings (0-100 probability-of-winning ratings every 3-5 rounds, min-max normalized within participant to [0, 1]; 36 ratings per participant); HDDM secondary models fit to trial-level Stroop response times and accuracy |
+
+## Computational level
+
+**Players:** Single agent (participant), dyadic (one purported competitor; fictitious, feedback pseudo-randomized)
+
+**Agent constellation:** Dyadic-observation
+
+**Topic (LLM generated):** Self in the social world; Modulators and contexts of learning; Self-efficacy and ability beliefs; Motivation and social value orientation
+
+**Agent goal:**
+
+- Prediction: Predicting the probability of beating the competitor in the next round (efficacy estimate E_t, rated 0-100 every 3-5 rounds and modeled trial by trial)
+- Evaluation: Evaluating one's own competence relative to the competitor from downward versus upward comparison feedback (self-efficacy updating via prediction errors)
+- Action / policy: Deciding how much cognitive effort to invest in the upcoming round (number of correct Stroop responses per second), as a function of feedback and updated efficacy
+
+**Partner type:** artificial (Participants were told they competed in real time with a genuine competitor, but the better/worse feedback sequence was predefined and pseudo-randomized per participant (worse feedback forced only when CRPS was at or below 0.4); no real competitor existed)
+
+**Setting:** lab
+
+**Stimuli:** Chinese color-word Stroop targets (four colors, 3:1 incongruent:congruent), triangle preparation cue, arrow feedback symbols (upward = better, bidirectional = equal, downward = worse than competitor), 0-100 winning-probability rating scale; no monetary outcomes
+
+### Main results and effect sizes
+
+- Winning-probability ratings were higher after downward (better) than upward (worse) comparison feedback (64.41 vs. 57.76; standardized b = 0.190, 95% CI [0.126, 0.255])
+- The dual-learning-rate (2LR) model beat the 1LR and intercept-only models (LOOIC -327.89 vs. -40.71 vs. 224.30; deltaLOOIC 287.18 and 552.19)
+- Model-based efficacy estimates predicted the ratings (b = 0.530 [0.414, 0.647]); feedback direction predicted model-based efficacy (0.61 vs. 0.48; b = 0.320 [0.260, 0.379])
+- Effort (correct responses per second) in the next round was higher after downward feedback (0.971 vs. 0.961; b = 0.028 [0.004, 0.052]) and with higher model-based efficacy (b = 0.046 [0.012, 0.079]); mean RTs were not significantly affected (b = -0.017; b = -0.053)
+- HDDM: drift rate was faster after downward than upward feedback (b = 0.05 [0.01, 0.08], P(b>0) = 0.97) with no threshold effect (b = -0.00 [-0.02, 0.01]); efficacy did not credibly affect drift (b = 0.08 [-0.09, 0.25], P(b>0) = 0.79) or threshold (b = -0.08 [-0.25, 0.09])
+- Multilevel mediation: model-based efficacy mediated the feedback effect on mean RTs (indirect ab = -0.026 [-0.047, -0.005]); the indirect effect on CRPS was trend-level (ab = 0.022 [-0.003, 0.048])
+- Group posterior learning rates: alpha_pos = 0.210 [0.145, 0.281], alpha_neg = 0.159 [0.111, 0.210], initial efficacy 0.486 [0.353, 0.617]; learning-rate bias HDI overlapped zero (P(bias>0) = 0.905, [-0.064, 0.337])
+
+**Effect sizes:**
+
+- Standardized LMM coefficients: feedback -> rating b = 0.190 [0.126, 0.255]; efficacy -> rating b = 0.530 [0.414, 0.647]; feedback -> efficacy b = 0.320 [0.260, 0.379]; feedback -> CRPS b = 0.028 [0.004, 0.052]; efficacy -> CRPS b = 0.046 [0.012, 0.079]; feedback -> RT b = -0.017 [-0.038, 0.004]; efficacy -> RT b = -0.053 [-0.107, 0.001]. HDDM regression: feedback -> drift b = 0.05 [0.01, 0.08]; feedback -> threshold b = -0.00 [-0.02, 0.01]; efficacy -> drift b = 0.08 [-0.09, 0.25]; efficacy -> threshold b = -0.08 [-0.25, 0.09]. Mediation indirect effects: CRPS ab = 0.022 [-0.003, 0.048]; RT ab = -0.026 [-0.047, -0.005]. deltaLOOIC: 1LR 287.18, intercept 552.19 relative to 2LR. No d, r or eta-squared reported.
+
+### Source and target
+
+| Role | Coded value |
+|---|---|
+| Source type | other (purported competitor); the feedback is a joint outcome (own performance relative to the competitor's), so mark as joint [social] |
+| Source content | outcome (win/tie/lose relative-performance feedback; non-monetary) [social] |
+| Target type | self (own standing relative to the competitor) [social] |
+| Target content | state (mental state; self-efficacy = belief in own probability of outperforming the competitor) [social] |
+
+## Algorithmic level
+
+**Winning model:** 2LR efficacy-update model (Rescorla-Wagner-type; alpha_pos, alpha_neg, E_1): delta_t = f_t - E_t; E_t+1 = E_t + alpha_pos*delta_t if delta_t > 0, E_t + alpha_neg*delta_t if delta_t < 0; f_t = 1 (downward/better), 0 (upward/worse), 0.5 (lateral/equal)
+
+**Family:** Rescorla-Wagner or delta rule
+
+**Family, as the paper names it (from the paper):** Rescorla-Wagner (delta-rule with valence-asymmetric learning rates)
+
+**Class:** prediction error learning (self-efficacy belief updating from social comparison feedback)
+
+**MB / MF / Bayesian:** MF
+
+**Learning algorithm class (LLM generated):** model-free RL
+
+**Parameters** ([S] marks a social parameter):
+
+- alpha_pos [S] (learning rate for positive social comparison PEs): group posterior mean 0.210, 95% HDI [0.145, 0.281]; alpha_neg [S] (learning rate for negative social comparison PEs): 0.159 [0.111, 0.210]; E_1 (initial efficacy estimate): 0.486 [0.353, 0.617]. Recovered: alpha_pos 0.191 [0.142, 0.240], alpha_neg 0.156 [0.118, 0.196], E_1 0.486 [0.364, 0.601]. Observation-noise parameter not stated. HDDM: drift rate v and threshold a regressed on feedback / efficacy and Stroop congruency (coefficients reported in main_result)
+
+**Update rule (LLM generated):**
+
+$$
+\delta _t = f_t - E_t; E_{t+1} = E_t + \alpha _{pos} * \delta _t if \delta _t > 0, E_t + \alpha _{neg} * \delta _t if \delta _t < 0
+$$
+
+**Social term (LLM generated):**
+
+```text
+The social variable is the comparison feedback f_t inside the prediction error: 'δ_t = f_t − E_t' with 'The actual feedback (f_t) was numerically coded as 1 for downward comparison, 0 for upward comparison, and 0.5 for lateral comparison' (Methods, 'Reinforcement Learning Model'); E is the participant's self-efficacy expectation (rated likelihood of winning the next round), so the whole update is driven by social comparison. α_pos and α_neg are the valence-specific social-comparison learning rates.
+```
+
+**Social parameter(s):** alpha_pos [S] and alpha_neg [S]: learning rates scaling how much a positive (better-than-competitor) vs. negative (worse-than-competitor) social comparison prediction error updates self-efficacy; the whole update is driven by social comparison feedback
+
+### Model comparison
+
+| Model | Family | Parameters | Metric |
+|---|---|---:|---|
+| Intercept-only (null) | constant estimate, no update (E_t+1 = E_t) | 1 (E_1); any observation-noise parameter not stated | LOOIC |
+| 1LR (single learning rate) | Rescorla-Wagner delta rule | 2 (alpha, E_1); any observation-noise parameter not stated | LOOIC |
+| 2LR (dual learning rate) [winning] | Rescorla-Wagner delta rule, asymmetric learning rates | 3 (alpha_pos, alpha_neg, E_1); any observation-noise parameter not stated | LOOIC |
+| Secondary model space (not learning models): HDDM Model 1 vs Model 2 (drift rate v and threshold a regressed on social comparison feedback at round t, Model 2 adds Stroop congruency) and HDDM Model 3 vs Model 4 (v and a regressed on model-based efficacy E_t+1, Model 4 adds congruency); Models 2 and 4 selected | hierarchical drift-diffusion model (regression on v and a) | not stated | DIC |
+
+**Comparison metric:** LOOIC (leave-one-out information criterion, loo package); HDDM secondary models compared by DIC; sampler diagnostics (Rhat, ESS, divergences, BFMI) reported
+
+**Fitting method:** individual-level-fit within a hierarchical Bayesian model (Stan/rstan, 4 chains x 6,000 iterations, 3,000 warm-up, adapt_delta = 0.95); individual posterior means then used to generate round-by-round latent efficacy estimates
+
+**Fitted data:** self-report ratings (0-100 probability-of-winning ratings every 3-5 rounds, min-max normalized within participant to [0, 1]; 36 ratings per participant); HDDM secondary models fit to trial-level Stroop response times and accuracy
+
+### Wilson and Collins (2019) checklist
+
+| Rule | Score |
+|---|---|
+| 1. Design a good experiment | Yes |
+| 2. Design good models | Yes |
+| 3. Simulate, simulate, simulate | No |
+| 4. Fit the parameters | Yes |
+| 5. Check parameter recovery | Yes |
+| 6. Check model recovery | No |
+| 7. Fit real data and compare models | Yes |
+| 8. Validate the winning model | Yes |
+| 9. Analyze the winning model | Yes |
+| 10. Report results transparently | Yes |
+
+## Implementation level
+
+**fMRI model type:** none
+
+**Analysis type:** N/A
+
+**Contrasts:**
+
+- N/A (behavioral experiment
+- no neural data)
+
+**Key regions:** N/A (behavioral experiment)
+
+### Peak coordinates (MNI)
+
+N/A (no neuroimaging)
+
+## Study methodology, limitations and future directions
+
+**Field of study:** Neuroscience
+
+**Method:** behavioural
+
+**Population:** healthy adults (university students with non-psychology backgrounds, China) (mean 22.75 +/- 2.03 years; range not reported)
+
+**Sample size:** N = 32 (10 male; mean age 22.75 +/- 2.03 years); post hoc power 0.85 for a paired t-test
+
+**Publication type:** peer-reviewed journal (unedited accepted manuscript, Article in Press)
+
+**Preregistered:** Not reported
+
+**Code / repository:** not reported
+
+**Limitations (from the paper):**
+
+- we observed a stronger motivational effect of downward versus upward social comparison in moderate competitive contexts (50% downward/50% upward comparisons), but this relationship may vary with the ratio of downward to upward feedback
+- certain behavioral and computational effects varied between experiments (estimated efficacy had a significant effect on CRPS but not drift rate in Experiment 1, whereas it had a significant effect on drift rate but not CRPS in Experiment 2)
+- participants in Experiment 2 had to adhere to EEG environment constraints which may have imposed greater cognitive demand than in Experiment 1
+- we shortened the task time window from 8-12 to 6-8 seconds in Experiment 2, which may have curtailed the time available for participants to translate motivational vigor into observable behavioral output, potentially narrowing the effect sizes
+- it remains possible that a similar (effort-)discounting mechanism applies to social outcomes
+- future studies should explicitly manipulate effort requirements
+- we observed no direct correlation between these neural signatures and behavioral performance
+- the impact of social comparison feedback may be modulated by individual characteristics (e.g., social-comparison orientation, attributional style) and the broader comparison environment
+- future studies should investigate how social comparison influences other types of effort investment, such as physical effort
+
+**Future directions (from the paper):**
+
+None recorded.
+
+## Social-specificity profile
+
+How specifically social this study is at each of Marr's three levels (LLM generated). Computational: whether the source, target and context are social. Algorithmic: whether the model uses a general mechanism, a social parameter, or a distinct social structure. Neural: whether social signals are carried by shared, dedicated, or dissociated brain systems.
+
+| Level | Coding |
+|---|---|
+| Computational | source: social; target: partly; context: social |
+| Algorithmic | parametric; target |
+| Neural | no imaging |
+
+## Fields flagged low or medium confidence
+
+- learning_mode_description (MEDIUM): source coded as other/joint because the feedback is a self-vs-competitor comparison outcome; target content coded as mental state (self-efficacy); all_models_tested n_params (MEDIUM): counted from the stated update equations (E_1, alpha, alpha_pos, alpha_neg); any observation-noise or hierarchical hyperparameters are not stated; model_class (MEDIUM): functional label inferred from the model's role (efficacy belief updating via prediction errors); eligibility_flag (MEDIUM): the automated-agent caveat is a judgment call, since the fictitious competitor is a standard deception design; population_age_range (MEDIUM): only mean and SD reported, no range; publication_type (HIGH): peer-reviewed article, but the text read is the unedited accepted manuscript; wc_rule5 (MEDIUM): recovery shown only as group-level means and HDIs (Supp Table 10)
+
+---
+
+Study ID `35b16d7967c41082f_s1` · [Open this study on the review website](../index.html#paper/dong2026a)

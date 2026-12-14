@@ -621,6 +621,73 @@ circle[data-cs]:hover, rect[data-cs]:hover { stroke: var(--deep-green); stroke-w
   #fig2-stc-nested .fwsel-setchip.fwsel-on rect { fill: #a47b3a; }
   #fig2-stc-nested .fwsel-setchip.fwsel-on text { fill: #ffffff; font-weight: 700; }
 </style>
+
+<style id="papers-layout-css">
+/* Papers tab, PubMed-style layout: filters in a left panel, search and results on the right (2026-12-14) */
+#page-papers { max-width: 1340px; }
+.pm-layout { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 1.4rem; align-items: start; }
+.pm-side { position: sticky; top: 64px; max-height: calc(100vh - 76px); overflow-y: auto; background: white;
+  border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 0.9rem 0.85rem 1rem; }
+.pm-side .filter-grid { grid-template-columns: 1fr; gap: 0.4rem; }
+.pm-side .filter-group { margin: 0.5rem 0 0.9rem; }
+.pm-side .filter-dd > summary { font-size: 0.88rem; padding: 0.4rem 0.6rem; }
+.pm-side .howto { font-size: 0.8rem; }
+.pm-side-label { font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: var(--teal-dark); }
+.pm-hist { margin-bottom: 0.6rem; padding-bottom: 0.7rem; border-bottom: 1px solid var(--border); }
+#year-hist { margin-top: 0.4rem; }
+#year-hist svg { display: block; width: 100%; height: auto; cursor: crosshair; }
+#year-hist .year-brush .selection { fill: var(--amber); fill-opacity: 0.25; stroke: var(--amber); }
+.pm-year-row { display: flex; gap: 0.35rem; align-items: center; font-size: 0.85rem; color: var(--text-muted); margin-top: 0.4rem; }
+.pm-year-row .year-input { width: 74px; padding: 0.25rem 0.4rem; font-size: 0.85rem; }
+.pm-hint { font-size: 0.78rem; color: var(--text-muted); margin-top: 0.3rem; line-height: 1.35; }
+.pm-searchbar { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; background: white;
+  border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 0.8rem 0.9rem; margin-bottom: 0.6rem; }
+.pm-searchbar .search-box { flex: 1; min-width: 220px; }
+.pm-intro { font-size: 0.9rem; color: var(--text-muted); margin: 0 0 0.6rem; }
+@media (max-width: 900px) {
+  .pm-layout { grid-template-columns: 1fr; }
+  .pm-side { position: static; max-height: none; }
+}
+/* the short paper card */
+.pcard .head { align-items: center; }
+.pcard .paper-title a { color: #2b2b2b; }
+.pcard .paper-title a:hover { color: var(--deep-green); }
+.pcard .pc-row { font-size: 0.9rem; margin: 0.28rem 0; line-height: 1.45; }
+.pcard .pc-lab { font-weight: 600; color: var(--teal-dark); margin-right: 0.4rem; }
+.pcard .pc-note { color: var(--text-muted); font-size: 0.85em; }
+.pcard .pc-eq { font-size: 0.9rem; margin-top: 0.2rem; overflow-x: auto; overflow-y: hidden; color: var(--text-muted); }
+.pcard .pc-eq .tex { color: var(--text); }
+.pcard .pc-loop { font-size: 0.84rem; color: var(--text-muted); background: var(--cream); border-radius: var(--radius);
+  padding: 0.4rem 0.6rem; margin: 0.45rem 0 0.3rem; line-height: 1.5; }
+.pcard .pc-loop b { color: var(--text); font-weight: 600; }
+.pcard .pc-loop .pc-lab { display: block; margin-bottom: 0.1rem; }
+.pcard .pc-more { font-size: 0.86rem; margin-top: 0.35rem; }
+.tex-plain { font-family: inherit; }
+/* verification badges */
+.vbadges { margin-left: auto; display: inline-flex; gap: 0.3rem; flex-wrap: wrap; }
+.vbadge { display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.72rem; padding: 0.12rem 0.5rem;
+  border-radius: 99px; border: 1px solid var(--border); white-space: nowrap; }
+.vbadge .vmark { display: inline-flex; width: 0.85rem; height: 0.85rem; border-radius: 50%; border: 1px solid currentColor;
+  align-items: center; justify-content: center; font-size: 0.6rem; line-height: 1; }
+.vbadge.on { background: var(--sage-light); color: var(--deep-green-dark); border-color: var(--sage); }
+.vbadge.on .vmark { background: var(--deep-green); color: white; border-color: var(--deep-green); }
+.vbadge.off { background: transparent; color: var(--gray); }
+/* the per-study page */
+#page-paper { max-width: 960px; }
+.paper-back { font-size: 0.92rem; margin: 0 0 0.8rem; }
+.paper-md { background: white; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.4rem 1.7rem; }
+.paper-md h1 { font-size: 1.4rem; margin-top: 0; color: var(--deep-green); }
+.paper-md h2 { color: var(--teal-dark); font-size: 1.12rem; margin-top: 1.7rem; border-bottom: 1px solid var(--border); padding-bottom: 0.2rem; }
+.paper-md h3 { font-size: 1rem; color: var(--deep-green); margin-top: 1.2rem; }
+.paper-md p, .paper-md li { line-height: 1.55; font-size: 0.95rem; }
+.paper-md table { border-collapse: collapse; font-size: 0.87rem; margin: 0.5rem 0 0.9rem; width: 100%; }
+.paper-md th, .paper-md td { border: 1px solid var(--border); padding: 0.3rem 0.5rem; text-align: left; vertical-align: top; }
+.paper-md th { background: var(--cream-dark); }
+.paper-md pre { background: var(--cream); padding: 0.6rem 0.8rem; overflow-x: auto; font-size: 0.82rem; white-space: pre-wrap; border-radius: var(--radius); }
+.paper-md .katex-display, .paper-md .md-math { overflow-x: auto; overflow-y: hidden; }
+.paper-md img { max-width: 100%; border: 1px solid var(--border); border-radius: 6px; background: white; }
+.paper-md hr { border: none; border-top: 1px solid var(--border); margin: 1.6rem 0 0.8rem; }
+</style>
 </head>
 <body>
 
@@ -686,9 +753,8 @@ People learn <strong>from</strong> others, <strong>about</strong> others, and
 <strong>in the presence of</strong> others. This review organizes that capacity
 by David Marr's <strong>three levels of analysis</strong> (computational,
 algorithmic, and implementation) and by a shared vocabulary of
-<strong>source, target, and setting</strong>. This page describes how an
-individual learner becomes a social one, defines the vocabulary, and lets you
-explore what the study space has and has not studied.
+<strong>source, target, and setting</strong>. The walk-through below shows how an
+individual learner becomes a social one, and the section after it defines the vocabulary.
 </p>
 
 <h3>A walk-through</h3>
@@ -697,55 +763,6 @@ explore what the study space has and has not studied.
           style="width: 100%; height: 700px; border: 0; display: block;"
           title="Walk-through of social learning"></iframe>
 </div>
-
-<details class="fw-fold" id="why-fold"><summary>Why this review, and what is in it <span class="fw-fold-n">what counts as social here, and the four inclusion rules</span></summary>
-<div>
-<p>
-Cognitive neuroscience, cultural evolution, developmental and clinical
-psychology, behavioral economics, and computational psychiatry each define
-"social" differently. We keep the term <strong>broad</strong>, broader than
-definitions that require information from another agent: a study counts if
-what it learns <em>from</em>, what it learns <em>about</em>, or the
-<em>setting</em> is social.
-</p>
-<p>
-This <strong>living systematic review</strong> includes studies that (1) used
-computational modeling, (2) used human behavioral data, (3) involved learning
-in a social setting, and (4) involved learning over time, excluding one-shot
-inference or decision. Shared coordinates show which configurations are
-populated, which are empty, and where distinct topics share one computation.
-</p>
-<p>
-The <strong>source, target, and setting</strong> vocabulary emerged once the
-studies were laid out together, as the simplest description of what each
-learns <strong>from, about, and in</strong>.
-</p>
-
-</div></details>
-
-<h3>Marr's three levels</h3>
-<p>
-The review and the website follow
-<a href="https://en.wikipedia.org/wiki/David_Marr_(neuroscientist)" target="_blank">Marr's
-three levels of analysis</a> (<a href="https://mitpress.mit.edu/9780262514620/vision/" target="_blank">Marr, 1982</a>):
-</p>
-<ul>
-  <li><strong>Computational level:</strong> the problem the agent solves,
-      and why.</li>
-  <li><strong>Algorithmic level:</strong> the process that realizes it:
-      model families (Rescorla–Wagner, Bayesian belief updating, HGF, utility)
-      and their parameters. The <em>source</em> enters the update, the
-      <em>target</em> is updated.</li>
-  <li><strong>Implementation level:</strong> brain regions, contrasts, and
-      MNI peaks. Learning <em>about</em> social structure (medial PFC, TPJ)
-      and learning <em>from</em> a partner's outcome (ventral striatum) can
-      differ in regions under one topic label.</li>
-</ul>
-<p>
-The <a href="#" data-page="papers">Papers</a> tab shows the three levels per
-study. The <a href="#" data-page="maps">Study maps</a> tab adds a brain map, a
-timeline, and topic maps.
-</p>
 
 <h3>Source, target, setting: the vocabulary</h3>
 <p>
@@ -1085,8 +1102,8 @@ tab, with the gap map, replicated findings, and live debates.</em>
 </p>
 </div></details>
 
-<details class="fw-fold" id="open-questions-fold"><summary>Open questions: where the field has not looked <span class="fw-fold-n">the source-target matrix, the empty cells, the regions and the studies with no social parameter</span></summary>
-<div id="open-questions-block">
+<!-- the Open questions block is moved into Study maps > Research frontier at boot -->
+<div hidden><div id="open-questions-block">
 <h3 id="open-questions" style="margin-top: 2.2rem;">Open questions: what has not been studied yet</h3>
 <p>
 The matrix below shows how studies are distributed across source × target
@@ -1162,13 +1179,76 @@ parameters needed for cross-study synthesis.
     </div>
   </div>
 </div>
-</div><!--/open-questions-block-->
-</details>
+</div><!--/open-questions-block--></div>
 
+</div>
+</section>
 
-<div id="readings-wrap" style="display:flex;flex-direction:column;">
+<!-- ================= HIDDEN PAGES (reachable by URL hash, not linked from the nav) ================= -->
+<section class="page" id="page-why">
+<h1>Why this review, and what is in it</h1>
+<div class="prose">
+<div>
+<p>
+Cognitive neuroscience, cultural evolution, developmental and clinical
+psychology, behavioral economics, and computational psychiatry each define
+"social" differently. We keep the term <strong>broad</strong>, broader than
+definitions that require information from another agent: a study counts if
+what it learns <em>from</em>, what it learns <em>about</em>, or the
+<em>setting</em> is social.
+</p>
+<p>
+This <strong>living systematic review</strong> includes studies that (1) used
+computational modeling, (2) used human behavioral data, (3) involved learning
+in a social setting, and (4) involved learning over time, excluding one-shot
+inference or decision. Shared coordinates show which configurations are
+populated, which are empty, and where distinct topics share one computation.
+</p>
+<p>
+The <strong>source, target, and setting</strong> vocabulary emerged once the
+studies were laid out together, as the simplest description of what each
+learns <strong>from, about, and in</strong>.
+</p>
+
+</div>
+<p><a href="#" data-page="framework">What is social learning?</a></p>
+</div>
+</section>
+
+<section class="page" id="page-marr">
+<h1>Marr's three levels</h1>
+<div class="prose">
+<p>
+The review and the website follow
+<a href="https://en.wikipedia.org/wiki/David_Marr_(neuroscientist)" target="_blank">Marr's
+three levels of analysis</a> (<a href="https://mitpress.mit.edu/9780262514620/vision/" target="_blank">Marr, 1982</a>):
+</p>
+<ul>
+  <li><strong>Computational level:</strong> the problem the agent solves,
+      and why.</li>
+  <li><strong>Algorithmic level:</strong> the process that realizes it:
+      model families (Rescorla–Wagner, Bayesian belief updating, HGF, utility)
+      and their parameters. The <em>source</em> enters the update, the
+      <em>target</em> is updated.</li>
+  <li><strong>Implementation level:</strong> brain regions, contrasts, and
+      MNI peaks. Learning <em>about</em> social structure (medial PFC, TPJ)
+      and learning <em>from</em> a partner's outcome (ventral striatum) can
+      differ in regions under one topic label.</li>
+</ul>
+<p>
+The <a href="#" data-page="papers">Papers</a> tab shows the three levels per
+study. The <a href="#" data-page="maps">Study maps</a> tab adds a brain map, a
+timeline, and topic maps.
+</p>
+
+</div>
+</section>
+
+<section class="page" id="page-readings">
+<h1>Learn more about social learning</h1>
+<div class="prose">
 <div id="rd-learn" style="order:2;">
-<h3 style="margin-top: 2.4rem;">Learn more about social learning</h3>
+
 <p>A starter list of papers on computational models of social learning, split into reviews and syntheses and empirical and methods papers. It is not a comprehensive bibliography. See the <a href="#" data-page="papers">Papers</a> tab for the full study space.</p>
 <h4 style="margin-top: 1.4rem; color: var(--teal-dark);">Foundational reading</h4>
 <ul>
@@ -1190,69 +1270,11 @@ parameters needed for cross-study synthesis.
 <div id="framework-readings-list" style="margin-top: 0.8rem;"></div>
 
 </div><!--/rd-learn-->
-<div id="rd-resources" style="order:1;">
-<h3 style="margin-top: 0;">Resources: getting started with computational modeling of social learning</h3>
-<p>The resources we most often recommend to a reader new to this area,
-starting with this review.</p>
-
-<h4 style="margin-top: 1rem; color: var(--teal-dark);">This review</h4>
-<ul>
-  <li><strong>This website.</strong> Every study card links to the original
-    paper and, where the authors shared them, to <strong>task code and
-    data</strong>. Use the <a href="#" data-page="papers">Papers</a> tab to
-    find paradigms and implementations.</li>
-</ul>
-
-<h4 style="margin-top: 1rem; color: var(--teal-dark);">Courses &amp; tutorials</h4>
-<ul>
-  <li><a href="https://github.com/shawnrhoads/gu-psyc-347" target="_blank"><strong>Computational Models of Human Social Behavior &amp; Neuroscience</strong></a>
-    (PSYC 347, Shawn Rhoads, Georgetown): full course materials with lecture
-    notes, code labs, and reading lists, a starting point for the kinds of
-    models in this study space.</li>
-  <li><a href="https://compneuro.neuromatch.io/tutorials/intro.html" target="_blank"><strong>Neuromatch Academy: Computational Neuroscience</strong></a>:
-    free interactive tutorials on linear systems, reinforcement learning,
-    Bayesian models, fMRI analysis, and decision-making.</li>
-  <li><a href="https://compsoc.neuromatch.io/" target="_blank"><strong>Neuromatch Academy: Computational Social Science</strong></a>:
-    a second track on agent-based and game-theoretic models.</li>
-  <li><a href="https://principlesofcomputation.com/" target="_blank"><strong>Principles of Computation in Neuroscience</strong></a>
-    (Anne Churchland and colleagues): interactive textbook on the
-    computational level of brain analysis.</li>
-</ul>
-
-<h4 style="margin-top: 1rem; color: var(--teal-dark);">Modeling toolboxes</h4>
-<ul>
-  <li><a href="https://github.com/sjgershm/mfit" target="_blank"><strong>mfit</strong></a>:
-    model-fitting toolbox by Sam Gershman, used by many studies in the study
-    space for likelihood-based parameter estimation.</li>
-  <li><a href="https://github.com/shawnrhoads/pyEM" target="_blank"><strong>pyEM</strong></a>:
-    Python implementation of expectation–maximization hierarchical Bayesian
-    model fitting, useful for parameter and model recovery.</li>
-  <li><a href="https://www.tnu.ethz.ch/en/software/tapas.html" target="_blank"><strong>TAPAS / HGF toolbox</strong></a>:
-    Hierarchical Gaussian Filter implementations, used by the HGF studies in
-    the study space.</li>
-</ul>
-
-<h4 style="margin-top: 1rem; color: var(--teal-dark);">Other resources</h4>
-<ul>
-  <li><a href="https://github.com/KempnerInstitute/nicewebrl" target="_blank"><strong>nicewebrl</strong></a>
-    (Wilka Carvalho, Kempner Institute): Python framework for deploying
-    naturalistic cognitive-science experiments and AI agents in the
-    browser.</li>
-  <li><a href="https://andysbrainbook.readthedocs.io/" target="_blank"><strong>Andy's Brain Book</strong></a>:
-    fMRI analysis tutorials in AFNI, FSL, SPM, and fMRIPrep.</li>
-  <li><a href="https://nilearn.github.io/" target="_blank"><strong>nilearn</strong></a>:
-    Python neuroimaging toolbox, used to render the brain maps on this
-    site.</li>
-</ul>
-<p style="font-size: 0.88rem; color: var(--text-muted);">
-To suggest a resource, email
-<a href="mailto:compsocialreview@gmail.com">compsocialreview@gmail.com</a>.
-</p>
-</div><!--/rd-resources-->
-</div><!--/readings-wrap-->
-
 </div>
+</section>
 
+<section class="page" id="page-film">
+<h1>A day in the social world: the vocabulary in one learner's day</h1>
 <!-- ===== film + story, appended to the bottom of the framework page ===== -->
 <style>
 #fw-story{max-width:860px;margin:2.4rem auto 0;}
@@ -1269,7 +1291,7 @@ To suggest a resource, email
 #fw-story .story-badge{float:right;font-size:.78rem;color:var(--text-muted);margin-left:.6rem;}
 </style>
 <div id="fw-story">
-  <h3 style="margin-top: 2.2rem;">A day in the social world: the vocabulary in one learner's day</h3>
+  
 <p class="prose" style="color:var(--text-muted);">
 A short animated film: one learner goes through an ordinary day, from home and school to work, friends,
 the city, mental health, and back home, and at each place the social-learning findings play out as the
@@ -1295,6 +1317,12 @@ The path explorer (pick any source, content, target and setting and see the matc
 
 </section>
 
+<!-- ================= ONE STUDY (#paper/<slug>) ================= -->
+<section class="page" id="page-paper">
+<p class="paper-back"><a href="#" data-page="papers">&larr; Back to Papers</a></p>
+<div id="paper-page-body" class="paper-md"><p class="loading">Loading…</p></div>
+</section>
+
 <!-- ================= PAPERS ================= -->
 <section class="page" id="page-papers">
 <h1>Papers</h1>
@@ -1303,13 +1331,99 @@ The path explorer (pick any source, content, target and setting and see the matc
   <span class="pill papers-view" data-pview="reviews">Review papers</span>
 </div>
 <div id="papers-studies-view">
-<p class="prose" style="color: var(--text-muted);">
-One card per study. Filter by source, target, setting, model, method, neural data,
-or year. Search covers the citation and study focus.
-</p>
+<div class="pm-layout">
+<aside class="pm-side" aria-label="Filters">
+  <div class="pm-hist">
+    <div class="pm-side-label">Studies by year</div>
+    <div id="year-hist"></div>
+    <div class="pm-year-row"><input type="number" class="year-input" id="year-min" placeholder="from" min="1990" max="2030"><span>to</span><input type="number" class="year-input" id="year-max" placeholder="to" min="1990" max="2030"></div>
+    <div class="pm-hint" id="year-hist-state"></div>
+    <div class="pm-hint">Drag across the bars to filter by year, or click one bar.</div>
+  </div>
+  <div class="filter-groups">
 
-<div class="filter-bar">
-  <div style="display:flex;flex-wrap:wrap;gap:0.6rem;align-items:center;">
+    <div class="filter-group">
+      <div class="filter-group-label">Computational level</div>
+      <div class="filter-grid">
+        <details class="filter-dd"><summary><span class="filter-name">Topic (broad)</span><span class="filter-counter" data-counter="v4_broad"></span></summary><div class="filter-dd-body" style="max-height:260px;overflow-y:auto;"><span id="filter-v4-broad"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Population class</span><span class="filter-counter" data-counter="tax_popclass"></span></summary><div class="filter-dd-body"><span id="filter-tax-popclass"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Population (2026 rules)</span><span class="filter-counter" data-counter="pop_class"></span></summary><div class="filter-dd-body"><span id="filter-pop-class"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Clinical group</span><span class="filter-counter" data-counter="clin_group"></span></summary><div class="filter-dd-body"><span id="filter-clin-group"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Population (specific)</span><span class="filter-counter" data-counter="tax_pop"></span></summary><div class="filter-dd-body"><span id="filter-tax-pop"></span></div></details>
+        <label class="filter-dd" style="display:flex;align-items:center;gap:0.4rem;padding:0.35rem 0.5rem;font-size:0.9em;"><input type="checkbox" id="hideHealthyBulk"> hide healthy adults and undergraduates</label>
+        <details class="filter-dd"><summary><span class="filter-name">Source type</span><span class="filter-counter" data-counter="source"></span></summary><div class="filter-dd-body"><span id="filter-source"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Target type</span><span class="filter-counter" data-counter="target"></span></summary><div class="filter-dd-body"><span id="filter-target"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Social setting</span><span class="filter-counter" data-counter="ctx"></span></summary><div class="filter-dd-body">
+          <span class="pill" data-ctx="ctx_copresence">co-presence</span>
+          <span class="pill" data-ctx="ctx_audience">audience</span>
+          <span class="pill" data-ctx="ctx_joint_setting">joint setting</span>
+        </div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Agent goal</span><span class="filter-counter" data-counter="v4_goal"></span></summary><div class="filter-dd-body"><span id="filter-v4-goal"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Source content</span><span class="filter-counter" data-counter="source_content"></span></summary><div class="filter-dd-body"><span id="filter-source-content"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Target content</span><span class="filter-counter" data-counter="target_content"></span></summary><div class="filter-dd-body"><span id="filter-target-content"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Topic (specific)</span><span class="filter-counter" data-counter="v4_mid"></span></summary><div class="filter-dd-body" style="max-height:300px;overflow-y:auto;"><span id="filter-v4-mid"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Domain</span><span class="filter-counter" data-counter="tax_domain"></span></summary><div class="filter-dd-body"><span id="filter-tax-domain"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Topic (subdomain)</span><span class="filter-counter" data-counter="tax_topic"></span></summary><div class="filter-dd-body"><span id="filter-tax-topic"></span></div></details>
+        <div class="howto" style="grid-column:1/-1;margin:0.2rem 0 0.6rem;"><b>On the topic tree.</b> One of several possible ways to organize the literature. Topics are multi-coded: a study appears under every label that applies, so counts do not sum to the study total. Labels keep the field's own vocabulary, including terms that name a process.</div>
+        <details class="filter-dd"><summary><span class="filter-name">Build your own category</span><span class="filter-counter" data-counter="diy"></span></summary><div class="filter-dd-body">
+          <div style="font-size:0.86em;color:var(--text-muted);margin-bottom:0.4rem;">Type words separated by commas. A study matches if any of them appears in its keywords, topic labels, study focus or task description. Use this when the tree has no node for what you are looking for.</div>
+          <input id="diyInput" type="text" placeholder="e.g. gaze, eye contact, joint attention" style="width:100%;padding:0.4rem 0.5rem;font:inherit;border:1px solid var(--border);border-radius:4px;">
+          <div id="diyCount" style="font-size:0.86em;color:var(--text-muted);margin-top:0.35rem;"></div>
+        </div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Keywords (author-supplied)</span><span class="filter-counter" data-counter="keywords"></span></summary><div class="filter-dd-body" style="max-height:260px;overflow-y:auto;"><span id="filter-keywords"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Learning goal</span><span class="filter-counter" data-counter="tf_goal"></span></summary><div class="filter-dd-body"><span id="filter-tf-goal"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Social specificity (study focus)</span><span class="filter-counter" data-counter="spec_locus"></span></summary><div class="filter-dd-body"><span id="filter-spec-locus"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Partner type</span><span class="filter-counter" data-counter="v4_partner"></span></summary><div class="filter-dd-body"><span id="filter-v4-partner"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Data collection (lab, online)</span><span class="filter-counter" data-counter="v4_setting"></span></summary><div class="filter-dd-body"><span id="filter-v4-setting"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Task family</span><span class="filter-counter" data-counter="task_family"></span></summary><div class="filter-dd-body"><span id="filter-task-family"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Task name</span><span class="filter-counter" data-counter="task_name"></span></summary><div class="filter-dd-body" style="max-height:260px;overflow-y:auto;"><span id="filter-task-name"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Task paradigm (extracted text)</span><span class="filter-counter" data-counter="task_paradigm"></span></summary><div class="filter-dd-body"><span id="filter-task-paradigm"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Players</span><span class="filter-counter" data-counter="players"></span></summary><div class="filter-dd-body"><span id="filter-players"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Agent constellation</span><span class="filter-counter" data-counter="constellation"></span></summary><div class="filter-dd-body"><span id="filter-constellation"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Agent type</span><span class="filter-counter" data-counter="tf_agent_type"></span></summary><div class="filter-dd-body"><span id="filter-tf-agent-type"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Social framing</span><span class="filter-counter" data-counter="tf_framing"></span></summary><div class="filter-dd-body"><span id="filter-tf-framing"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Relational / joint features</span><span class="filter-counter" data-counter="tf_relational"></span></summary><div class="filter-dd-body"><span id="filter-tf-relational"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Partner type</span><span class="filter-counter" data-counter="partner"></span></summary><div class="filter-dd-body"><span id="filter-partner"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Outcome</span><span class="filter-counter" data-counter="outcome"></span></summary><div class="filter-dd-body"><span id="filter-outcome"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Field of study</span><span class="filter-counter" data-counter="field"></span></summary><div class="filter-dd-body"><span id="filter-field"></span></div></details>
+      </div>
+    </div>
+
+    <div class="filter-group">
+      <div class="filter-group-label">Algorithmic level</div>
+      <div class="filter-grid">
+        <details class="filter-dd"><summary><span class="filter-name">Model family</span><span class="filter-counter" data-counter="model"></span></summary><div class="filter-dd-body"><span id="filter-model"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Learning algorithm class</span><span class="filter-counter" data-counter="la_class"></span></summary><div class="filter-dd-body"><span id="filter-la-class"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Model-based / model-free</span><span class="filter-counter" data-counter="mbmf"></span></summary><div class="filter-dd-body"><span id="filter-mbmf"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Learning modality</span><span class="filter-counter" data-counter="tax_mod"></span></summary><div class="filter-dd-body"><span id="filter-tax-mod"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Social specificity (model)</span><span class="filter-counter" data-counter="spec_depth"></span></summary><div class="filter-dd-body"><span id="filter-spec-depth"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Model components</span><span class="filter-counter" data-counter="tf_comp"></span></summary><div class="filter-dd-body"><span id="filter-tf-comp"></span></div></details>
+      </div>
+    </div>
+
+    <div class="filter-group">
+      <div class="filter-group-label">Implementation level</div>
+      <div class="filter-grid">
+        <details class="filter-dd"><summary><span class="filter-name">Method</span><span class="filter-counter" data-counter="method"></span></summary><div class="filter-dd-body"><span id="filter-method"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Brain analysis (fMRI)</span><span class="filter-counter" data-counter="analysis"></span></summary><div class="filter-dd-body"><span id="filter-analysis"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Brain region (atlas, from peak coordinates)</span><span class="filter-counter" data-counter="region_atlas"></span></summary><div class="filter-dd-body" style="max-height:200px;overflow-y:auto;"><span id="filter-region-atlas"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Social specificity (neural regions)</span><span class="filter-counter" data-counter="spec_neural"></span></summary><div class="filter-dd-body"><span id="filter-spec-neural"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Brain stimulation / lesion</span><span class="filter-counter" data-counter="v4_stim"></span></summary><div class="filter-dd-body"><span id="filter-v4-stim"></span></div></details>
+      </div>
+    </div>
+
+    <div class="filter-group">
+      <div class="filter-group-label">Limitations reported by the authors</div>
+      <div class="filter-grid">
+        <details class="filter-dd"><summary><span class="filter-name">Limitation (broad group)</span><span class="filter-counter" data-counter="lim_broad"></span></summary><div class="filter-dd-body"><span id="filter-lim-broad"></span></div></details>
+        <details class="filter-dd"><summary><span class="filter-name">Limitation (category)</span><span class="filter-counter" data-counter="lim_group"></span></summary><div class="filter-dd-body" style="max-height:220px;overflow-y:auto;"><span id="filter-lim-group"></span></div></details>
+      </div>
+    </div>
+
+  </div>
+</aside>
+<div class="pm-main">
+<div class="pm-searchbar">
     <input type="text" class="search-box" id="search-input" placeholder="Search citation, focus, topic, region…" style="flex:1;min-width:220px;">
     <details class="filter-dd" id="search-fields-dd">
       <summary><span class="filter-name">Search in&hellip;</span></summary>
@@ -1324,110 +1438,17 @@ or year. Search covers the citation and study focus.
         <option value="focus">Study focus</option>
       </select>
     </label>
-  </div>
-
-  <div class="filter-row" id="filter-row-active" style="display:none;">
+</div>
+<p class="pm-intro">One card per paper. The filters on the left narrow the list; the search covers the fields chosen under <em>Search in</em>.</p>
+<div class="filter-row" id="filter-row-active" style="display:none;">
     <label>Active filters:</label>
     <span id="active-filters"></span>
     <button class="pill" id="clear-filters" style="background: var(--amber-light); color: var(--amber); border-color: var(--amber);">Clear all</button>
   </div>
-
-  <div class="filter-groups">
-
-    <div class="filter-group">
-      <div class="filter-group-label">Computational level</div>
-      <div class="filter-grid">
-        <details class="filter-dd"><summary><span class="filter-name">Domain</span><span class="filter-counter" data-counter="tax_domain"></span></summary><div class="filter-dd-body"><span id="filter-tax-domain"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Topic (subdomain)</span><span class="filter-counter" data-counter="tax_topic"></span></summary><div class="filter-dd-body"><span id="filter-tax-topic"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Population class</span><span class="filter-counter" data-counter="tax_popclass"></span></summary><div class="filter-dd-body"><span id="filter-tax-popclass"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Population (2026 rules)</span><span class="filter-counter" data-counter="pop_class"></span></summary><div class="filter-dd-body"><span id="filter-pop-class"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Clinical group</span><span class="filter-counter" data-counter="clin_group"></span></summary><div class="filter-dd-body"><span id="filter-clin-group"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Population (specific)</span><span class="filter-counter" data-counter="tax_pop"></span></summary><div class="filter-dd-body"><span id="filter-tax-pop"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Source type</span><span class="filter-counter" data-counter="source"></span></summary><div class="filter-dd-body"><span id="filter-source"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Source content</span><span class="filter-counter" data-counter="source_content"></span></summary><div class="filter-dd-body"><span id="filter-source-content"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Target type</span><span class="filter-counter" data-counter="target"></span></summary><div class="filter-dd-body"><span id="filter-target"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Target content</span><span class="filter-counter" data-counter="target_content"></span></summary><div class="filter-dd-body"><span id="filter-target-content"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Social setting</span><span class="filter-counter" data-counter="ctx"></span></summary><div class="filter-dd-body">
-          <span class="pill" data-ctx="ctx_copresence">co-presence</span>
-          <span class="pill" data-ctx="ctx_audience">audience</span>
-          <span class="pill" data-ctx="ctx_joint_setting">joint setting</span>
-        </div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Social specificity (study focus)</span><span class="filter-counter" data-counter="spec_locus"></span></summary><div class="filter-dd-body"><span id="filter-spec-locus"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Learning goal</span><span class="filter-counter" data-counter="tf_goal"></span></summary><div class="filter-dd-body"><span id="filter-tf-goal"></span></div></details>
-        <div class="howto" style="grid-column:1/-1;margin:0.2rem 0 0.6rem;"><b>On the topic tree.</b> One of several possible ways to organize the literature. Topics are multi-coded: a study appears under every label that applies, so counts do not sum to the study total. Labels keep the field's own vocabulary, including terms that name a process.</div>
-        <label class="filter-dd" style="display:flex;align-items:center;gap:0.4rem;padding:0.35rem 0.5rem;font-size:0.9em;"><input type="checkbox" id="hideHealthyBulk"> hide healthy adults and undergraduates</label>
-        <details class="filter-dd"><summary><span class="filter-name">Build your own category</span><span class="filter-counter" data-counter="diy"></span></summary><div class="filter-dd-body">
-          <div style="font-size:0.86em;color:var(--text-muted);margin-bottom:0.4rem;">Type words separated by commas. A study matches if any of them appears in its keywords, topic labels, study focus or task description. Use this when the tree has no node for what you are looking for.</div>
-          <input id="diyInput" type="text" placeholder="e.g. gaze, eye contact, joint attention" style="width:100%;padding:0.4rem 0.5rem;font:inherit;border:1px solid var(--border);border-radius:4px;">
-          <div id="diyCount" style="font-size:0.86em;color:var(--text-muted);margin-top:0.35rem;"></div>
-        </div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Topic (broad)</span><span class="filter-counter" data-counter="v4_broad"></span></summary><div class="filter-dd-body" style="max-height:260px;overflow-y:auto;"><span id="filter-v4-broad"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Topic (specific)</span><span class="filter-counter" data-counter="v4_mid"></span></summary><div class="filter-dd-body" style="max-height:300px;overflow-y:auto;"><span id="filter-v4-mid"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Agent goal</span><span class="filter-counter" data-counter="v4_goal"></span></summary><div class="filter-dd-body"><span id="filter-v4-goal"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Partner type</span><span class="filter-counter" data-counter="v4_partner"></span></summary><div class="filter-dd-body"><span id="filter-v4-partner"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Data collection (lab, online)</span><span class="filter-counter" data-counter="v4_setting"></span></summary><div class="filter-dd-body"><span id="filter-v4-setting"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Brain stimulation / lesion</span><span class="filter-counter" data-counter="v4_stim"></span></summary><div class="filter-dd-body"><span id="filter-v4-stim"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Keywords (author-supplied)</span><span class="filter-counter" data-counter="keywords"></span></summary><div class="filter-dd-body" style="max-height:260px;overflow-y:auto;"><span id="filter-keywords"></span></div></details>
-      </div>
-    </div>
-
-    <div class="filter-group">
-      <div class="filter-group-label">Algorithmic level</div>
-      <div class="filter-grid">
-        <details class="filter-dd"><summary><span class="filter-name">Learning modality</span><span class="filter-counter" data-counter="tax_mod"></span></summary><div class="filter-dd-body"><span id="filter-tax-mod"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Model family</span><span class="filter-counter" data-counter="model"></span></summary><div class="filter-dd-body"><span id="filter-model"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Model-based / model-free</span><span class="filter-counter" data-counter="mbmf"></span></summary><div class="filter-dd-body"><span id="filter-mbmf"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Learning algorithm class</span><span class="filter-counter" data-counter="la_class"></span></summary><div class="filter-dd-body"><span id="filter-la-class"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Social specificity (model)</span><span class="filter-counter" data-counter="spec_depth"></span></summary><div class="filter-dd-body"><span id="filter-spec-depth"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Model components</span><span class="filter-counter" data-counter="tf_comp"></span></summary><div class="filter-dd-body"><span id="filter-tf-comp"></span></div></details>
-      </div>
-    </div>
-
-    <div class="filter-group">
-      <div class="filter-group-label">Implementation level</div>
-      <div class="filter-grid">
-        <details class="filter-dd"><summary><span class="filter-name">Brain analysis (fMRI)</span><span class="filter-counter" data-counter="analysis"></span></summary><div class="filter-dd-body"><span id="filter-analysis"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Brain region (atlas, from peak coordinates)</span><span class="filter-counter" data-counter="region_atlas"></span></summary><div class="filter-dd-body" style="max-height:200px;overflow-y:auto;"><span id="filter-region-atlas"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Social specificity (neural regions)</span><span class="filter-counter" data-counter="spec_neural"></span></summary><div class="filter-dd-body"><span id="filter-spec-neural"></span></div></details>
-      </div>
-    </div>
-
-    <div class="filter-group">
-      <div class="filter-group-label">Limitations reported by the authors</div>
-      <div class="filter-grid">
-        <details class="filter-dd"><summary><span class="filter-name">Limitation (broad group)</span><span class="filter-counter" data-counter="lim_broad"></span></summary><div class="filter-dd-body"><span id="filter-lim-broad"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Limitation (category)</span><span class="filter-counter" data-counter="lim_group"></span></summary><div class="filter-dd-body" style="max-height:220px;overflow-y:auto;"><span id="filter-lim-group"></span></div></details>
-      </div>
-    </div>
-
-    <div class="filter-group">
-      <div class="filter-group-label">Task &amp; method</div>
-      <div class="filter-grid">
-        <details class="filter-dd"><summary><span class="filter-name">Method</span><span class="filter-counter" data-counter="method"></span></summary><div class="filter-dd-body"><span id="filter-method"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Task family</span><span class="filter-counter" data-counter="task_family"></span></summary><div class="filter-dd-body"><span id="filter-task-family"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Task name</span><span class="filter-counter" data-counter="task_name"></span></summary><div class="filter-dd-body" style="max-height:260px;overflow-y:auto;"><span id="filter-task-name"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Task paradigm (extracted text)</span><span class="filter-counter" data-counter="task_paradigm"></span></summary><div class="filter-dd-body"><span id="filter-task-paradigm"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Players</span><span class="filter-counter" data-counter="players"></span></summary><div class="filter-dd-body"><span id="filter-players"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Agent constellation</span><span class="filter-counter" data-counter="constellation"></span></summary><div class="filter-dd-body"><span id="filter-constellation"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Agent type</span><span class="filter-counter" data-counter="tf_agent_type"></span></summary><div class="filter-dd-body"><span id="filter-tf-agent-type"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Social framing</span><span class="filter-counter" data-counter="tf_framing"></span></summary><div class="filter-dd-body"><span id="filter-tf-framing"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Relational / joint features</span><span class="filter-counter" data-counter="tf_relational"></span></summary><div class="filter-dd-body"><span id="filter-tf-relational"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Partner type</span><span class="filter-counter" data-counter="partner"></span></summary><div class="filter-dd-body"><span id="filter-partner"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Outcome</span><span class="filter-counter" data-counter="outcome"></span></summary><div class="filter-dd-body"><span id="filter-outcome"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Field of study</span><span class="filter-counter" data-counter="field"></span></summary><div class="filter-dd-body"><span id="filter-field"></span></div></details>
-        <details class="filter-dd"><summary><span class="filter-name">Year</span><span class="filter-counter" data-counter="year"></span></summary><div class="filter-dd-body" style="display: flex; gap: 0.4rem; align-items: center;">
-          <input type="number" class="year-input" id="year-min" placeholder="from" min="1990" max="2030">
-          <span style="color: var(--text-muted);">–</span>
-          <input type="number" class="year-input" id="year-max" placeholder="to" min="1990" max="2030">
-        </div></details>
-      </div>
-    </div>
-
-  </div>
-</div>
-
 <div id="study-count">Loading…</div>
 <div id="study-list"></div>
+</div>
+</div>
 </div>
 <div id="papers-reviews-view" style="display:none;">
 <p class="prose" style="color: var(--text-muted);">
@@ -2775,7 +2796,67 @@ USA.
 </p>
 
 <h3>Generating new research questions</h3>
-<p>To <strong>find open questions</strong>, start with the Open questions section on the <a href="#" data-page="framework">What is social learning?</a> tab, which lists empty cells in the source/target vocabulary, under-sampled brain regions, and studies that do not yet isolate a social parameter. The Task paradigms heatmap shows which paradigms have and have not been used for which topics. The Models &amp; parameters tab shows how learning has been modeled and where models are few. The Timeline shows when the field grew and when its methods shifted.</p>
+<p>To <strong>find open questions</strong>, start with the Open questions section under <a href="#" onclick="showPage('maps');setTimeout(()=>switchMapsTab('frontier'),60);return false;">Study maps &rarr; Research frontier</a>, which lists empty cells in the source/target vocabulary, under-sampled brain regions, and studies that do not yet isolate a social parameter. The Task paradigms heatmap shows which paradigms have and have not been used for which topics. The Models &amp; parameters tab shows how learning has been modeled and where models are few. The Timeline shows when the field grew and when its methods shifted.</p>
+
+<div id="resources">
+<h3>Resources: getting started with computational modeling of social learning</h3>
+<p>The resources we most often recommend to a reader new to this area,
+starting with this review.</p>
+
+<h4 style="margin-top: 1rem; color: var(--teal-dark);">This review</h4>
+<ul>
+  <li><strong>This website.</strong> Every study card links to the original
+    paper and, where the authors shared them, to <strong>task code and
+    data</strong>. Use the <a href="#" data-page="papers">Papers</a> tab to
+    find paradigms and implementations.</li>
+</ul>
+
+<h4 style="margin-top: 1rem; color: var(--teal-dark);">Courses &amp; tutorials</h4>
+<ul>
+  <li><a href="https://github.com/shawnrhoads/gu-psyc-347" target="_blank"><strong>Computational Models of Human Social Behavior &amp; Neuroscience</strong></a>
+    (PSYC 347, Shawn Rhoads, Georgetown): full course materials with lecture
+    notes, code labs, and reading lists, a starting point for the kinds of
+    models in this study space.</li>
+  <li><a href="https://compneuro.neuromatch.io/tutorials/intro.html" target="_blank"><strong>Neuromatch Academy: Computational Neuroscience</strong></a>:
+    free interactive tutorials on linear systems, reinforcement learning,
+    Bayesian models, fMRI analysis, and decision-making.</li>
+  <li><a href="https://compsoc.neuromatch.io/" target="_blank"><strong>Neuromatch Academy: Computational Social Science</strong></a>:
+    a second track on agent-based and game-theoretic models.</li>
+  <li><a href="https://principlesofcomputation.com/" target="_blank"><strong>Principles of Computation in Neuroscience</strong></a>
+    (Anne Churchland and colleagues): interactive textbook on the
+    computational level of brain analysis.</li>
+</ul>
+
+<h4 style="margin-top: 1rem; color: var(--teal-dark);">Modeling toolboxes</h4>
+<ul>
+  <li><a href="https://github.com/sjgershm/mfit" target="_blank"><strong>mfit</strong></a>:
+    model-fitting toolbox by Sam Gershman, used by many studies in the study
+    space for likelihood-based parameter estimation.</li>
+  <li><a href="https://github.com/shawnrhoads/pyEM" target="_blank"><strong>pyEM</strong></a>:
+    Python implementation of expectation–maximization hierarchical Bayesian
+    model fitting, useful for parameter and model recovery.</li>
+  <li><a href="https://www.tnu.ethz.ch/en/software/tapas.html" target="_blank"><strong>TAPAS / HGF toolbox</strong></a>:
+    Hierarchical Gaussian Filter implementations, used by the HGF studies in
+    the study space.</li>
+</ul>
+
+<h4 style="margin-top: 1rem; color: var(--teal-dark);">Other resources</h4>
+<ul>
+  <li><a href="https://github.com/KempnerInstitute/nicewebrl" target="_blank"><strong>nicewebrl</strong></a>
+    (Wilka Carvalho, Kempner Institute): Python framework for deploying
+    naturalistic cognitive-science experiments and AI agents in the
+    browser.</li>
+  <li><a href="https://andysbrainbook.readthedocs.io/" target="_blank"><strong>Andy's Brain Book</strong></a>:
+    fMRI analysis tutorials in AFNI, FSL, SPM, and fMRIPrep.</li>
+  <li><a href="https://nilearn.github.io/" target="_blank"><strong>nilearn</strong></a>:
+    Python neuroimaging toolbox, used to render the brain maps on this
+    site.</li>
+</ul>
+<p style="font-size: 0.88rem; color: var(--text-muted);">
+To suggest a resource, email
+<a href="mailto:compsocialreview@gmail.com">compsocialreview@gmail.com</a>.
+</p>
+</div><!--/rd-resources-->
 
 <h3>Want to contribute or collaborate?</h3>
 <p>We welcome help. Get in touch if you want to:</p>
@@ -2987,6 +3068,10 @@ function showPage(name, push=true) {
       try { if (typeof initFrameworkPage === 'function') initFrameworkPage(); } catch (e) {}
     }, 50);
   }
+  // the hidden pages that were split off the framework page (2026-12-14)
+  if (name === 'readings') { try { renderFrameworkReadings(); } catch (e) {} }
+  if (name === 'film') { setTimeout(() => { try { renderStory(); } catch (e) {} }, 50); }
+  if (push && name === 'paper') return;
   if (push) pushViewState({page: name});
 }
 // View state lives in the URL hash: #page, #maps/<sub-tab>, #maps/brain/region=<name>. Every
@@ -2994,6 +3079,7 @@ function showPage(name, push=true) {
 // to exactly that view and re-render it (popstate below), and a hash can be shared as a link.
 let VIEW_STATE = { page: 'home', mtab: 'network', region: '' };
 function viewHash(v) {
+  if (v.page === 'paper') return '#paper/' + (v.slug || '');
   let h = '#' + (v.page || 'home');
   if (v.page === 'maps') { h += '/' + (v.mtab || 'network'); if (v.mtab === 'brain' && v.region) h += '/region=' + encodeURIComponent(v.region); }
   return h;
@@ -3007,6 +3093,7 @@ var BOOT_PAPER = ((location.hash || '').match(/^#paper\/([A-Za-z0-9_]+)$/) || []
 function parseViewHash(h) {
   const parts = (h || '').replace(/^#/, '').split('/');
   const v = { page: parts[0] || 'home', mtab: 'network', region: '' };
+  if (v.page === 'paper') v.slug = parts[1] || '';
   if (v.page === 'maps') { v.mtab = parts[1] || 'network'; const m = (parts[2] || '').match(/^region=(.*)$/); if (m) { try { v.region = decodeURIComponent(m[1]); } catch (e) { v.region = m[1]; } } }
   return v;
 }
@@ -3021,6 +3108,7 @@ function pushViewState(patch) {
 function applyViewState(v) {
   VIEW_STATE = Object.assign({}, v);
   showPage(v.page, false);
+  if (v.page === 'paper') openPaperPage(v.slug);
   if (v.page === 'maps') {
     switchMapsTab(v.mtab || 'network', false);
     if (v.mtab === 'brain') setTimeout(() => {
@@ -3060,7 +3148,8 @@ const SITE_DESTINATIONS = [
   { label: 'Study-to-Study Map and Study Network Map', sub: 'shared-tag links between studies (Study topic maps)', kw: ['atlas', 'related', 'similar', 'shared tags', 'connections', 'relate'], run: () => { showPage('maps'); switchMapsTab('network'); setTimeout(() => { const a = document.getElementById('maps-pane-atlas'); if (a) a.scrollIntoView({ behavior: 'smooth' }); }, 200); } },
   { label: 'Simulation sandbox', sub: 'interactive widgets', kw: ['sandbox', 'simulation', 'pooling', 'widget'], run: () => { showPage('maps'); switchMapsTab('models'); setTimeout(() => { const a = document.getElementById('maps-pane-sandbox'); if (a) a.scrollIntoView({ behavior: 'smooth' }); }, 200); } },
   { label: 'Self versus other learning', sub: 'operationalizations, conflict, boundary', kw: ['self', 'other', 'prosocial', 'harm', 'altruism', 'conflict', 'boundary'], run: () => { showPage('maps'); switchMapsTab('selfother'); } },
-  { label: 'What is social learning?', sub: 'framework and readings', kw: ['framework', 'learn', 'readings', 'intro', 'definition'], run: () => { showPage('framework'); } },
+  { label: 'What is social learning?', sub: 'walk-through and the source, target and setting vocabulary', kw: ['framework', 'learn', 'intro', 'definition', 'vocabulary', 'source', 'target', 'setting', 'walk-through'], run: () => { showPage('framework'); } },
+  { label: 'Resources', sub: 'courses, tutorials and modeling toolboxes (About page)', kw: ['resource', 'course', 'tutorial', 'toolbox', 'getting started', 'reading'], run: () => { showPage('about'); setTimeout(() => { const r = document.getElementById('resources'); if (r) r.scrollIntoView({ behavior: 'smooth' }); }, 80); } },
   { label: 'Submit a paper or correction', sub: '', kw: ['submit', 'correction', 'add', 'error', 'contribute'], run: () => { showPage('submit'); } },
 ];
 function siteSearchToggle(open) {
@@ -3196,10 +3285,10 @@ function fieldsOf(s) {
 // FGROUPSTART: one visible row per level on the Papers tab (2026-09-23).
 // The panel is not rebuilt, only rearranged, so every pill keeps its id and its behavior.
 const FG_PRIMARY = {
-  'Computational level': ['Topic (broad)', 'Source type', 'Target type', 'Agent goal', 'Population'],
+  'Computational level': ['Topic (broad)', 'Population', 'Source type', 'Target type'],
   'Algorithmic level': ['Model family', 'Learning algorithm class', 'Model-based / model-free'],
-  'Implementation level': ['Brain region (atlas, from peak coordinates)', 'Brain analysis (fMRI)'],
-  'Task & method': ['Method', 'Task family', 'Players', 'Year'],
+  'Implementation level': ['Method', 'Brain analysis (fMRI)', 'Brain region (atlas, from peak coordinates)'],
+  'Limitations reported by the authors': [],
 };
 const FG_POPULATION = ['Population class', 'Population (2026 rules)', 'Clinical group', 'Population (specific)'];
 
@@ -4236,68 +4325,6 @@ function groupByPaper(studies) {
   });
 }
 
-function paperCard(p) {
-  const fams = p.model_families.length
-    ? p.model_families.slice(0, 3).map(f => `<span class="badge ${badgeFor(f)}">${escapeHtml(f)}</span>`).join('')
-    : '<span class="badge badge-gray">no model</span>';
-  const methodBadge = p.has_neural ? 'badge-sage' : 'badge-gray';
-  const methodStr = p.methods.slice(0, 2).join(' / ') || '—';
-  const popBadges = (p.populations || [])
-    .map(pop => {
-      const cls = badgeForPopulation(pop);
-      if (!cls) return '';
-      const label = pop === 'mixed' ? 'mixed sample' : pop;
-      const tip = pop === 'mixed'
-        ? ' title="Sample combines multiple population groups (e.g. healthy + clinical, or multiple age groups)."'
-        : '';
-      return `<span class="badge ${cls}"${tip}>${escapeHtml(label)}</span>`;
-    }).filter(Boolean).join('');
-  const flagBadge = '';   // flag is internal-only; not surfaced on the website
-  const preprint = (p.publication_type || '').toLowerCase().includes('preprint')
-    ? '<span class="badge badge-amber">Preprint</span>' : '';
-  const prereg = p.preregistered
-    ? '<span class="badge badge-green">preregistered</span>' : '';
-  const wcBadge = p.validation >= 3
-    ? '<span class="badge badge-sage" title="Meets Wilson–Collins model-validation practices (simulation, parameter &amp; model recovery, posterior predictive checks)">Wilson–Collins validated</span>' : '';
-  const srcStr = p.source_types.length ? p.source_types.join(', ') : '—';
-  const tgtStr = p.target_types.length ? p.target_types.join(', ') : '—';
-  const doi = p.doi && p.doi.startsWith('10.')
-    ? `<a href="https://doi.org/${escapeHtml(p.doi)}" target="_blank">DOI</a>` : '';
-  const nStudies = p.n_studies > 1 ? `<span class="nstudies">${p.n_studies} studies</span>` : '';
-  return `
-    <div class="card clickable" data-pid="${escapeHtml(p.paper_id)}">
-      <div class="head">
-        <span class="citation">${escapeHtml(p.citation_short || '(no citation)')}${nStudies}</span>
-        <span style="color: var(--text-muted); font-size: 0.85rem;">${escapeHtml(p.year || '')}</span>
-        ${doi}
-      </div>
-      ${p.title ? `<div class="paper-title">${escapeHtml(p.title)}</div>` : ''}
-      <div class="badges">
-        ${fams}
-        <span class="badge ${methodBadge}">${escapeHtml(methodStr)}${p.has_neural ? ' · neural' : ''}</span>
-        ${popBadges}
-        ${wcBadge}
-        ${prereg}
-        ${preprint}
-        ${flagBadge}
-        ${(p._studies && p._studies[0] && p._studies[0].code_url && /^https?:\/\//.test(p._studies[0].code_url)) ? '<span class="badge badge-sage">code available</span>' : ''}
-        ${(p._studies && p._studies[0])
-            ? fieldsOf(p._studies[0]).map(f => '<span class="badge badge-amber">' + escapeHtml(f) + '</span>').join('')
-            : ''}
-      </div>
-      <div class="focus">${escapeHtml(tidyText(p.study_focus))}</div>
-      <div class="meta-row">
-        <strong>Source:</strong> ${escapeHtml(srcStr)} &nbsp;·&nbsp;
-        <strong>Target:</strong> ${escapeHtml(tgtStr)} &nbsp;·&nbsp;
-        ${(function () {
-            const m = String(p.sample_size || '').match(/N\s*=\s*([\d,]+)/i);
-            return m ? '<strong>N:</strong> ' + escapeHtml(m[1]) : '';
-          })()}
-      </div>
-    </div>
-  `;
-}
-
 let SORT_STATE = 'author';
 function authorKey(cit) {
   // first author surname from "Surname et al. (Year)" / "Surname & Other (Year)"
@@ -4602,6 +4629,8 @@ function renderStudies() {
   if (byPaper.length > 300) {
     list.innerHTML += `<div class="loading">Showing first 300 papers; refine filters to see more.</div>`;
   }
+  typesetTex(list);
+  try { renderYearHist(); } catch (e) { console.warn('year histogram:', e); }
   // Update count to show papers + studies
   document.getElementById('study-count').innerHTML =
     `<strong>${byPaper.length}</strong> papers · ${filtered.length} studies` +
@@ -6005,20 +6034,23 @@ document.addEventListener('click', e => {
 
 
 
-// PAPERLINKSTART: #paper/<id> opens that study card, which is what the printed table links to (2026-09-24)
+// PAPERLINKSTART: #paper/<slug> is the study's own page (2026-12-14). Older links carry a paper_id or a
+// study_id; openPaperPage resolves them to the slug. ?paper=<id> is read once at boot.
 (function () {
-  function openFromHash(tries) {
-    var id = ((location.hash || '').match(/^#paper\/([A-Za-z0-9_]+)$/) || [])[1] || BOOT_PAPER;
-    if (!id) return;
-    if (typeof STUDIES === 'undefined' || !STUDIES.length || typeof openPaperModal !== 'function') {
-      if (tries > 0) setTimeout(function () { openFromHash(tries - 1); }, 250);
-      return;
-    }
-    showPage('papers', false);
-    setTimeout(function () { openPaperModal(id); BOOT_PAPER = ''; }, 60);
+  function route() {
+    var v = parseViewHash(location.hash);
+    if (v.page !== 'paper') return;
+    if (VIEW_STATE.page === 'paper' && VIEW_STATE.slug === v.slug && PAPER_PAGE_CUR) return;
+    applyViewState(v);
   }
-  document.addEventListener('DOMContentLoaded', function () { openFromHash(40); });
-  window.addEventListener('hashchange', function () { openFromHash(4); });
+  document.addEventListener('DOMContentLoaded', function () {
+    if (BOOT_PAPER && !/^#paper\//.test(location.hash || '')) {
+      try { history.replaceState({ page: 'paper', slug: BOOT_PAPER }, '', '#paper/' + BOOT_PAPER); } catch (e) {}
+      applyViewState({ page: 'paper', mtab: 'network', region: '', slug: BOOT_PAPER });
+    }
+    BOOT_PAPER = '';
+  });
+  window.addEventListener('hashchange', route);
 })();
 // PAPERLINKEND
 
@@ -7006,12 +7038,355 @@ function wcTable(wc) {
   return `<table class="wc"><tbody>${body}</tbody></table>`;
 }
 
-// Paper IDs (or exact citation_short strings) that a human has verified.
-// Populate from the maintainers' list; empty = none verified yet.
-const HUMAN_VERIFIED = new Set([]);
-function isHumanVerified(head) {
-  return HUMAN_VERIFIED.has(head.paper_id) || HUMAN_VERIFIED.has(head.citation_short);
+
+// PAPERPAGESTART (2026-12-14): the slug map, the verification badges, the short paper card, the
+// year histogram on the Papers tab and the per-study page at #paper/<slug>.
+// PAPER_SLUGS (slug -> [study_id, paper_id]) is written by scripts/build_paper_pages.py.
+/*PAPER_SLUGS_START*/const PAPER_SLUGS = {"aboody2023a":["62dea763b3eaf1e66_s1","62dea763b3eaf1e66"],"aktas2026a":["0bcb37c82ed190c62_s1","0bcb37c82ed190c62"],"alister2026a":["2e41ac55a79b0cb68_s1","2e41ac55a79b0cb68"],"alister2026b":["2e41ac55a79b0cb68_s2","2e41ac55a79b0cb68"],"alister2026c":["2e41ac55a79b0cb68_s3","2e41ac55a79b0cb68"],"allen2024a":["ae20b03d9449119c0_s1","ae20b03d9449119c0"],"allidina2021a":["a1cf8e25627c14bde_s1","a1cf8e25627c14bde"],"allidina2021b":["a1cf8e25627c14bde_s2","a1cf8e25627c14bde"],"allidina2021c":["a1cf8e25627c14bde_s3","a1cf8e25627c14bde"],"allidina2021d":["a1cf8e25627c14bde_s4","a1cf8e25627c14bde"],"allidina2021e":["a1cf8e25627c14bde_s5","a1cf8e25627c14bde"],"allidina2025a":["a549906e29a2f9bf5_s1","a549906e29a2f9bf5"],"allidina2025b":["a549906e29a2f9bf5_s2","a549906e29a2f9bf5"],"allidina2025c":["a549906e29a2f9bf5_s3","a549906e29a2f9bf5"],"anllo2024a":["ae55e9533511109cd_s1","ae55e9533511109cd"],"anllo2024b":["ae55e9533511109cd_s2","ae55e9533511109cd"],"apps2015a":["ad1a6e903ea4d2f38_s1","ad1a6e903ea4d2f38"],"aquino2020a":["ad1a881a7ce1349fe_s1","ad1a881a7ce1349fe"],"atlas2016a":["a5b2c0aa182d22e77_s1","a5b2c0aa182d22e77"],"babur2024a":["a2cdcaf4b59eacb91_s1","a2cdcaf4b59eacb91"],"bang2017a":["a95eb220fdbe63dcd_s1","a95eb220fdbe63dcd"],"bang2017b":["a95eb220fdbe63dcd_s2","a95eb220fdbe63dcd"],"bang2017c":["a95eb220fdbe63dcd_s3","a95eb220fdbe63dcd"],"bang2017d":["a95eb220fdbe63dcd_s4","a95eb220fdbe63dcd"],"bang2017e":["a95eb220fdbe63dcd_s5","a95eb220fdbe63dcd"],"bang2017f":["a95eb220fdbe63dcd_s6","a95eb220fdbe63dcd"],"bang2022a":["ad7b44d47520e9e12_s1","ad7b44d47520e9e12"],"barnby2020a":["a2b27883579d6f342_s1","a2b27883579d6f342"],"barnby2022a":["afd606b4dc8edcad1_s1","afd606b4dc8edcad1"],"barnby2022b":["afd606b4dc8edcad1_s2","afd606b4dc8edcad1"],"barnby2024a":["a22a39917d0dd8ed8_s1","a22a39917d0dd8ed8"],"barnby2025a":["a6e0cdae5974d3b41_s1","a6e0cdae5974d3b41"],"barneshorowitz2025a":["ffda7ff00ea16f279_s1","ffda7ff00ea16f279"],"bass2021a":["affdf48c264a99879_s2","affdf48c264a99879"],"bavard2024a":["8a602df092a7d2ff5_s1","8a602df092a7d2ff5"],"becker2017a":["a204653ce20c31792_s1","a204653ce20c31792"],"becker2019a":["a0cdccddf2144a383_s1","a0cdccddf2144a383"],"behrens2008a":["ab722870328c9d745_s1","ab722870328c9d745"],"bellebaum2012a":["a1d61851931124089_s1","a1d61851931124089"],"bellucci2020a":["a9314fd573def5ba4_s1","a9314fd573def5ba4"],"bellucci2020b":["a9314fd573def5ba4_s2","a9314fd573def5ba4"],"bellucci2020c":["a9314fd573def5ba4_s3","a9314fd573def5ba4"],"bellucci2023a":["a0c8ea17d52248403_s1","a0c8ea17d52248403"],"bellucci2025a":["f7fac0fdb6ccbb632_s1","f7fac0fdb6ccbb632"],"beltzer2019a":["cc1218f4f1e6695f5_s1","cc1218f4f1e6695f5"],"beltzer2023a":["a8286f527041f9a9a_s1","a8286f527041f9a9a"],"benistant2024a":["a3e50173a79c7cd03_s1","a3e50173a79c7cd03"],"benistant2025a":["a6775e847c8afacd3_s1","a6775e847c8afacd3"],"benistant2025b":["a6775e847c8afacd3_s2","a6775e847c8afacd3"],"biele2009a":["6ff9dc196e38f8c18_s1","6ff9dc196e38f8c18"],"biele2009b":["6ff9dc196e38f8c18_s2","6ff9dc196e38f8c18"],"biele2011a":["aec5330e361394fc7_s1","aec5330e361394fc7"],"bischofberger2025a":["83ee1d52240b7ace8_s1","83ee1d52240b7ace8"],"bjorlinavdic2023a":["ae90896dda8a10f7a_s1","ae90896dda8a10f7a"],"blanchard2020a":["a6e960f86a4bc326f_s1","a6e960f86a4bc326f"],"bone2021a":["dd374cb7dfa3c562f_s1","dd374cb7dfa3c562f"],"boorman2013a":["bfd5449763c31dc93_s1","bfd5449763c31dc93"],"bradley2020a":["a00410a50b2a7157b_s1","a00410a50b2a7157b"],"bray2007a":["abbaa5732e78c069d_s1","abbaa5732e78c069d"],"brazil2013a":["65985403b7f0d4678_s1","65985403b7f0d4678"],"brudner2022a":["b8ffe06d669e0bf1d_s1","b8ffe06d669e0bf1d"],"buadesrotger2023a":["afb81d7b37c8d463a_s1","afb81d7b37c8d463a"],"buchsbaum2011a":["402ca8256aad23506_s1","402ca8256aad23506"],"buchsbaum2011b":["402ca8256aad23506_s2","402ca8256aad23506"],"buehler2025a":["afd0df0cd14192101_s1","afd0df0cd14192101"],"buergi2026a":["91db4776f98d1a40f_s1","91db4776f98d1a40f"],"buergi2026b":["91db4776f98d1a40f_s2","91db4776f98d1a40f"],"buergi2026c":["91db4776f98d1a40f_s3","91db4776f98d1a40f"],"buergi2026d":["91db4776f98d1a40f_s4","91db4776f98d1a40f"],"buergi2026e":["91db4776f98d1a40f_s5","91db4776f98d1a40f"],"buergi2026f":["91db4776f98d1a40f_s6","91db4776f98d1a40f"],"buergi2026g":["91db4776f98d1a40f_s7","91db4776f98d1a40f"],"buergi2026h":["91db4776f98d1a40f_s8","91db4776f98d1a40f"],"buergi2026i":["91db4776f98d1a40f_s9","91db4776f98d1a40f"],"burke2010a":["c866143cbd8e41069_s1","c866143cbd8e41069"],"burke2016a":["aa792de35f80feb74_s1","aa792de35f80feb74"],"burnside2019a":["a286a3f21983708d7_s1","a286a3f21983708d7"],"cahalan2026a":["1baecaf934233538e_s2","1baecaf934233538e"],"cahalan2026b":["1baecaf934233538e_s3","1baecaf934233538e"],"camerer1998a":["01ad29c248a0b085c_s1","01ad29c248a0b085c"],"camerer1999a":["ab9129a02398500c2_s1","ab9129a02398500c2"],"camerer1999b":["ab9129a02398500c2_s2","ab9129a02398500c2"],"camerer1999c":["ab9129a02398500c2_s3","ab9129a02398500c2"],"cavanagh2011a":["ac739eb9ee61d9c5a_s1","ac739eb9ee61d9c5a"],"chackochan2019a":["a8a8de79a9824ebef_s1","a8a8de79a9824ebef"],"chang2010a":["a6e4643b5be9b53d0_s1","a6e4643b5be9b53d0"],"chang2025a":["8068e32c244d4dc80_s1","8068e32c244d4dc80"],"chang2025b":["8068e32c244d4dc80_s2","8068e32c244d4dc80"],"charlton2026a":["40c906dedac5c4b53_s1","40c906dedac5c4b53"],"charpentier2020a":["a0f2e0862f7be225c_s1","a0f2e0862f7be225c"],"charpentier2020b":["a0f2e0862f7be225c_s2","a0f2e0862f7be225c"],"charpentier2024a":["afd5b711e4d35db97_s1","afd5b711e4d35db97"],"charpentier2024b":["afd5b711e4d35db97_s2","afd5b711e4d35db97"],"chen2017a":["a9848c84183aa4aea_s1","a9848c84183aa4aea"],"chen2024a":["a72733d5dd128ea96_s1","a72733d5dd128ea96"],"chen2024b":["a72733d5dd128ea96_s2","a72733d5dd128ea96"],"chen2026a":["ef277437befea2c8e_s1","ef277437befea2c8e"],"cheung2021a":["aecdcd0c0e912c532_s1","aecdcd0c0e912c532"],"chien2016a":["ad0eac35025a13070_s1","ad0eac35025a13070"],"cho2022a":["63ea5649885538760_s1","63ea5649885538760"],"cho2022b":["63ea5649885538760_s2","63ea5649885538760"],"cho2022c":["63ea5649885538760_s3","63ea5649885538760"],"christopoulos2015a":["a8298436254387388_s1","a8298436254387388"],"chung2018a":["afb6b3e3661811f86_s1","afb6b3e3661811f86"],"ciranka2024a":["a057516ab87b79a81_s1","a057516ab87b79a81"],"cisler2015a":["a867322e7b21f303d_s1","a867322e7b21f303d"],"cisler2015b":["a867322e7b21f303d_s2","a867322e7b21f303d"],"cisler2019a":["a20e877f71fab27e9_s1","a20e877f71fab27e9"],"clarkson2023a":["54c494c13257d29ef_s1","54c494c13257d29ef"],"collette2017a":["ac46ee22ccf716c5f_s1","ac46ee22ccf716c5f"],"collins2016a":["a21d0e1221204e6a7_s1","a21d0e1221204e6a7"],"collins2021a":["aed0e37022d326c92_s1","aed0e37022d326c92"],"colombo2014a":["ac7c0ebf911382402_s1","ac7c0ebf911382402"],"colombo2014b":["ac7c0ebf911382402_s2","ac7c0ebf911382402"],"cook2018a":["a33805f70dcd7a684_s1","a33805f70dcd7a684"],"cooper2010a":["311f8a9733519d9cf_s1","311f8a9733519d9cf"],"cooper2012a":["a941675f73ddb4a9d_s1","a941675f73ddb4a9d"],"cooper2014a":["a6dd1e063ef951bf7_s1","a6dd1e063ef951bf7"],"cui2021a":["ab55cdf703297acb8_s1","ab55cdf703297acb8"],"cui2021b":["ab55cdf703297acb8_s2","ab55cdf703297acb8"],"cui2021c":["ab55cdf703297acb8_s3","ab55cdf703297acb8"],"cutler2021a":["6079ff28549050bbc_s1","6079ff28549050bbc"],"dabas2025a":["5411b6096e42fd2fb_s1","5411b6096e42fd2fb"],"danwitz2025a":["f09938f64926823aa_s1","f09938f64926823aa"],"danwitz2025b":["f09938f64926823aa_s2","f09938f64926823aa"],"dasilvapinho2024a":["a87df681de092cd6d_s1","a87df681de092cd6d"],"dasilvapinho2024b":["a87df681de092cd6d_s3","a87df681de092cd6d"],"davidson2026a":["2454ff940bfe46fe6_s1","2454ff940bfe46fe6"],"davidson2026b":["3627c8c593aebb64b_s1","3627c8c593aebb64b"],"davis2025a":["ac43c16de65d32bf5_s2","ac43c16de65d32bf5"],"davis2026a":["d8289799a3c4f2e7a_s1","d8289799a3c4f2e7a"],"davis2026b":["d8289799a3c4f2e7a_s2","d8289799a3c4f2e7a"],"deffner2020a":["a49c01d79541cb445_s1","a49c01d79541cb445"],"dejoseph2024a":["a5f0d9e7021894afb_s1","a5f0d9e7021894afb"],"deng2023a":["a69f025cbcb4e3d3f_s1","a69f025cbcb4e3d3f"],"deng2026a":["758d364286373275f_s1","758d364286373275f"],"deng2026b":["758d364286373275f_s2","758d364286373275f"],"devaine2014a":["ae41a6609b6740e29_s1","ae41a6609b6740e29"],"devaine2017a":["a026a5057e5c402fa_s1","a026a5057e5c402fa"],"diaconescu2014a":["ad8c91c1b0277d469_s1","ad8c91c1b0277d469"],"diaconescu2017a":["a1b6b5214ee0f278c_s1","a1b6b5214ee0f278c"],"diaconescu2017b":["a1b6b5214ee0f278c_s2","a1b6b5214ee0f278c"],"diaconescu2020a":["35f377248165a939d_s1","35f377248165a939d"],"diaconescu2020b":["a7bae18ba1c06d93c_s1","a7bae18ba1c06d93c"],"ding2025a":["d8ed21d3a1566d430_s2","d8ed21d3a1566d430"],"doll2009a":["9b428ed741d0b321c_s1","9b428ed741d0b321c"],"dong2026a":["35b16d7967c41082f_s1","35b16d7967c41082f"],"dong2026b":["35b16d7967c41082f_s2","35b16d7967c41082f"],"doppelhofer2026a":["dcd1740e79fabf3ae_s1","dcd1740e79fabf3ae"],"driessen2025a":["a0c0a3b5b57e95b71_s1","a0c0a3b5b57e95b71"],"duff2026a":["034979572e0a4bbdc_s1","034979572e0a4bbdc"],"duff2026b":["034979572e0a4bbdc_s2","034979572e0a4bbdc"],"dunne2016a":["6f14e93698ce7c3ee_s1","6f14e93698ce7c3ee"],"eisenegger2013a":["adaf4feb200605004_s1","adaf4feb200605004"],"elder2022a":["5e6e6f6a13aa60f4b_s1","5e6e6f6a13aa60f4b"],"elder2023a":["a0d3faac61561129c_s1","a0d3faac61561129c"],"ereira2018a":["aa65ca8c435e94942_s1","aa65ca8c435e94942"],"ereira2020a":["a4b676be68b05d63f_s1","a4b676be68b05d63f"],"falben2023a":["a522a4a6c2827b1e8_s1","a522a4a6c2827b1e8"],"fareri2012a":["0c51f4d7579d435f0_s1","0c51f4d7579d435f0"],"fareri2012b":["0c51f4d7579d435f0_s2","0c51f4d7579d435f0"],"fareri2015a":["a713034c4a22ef323_s1","a713034c4a22ef323"],"farmer2019a":["ae331daacca1dedbe_s1","ae331daacca1dedbe"],"feldmanhall2018a":["465fb2e9526b9218c_s1","465fb2e9526b9218c"],"feldmanhall2018b":["465fb2e9526b9218c_s2","465fb2e9526b9218c"],"feldmanhall2018c":["465fb2e9526b9218c_s3","465fb2e9526b9218c"],"feldmanhall2018d":["465fb2e9526b9218c_s4","465fb2e9526b9218c"],"feng2020a":["a0f14a5ff011d1dc8_s2","a0f14a5ff011d1dc8"],"feng2020b":["a0f14a5ff011d1dc8_s3","a0f14a5ff011d1dc8"],"feng2026a":["d556629d2278b3f4a_s1","d556629d2278b3f4a"],"feng2026b":["d556629d2278b3f4a_s3","d556629d2278b3f4a"],"feng2026c":["d556629d2278b3f4a_s5","d556629d2278b3f4a"],"figueroavargas2026a":["8190f84a5ea0b4d81_s1","8190f84a5ea0b4d81"],"figueroavargas2026b":["8190f84a5ea0b4d81_s2","8190f84a5ea0b4d81"],"figueroavargas2026c":["8190f84a5ea0b4d81_s3","8190f84a5ea0b4d81"],"figueroavargas2026d":["8190f84a5ea0b4d81_s4","8190f84a5ea0b4d81"],"fineberg2018a":["a0b81277f606fe157_s1","a0b81277f606fe157"],"flannery2026a":["8a156a2dace6d7716_s1","8a156a2dace6d7716"],"flournoy2018a":["ae1d06b9cc1a41631_s1","ae1d06b9cc1a41631"],"fornari2023a":["aa09d738ea4dd18f0_s1","aa09d738ea4dd18f0"],"fornari2023b":["aa09d738ea4dd18f0_s2","aa09d738ea4dd18f0"],"frey2020a":["ac358235abc2dab17_s1","ac358235abc2dab17"],"frey2020b":["ae9c01d676c5bd081_s1","ae9c01d676c5bd081"],"frey2021a":["a6a7eaf0b8cc43d62_s1","a6a7eaf0b8cc43d62"],"frolichs2022a":["abfd52709b54c4481_s1","abfd52709b54c4481"],"frolichs2022b":["abfd52709b54c4481_s2","abfd52709b54c4481"],"frolichs2022c":["abfd52709b54c4481_s3","abfd52709b54c4481"],"frolichs2022d":["abfd52709b54c4481_s4","abfd52709b54c4481"],"frolichs2022e":["abfd52709b54c4481_s5","abfd52709b54c4481"],"fu2025a":["dfbb7ceb498fb8191_s1","dfbb7ceb498fb8191"],"gan2026a":["ab7b29a999febbd6a_s1","ab7b29a999febbd6a"],"gao2020a":["a4436fb2259d8f3d0_s1","a4436fb2259d8f3d0"],"garciaarch2025a":["adfaa4fce298c43d1_s1","adfaa4fce298c43d1"],"garciaarch2025b":["adfaa4fce298c43d1_s2","adfaa4fce298c43d1"],"garciaarch2025c":["b7538e0e3b601a8c7_s3","b7538e0e3b601a8c7"],"garciaarch2026a":["9b4bd9526d846dd01_s1","9b4bd9526d846dd01"],"garvert2015a":["ff296977109b67983_s2","ff296977109b67983"],"gaule2024a":["aa56074d11a12abcd_s1","aa56074d11a12abcd"],"gaule2024b":["aa56074d11a12abcd_s2","aa56074d11a12abcd"],"ge2026a":["c2076561eec3a314c_s1","c2076561eec3a314c"],"gelpi2025a":["ab13df8717184ccee_s3","ab13df8717184ccee"],"gershman2017a":["a894d6f4ea6856b0c_s1","a894d6f4ea6856b0c"],"gershman2017b":["a894d6f4ea6856b0c_s2","a894d6f4ea6856b0c"],"gershman2017c":["a894d6f4ea6856b0c_s3","a894d6f4ea6856b0c"],"gershman2017d":["a894d6f4ea6856b0c_s4","a894d6f4ea6856b0c"],"gesiarz2020a":["ae6935dd1f3314d0b_s1","ae6935dd1f3314d0b"],"gregorova2024a":["a019a3130cd2a8cbe_s1","a019a3130cd2a8cbe"],"griessinger2018a":["5b7394ce8c05c7fdc_s2","5b7394ce8c05c7fdc"],"griessinger2018b":["5b7394ce8c05c7fdc_s3","5b7394ce8c05c7fdc"],"grynszpan2018a":["e6c4c93e81ccf6d95_s1","e6c4c93e81ccf6d95"],"gu2015a":["aeb52cfb7ce319e37_s1","aeb52cfb7ce319e37"],"guassimoreira2020a":["93a79ab3b1e180dae_s1","93a79ab3b1e180dae"],"guassimoreira2020b":["93a79ab3b1e180dae_s2","93a79ab3b1e180dae"],"gueguen2025a":["ad608a8ef93ad42b6_s1","ad608a8ef93ad42b6"],"guennouni2022a":["a0cbdcc9dfd3eb389_s1","a0cbdcc9dfd3eb389"],"guennouni2022b":["a0cbdcc9dfd3eb389_s2","a0cbdcc9dfd3eb389"],"guennouni2022c":["a0cbdcc9dfd3eb389_s3","a0cbdcc9dfd3eb389"],"guennouni2022d":["a0cbdcc9dfd3eb389_s4","a0cbdcc9dfd3eb389"],"guennouni2022e":["a0cbdcc9dfd3eb389_s6","a0cbdcc9dfd3eb389"],"guigon2022a":["a595d96a627a0d6c7_s1","a595d96a627a0d6c7"],"guilbeault2025a":["a5894b4a391e9517f_s1","a5894b4a391e9517f"],"guilbeault2025b":["a5894b4a391e9517f_s2","a5894b4a391e9517f"],"guo2024a":["aa1cfaa7c0b32b5c0_s1","aa1cfaa7c0b32b5c0"],"guo2024b":["aa1cfaa7c0b32b5c0_s2","aa1cfaa7c0b32b5c0"],"gutzeit2026a":["7270520f90e7bdb67_s1","7270520f90e7bdb67"],"hackel2015a":["220ccf23f56a4a405_s1","220ccf23f56a4a405"],"hackel2018a":["a95f701fd9e24ed4f_s1","a95f701fd9e24ed4f"],"hackel2018b":["a95f701fd9e24ed4f_s2","a95f701fd9e24ed4f"],"hackel2019a":["a9b9f1c6d36ab97ce_s1","a9b9f1c6d36ab97ce"],"hackel2020a":["a9a3417e0682c84d6_s1","a9a3417e0682c84d6"],"hackel2020b":["a9a3417e0682c84d6_s2","a9a3417e0682c84d6"],"hackel2020c":["ac2232886939a29e2_s1","ac2232886939a29e2"],"hackel2022a":["ae6fbb37f4487ff87_s1","ae6fbb37f4487ff87"],"hackel2022b":["ae6fbb37f4487ff87_s2","ae6fbb37f4487ff87"],"hackel2022c":["ae6fbb37f4487ff87_s3","ae6fbb37f4487ff87"],"hackel2022d":["ae6fbb37f4487ff87_s4","ae6fbb37f4487ff87"],"hackel2023a":["832c4d140b3aad0c5_s1","832c4d140b3aad0c5"],"hackel2023b":["832c4d140b3aad0c5_s2","832c4d140b3aad0c5"],"hackel2023c":["832c4d140b3aad0c5_s3","832c4d140b3aad0c5"],"hackel2023d":["832c4d140b3aad0c5_s4","832c4d140b3aad0c5"],"ham2025a":["a0c30267245895723_s1","a0c30267245895723"],"ham2025b":["a9b473d280d0123c3_s1","a9b473d280d0123c3"],"ham2025c":["a9b473d280d0123c3_s2","a9b473d280d0123c3"],"ham2025d":["a9b473d280d0123c3_s3","a9b473d280d0123c3"],"hammond2023a":["a3bfa9c0b2d56e036_s1","a3bfa9c0b2d56e036"],"hampton2008a":["afdcf5615fc28780d_s1","afdcf5615fc28780d"],"harada2023a":["a02c7c89a2ee718ad_s1","a02c7c89a2ee718ad"],"hardy2022a":["a684568d126a9a533_s1","a684568d126a9a533"],"hardy2022b":["a684568d126a9a533_s2","a684568d126a9a533"],"harle2024a":["ab445c71d4d07759b_s1","ab445c71d4d07759b"],"harootonian2026a":["019f02957753ffb1a_s2","019f02957753ffb1a"],"harootonian2026b":["019f02957753ffb1a_s3","019f02957753ffb1a"],"haruno2009a":["a8e4cc32c4fb15890_s1","a8e4cc32c4fb15890"],"hauke2024a":["af2e673d18005bef0_s1","af2e673d18005bef0"],"hawkins2023a":["a631236efa231f350_s1","a631236efa231f350"],"hawkins2023b":["a631236efa231f350_s2","a631236efa231f350"],"hawkins2023c":["ae1b28d9682e98d8a_s1","ae1b28d9682e98d8a"],"hawthornemadell2019a":["75e9a8aefbec06087_s1","75e9a8aefbec06087"],"hawthornemadell2019b":["75e9a8aefbec06087_s2","75e9a8aefbec06087"],"hawthornemadell2019c":["75e9a8aefbec06087_s3","75e9a8aefbec06087"],"hawthornemadell2019d":["75e9a8aefbec06087_s4","75e9a8aefbec06087"],"he2026a":["375deed6b103fec7f_s1","375deed6b103fec7f"],"he2026b":["375deed6b103fec7f_s2","375deed6b103fec7f"],"heijne2018a":["a49219b09016ebf46_s1","a49219b09016ebf46"],"hein2016a":["0d578295c13a21f19_s1","0d578295c13a21f19"],"hein2018a":["af87f2f9e5c91cf2a_s1","af87f2f9e5c91cf2a"],"henco2020a":["a80de13010a4dd07a_s1","a80de13010a4dd07a"],"henco2020b":["a9159d74bfbe6e921_s1","a9159d74bfbe6e921"],"hertz2017a":["a66f741ba53ddd6f0_s1","a66f741ba53ddd6f0"],"hertz2017b":["a66f741ba53ddd6f0_s2","a66f741ba53ddd6f0"],"hertz2021a":["138cd6d20af5b495d_s1","138cd6d20af5b495d"],"hertz2021b":["a4af8527b1cc684fd_s1","a4af8527b1cc684fd"],"hetu2017a":["a345fc694857a72b0_s1","a345fc694857a72b0"],"hill2016a":["3181670241c34e43f_s1","3181670241c34e43f"],"hill2017a":["a738ffd23b825d7eb_s1","a738ffd23b825d7eb"],"hoffmann2024a":["503971b7bfbeceb21_s1","503971b7bfbeceb21"],"hoffmann2024b":["503971b7bfbeceb21_s2","503971b7bfbeceb21"],"hofmans2025a":["a53ac421a426041d2_s1","a53ac421a426041d2"],"hofmans2025b":["c48457df2b13b917d_s1","c48457df2b13b917d"],"hopkins2021a":["a9463d098431ad6f7_s2","a9463d098431ad6f7"],"horita2017a":["4a9e780e639531b96_s1","4a9e780e639531b96"],"horita2017b":["4a9e780e639531b96_s2","4a9e780e639531b96"],"hosseinnezhad2026a":["470e0b2be5135cfab_s1","470e0b2be5135cfab"],"hough2022a":["a69295c33195177a3_s1","a69295c33195177a3"],"howardjones2010a":["6b9617f4869518b47_s1","6b9617f4869518b47"],"huang2025a":["a3bad33b1442f406f_s1","a3bad33b1442f406f"],"huang2026a":["2e660c439c2520746_s1","2e660c439c2520746"],"huang2026b":["2e660c439c2520746_s2","2e660c439c2520746"],"huang2026c":["2e660c439c2520746_s3","2e660c439c2520746"],"huang2026d":["2e660c439c2520746_s4","2e660c439c2520746"],"huang2026e":["2e660c439c2520746_s5","2e660c439c2520746"],"huang2026f":["5f8ef761a457955ba_s1","5f8ef761a457955ba"],"huang2026g":["a937c70ec9653c074_s1","a937c70ec9653c074"],"hula2015a":["a0982d65a745c9665_s1","a0982d65a745c9665"],"hula2018a":["a8ee4d53d01f352c4_s1","a8ee4d53d01f352c4"],"hula2021a":["a0b98d98d2ba787b1_s1","a0b98d98d2ba787b1"],"hunter2022a":["aba1374805b0f9772_s1","aba1374805b0f9772"],"hunter2022b":["aba1374805b0f9772_s2","aba1374805b0f9772"],"ide2018a":["a8bcb614a58101314_s1","a8bcb614a58101314"],"ihssen2016a":["557487d6ef0acd578_s1","557487d6ef0acd578"],"ihssen2016b":["557487d6ef0acd578_s3","557487d6ef0acd578"],"ikegami2017a":["ef47e24a8f244ee71_s1","ef47e24a8f244ee71"],"janet2022a":["f6622fd23ea2470b0_s1","f6622fd23ea2470b0"],"jangard2025a":["a33e6f2cfa2002f06_s1","a33e6f2cfa2002f06"],"jansen2023a":["afb8dab514dfd4d76_s1","afb8dab514dfd4d76"],"jiang2023a":["4b2109273a80034e7_s1","4b2109273a80034e7"],"jiang2023b":["4b2109273a80034e7_s2","4b2109273a80034e7"],"jiang2025a":["a89991d8ca0b50e35_s1","a89991d8ca0b50e35"],"jiang2025b":["a89991d8ca0b50e35_s2","a89991d8ca0b50e35"],"jiang2025c":["a89991d8ca0b50e35_s3","a89991d8ca0b50e35"],"jimenez2026a":["2a9d424297cfbc342_s1","2a9d424297cfbc342"],"jimenez2026b":["2a9d424297cfbc342_s2","2a9d424297cfbc342"],"jimenez2026c":["2a9d424297cfbc342_s3","2a9d424297cfbc342"],"jimenez2026d":["2a9d424297cfbc342_s4","2a9d424297cfbc342"],"jimenez2026e":["2a9d424297cfbc342_s5","2a9d424297cfbc342"],"jimenez2026f":["2a9d424297cfbc342_s6","2a9d424297cfbc342"],"jimenez2026g":["2a9d424297cfbc342_s7","2a9d424297cfbc342"],"jimenez2026h":["2a9d424297cfbc342_s8","2a9d424297cfbc342"],"jin2023a":["add08712d32ca9aeb_s1","add08712d32ca9aeb"],"jin2023b":["ae615969313c207aa_s1","ae615969313c207aa"],"jin2025a":["a65eda4ccd581548e_s1","a65eda4ccd581548e"],"jin2026a":["0c1e0172bd1f4ffac_s1","0c1e0172bd1f4ffac"],"jin2026b":["0c1e0172bd1f4ffac_s2","0c1e0172bd1f4ffac"],"jin2026c":["0c1e0172bd1f4ffac_s3","0c1e0172bd1f4ffac"],"jin2026d":["0c1e0172bd1f4ffac_s4","0c1e0172bd1f4ffac"],"jin2026e":["ca8712484ef480757_s1","ca8712484ef480757"],"jones2011a":["a755398898eeb5ca3_s1","a755398898eeb5ca3"],"jones2014a":["a3fe85a37992e6e91_s1","a3fe85a37992e6e91"],"kang2021a":["a3131de84618ce7d6_s1","a3131de84618ce7d6"],"kang2024a":["a243d5dfd1ae939fc_s1","a243d5dfd1ae939fc"],"karvelis2024a":["a46912a9be5d7171a_s1","a46912a9be5d7171a"],"khalvati2019a":["ad572f499ac2a7d6a_s1","ad572f499ac2a7d6a"],"khalvati2021a":["a9954ad15eee76513_s2","a9954ad15eee76513"],"khalvati2021b":["a9954ad15eee76513_s3","a9954ad15eee76513"],"kim2021a":["acb15cc5b7a80075c_s1","acb15cc5b7a80075c"],"kim2025a":["af8fa2a67a71b35a3_s1","af8fa2a67a71b35a3"],"koban2017a":["aed34e7341d5fced8_s1","aed34e7341d5fced8"],"koban2023a":["a95540e306d318922_s1","a95540e306d318922"],"kobza2015a":["acf9caf573646169b_s1","acf9caf573646169b"],"konovalov2026a":["a7804c989bc00ab79_s1","a7804c989bc00ab79"],"kotsaris2026a":["4aff8a50602846308_s1","4aff8a50602846308"],"kotsaris2026b":["4aff8a50602846308_s2","4aff8a50602846308"],"kozakevicharbel2024a":["ac490d4a134a2a23a_s1","ac490d4a134a2a23a"],"kruppa2019a":["a2288ea970dce3aa7_s1","a2288ea970dce3aa7"],"kumar2009a":["a5b173a28ce538dea_s1","a5b173a28ce538dea"],"kumaran2016a":["d7093af869a7ee41d_s1","d7093af869a7ee41d"],"kuroda2022a":["a1bfd75a72ec23693_s1","a1bfd75a72ec23693"],"kuroda2022b":["a1bfd75a72ec23693_s2","a1bfd75a72ec23693"],"kuroda2022c":["a1bfd75a72ec23693_s3","a1bfd75a72ec23693"],"kutlikova2023a":["ac0dfea8131964cfb_s1","ac0dfea8131964cfb"],"kwak2014a":["a768d7510f53e8a45_s1","a768d7510f53e8a45"],"kwak2016a":["a5dcc5dc6991a975a_s1","a5dcc5dc6991a975a"],"lamba2020a":["acb32d7c8936fcfe9_s1","acb32d7c8936fcfe9"],"lamba2024a":["1b6e9ab0e372729e7_s1","1b6e9ab0e372729e7"],"lamba2026a":["eaad0dd30c1b64932_s1","eaad0dd30c1b64932"],"lamba2026b":["eaad0dd30c1b64932_s2","eaad0dd30c1b64932"],"lau2020a":["a2fa292c96e609b5d_s1","a2fa292c96e609b5d"],"lau2024a":["ace1dd58f58cdda90_s1","ace1dd58f58cdda90"],"lengersdorff2020a":["af2dc2132f93e9b22_s1","af2dc2132f93e9b22"],"lenow2018a":["dc7b96cddd99e31e3_s1","dc7b96cddd99e31e3"],"leong2017a":["ac114abb9dde87831_s1","ac114abb9dde87831"],"leong2017b":["ac114abb9dde87831_s2","ac114abb9dde87831"],"leong2017c":["ac114abb9dde87831_s3","ac114abb9dde87831"],"levorsen2021a":["a18b63d00c750fecf_s1","a18b63d00c750fecf"],"levy2025a":["f32a99106dd9015b2_s1","f32a99106dd9015b2"],"li2021a":["a9df2b53b9da59315_s1","a9df2b53b9da59315"],"li2023a":["a224dcce611192bff_s2","a224dcce611192bff"],"li2023b":["a224dcce611192bff_s3","a224dcce611192bff"],"li2023c":["a224dcce611192bff_s4","a224dcce611192bff"],"li2024a":["ac804d19bfcd535f0_s1","ac804d19bfcd535f0"],"li2024b":["ac804d19bfcd535f0_s2","ac804d19bfcd535f0"],"li2024c":["ac804d19bfcd535f0_s3","ac804d19bfcd535f0"],"li2025a":["d877c98ec049d2142_s1","d877c98ec049d2142"],"liao2021a":["aa2d45c0840bbbf7d_s1","aa2d45c0840bbbf7d"],"liao2021b":["aa2d45c0840bbbf7d_s2","aa2d45c0840bbbf7d"],"liao2025a":["d1b6d8cbbe6a67541_s1","d1b6d8cbbe6a67541"],"ligneul2016a":["a95a95c67ed06052d_s1","a95a95c67ed06052d"],"ligneul2016b":["a95a95c67ed06052d_s2","a95a95c67ed06052d"],"lin2012a":["aa6091f9cc6c693f0_s1","aa6091f9cc6c693f0"],"lindstrom2014a":["574cfd70fadcf0cbc_s1","574cfd70fadcf0cbc"],"lindstrom2015a":["a6a9f8812b97f5a58_s1","a6a9f8812b97f5a58"],"lindstrom2015b":["a6a9f8812b97f5a58_s2","a6a9f8812b97f5a58"],"lindstrom2015c":["a6a9f8812b97f5a58_s3","a6a9f8812b97f5a58"],"lindstrom2015d":["a6a9f8812b97f5a58_s4","a6a9f8812b97f5a58"],"lindstrom2015e":["ad3e6a3d753e0ec06_s1","ad3e6a3d753e0ec06"],"lindstrom2015f":["ad3e6a3d753e0ec06_s2","ad3e6a3d753e0ec06"],"lindstrom2015g":["ad3e6a3d753e0ec06_s3","ad3e6a3d753e0ec06"],"lindstrom2015h":["ad3e6a3d753e0ec06_s4","ad3e6a3d753e0ec06"],"lindstrom2018a":["a661fc88f8387f952_s1","a661fc88f8387f952"],"lindstrom2018b":["a8269fcbdd859d7b8_s1","a8269fcbdd859d7b8"],"lindstrom2018c":["a8269fcbdd859d7b8_s2","a8269fcbdd859d7b8"],"lindstrom2018d":["a8269fcbdd859d7b8_s3","a8269fcbdd859d7b8"],"lindstrom2018e":["a8269fcbdd859d7b8_s4","a8269fcbdd859d7b8"],"lindstrom2019a":["a82c908cc2a2d6222_s1","a82c908cc2a2d6222"],"lindstrom2019b":["a82c908cc2a2d6222_s2","a82c908cc2a2d6222"],"lindstrom2019c":["a82c908cc2a2d6222_s3","a82c908cc2a2d6222"],"lindstrom2021a":["ac42c30ad279615ee_s1","ac42c30ad279615ee"],"lindstrom2021b":["ac42c30ad279615ee_s2","ac42c30ad279615ee"],"lindstrom2021c":["ac42c30ad279615ee_s3","ac42c30ad279615ee"],"liu2023a":["bafb6a96618d9249b_s1","bafb6a96618d9249b"],"liu2025a":["8b60785f4846bb889_s1","8b60785f4846bb889"],"liu2025b":["a93fbb7f23075cd9f_s1","a93fbb7f23075cd9f"],"liu2026a":["a30a788cc0bc092be_s1","a30a788cc0bc092be"],"lockwood2016a":["aa1e8872d83056b92_s1","aa1e8872d83056b92"],"lockwood2018a":["afce5b549fc322d8b_s1","afce5b549fc322d8b"],"lockwood2020a":["a3820794865baaf9c_s1","a3820794865baaf9c"],"lundinkleberg2023a":["a058c75e2ab740b1d_s1","a058c75e2ab740b1d"],"luo2025a":["a098ba4b86e8ffd67_s3","a098ba4b86e8ffd67"],"luo2025b":["a098ba4b86e8ffd67_s4","a098ba4b86e8ffd67"],"ma2020a":["ab9cc4e653811594c_s1","ab9cc4e653811594c"],"ma2026a":["c9f86dc7994207fbc_s1","c9f86dc7994207fbc"],"mahmoodi2024a":["ad853afe5ab730771_s1","ad853afe5ab730771"],"mahmoodi2024b":["ad853afe5ab730771_s2","ad853afe5ab730771"],"mahmoodi2024c":["ad853afe5ab730771_s3","ad853afe5ab730771"],"mahmoodi2024d":["ad853afe5ab730771_s4","ad853afe5ab730771"],"maier2025a":["ab7787bb0688efa95_s1","ab7787bb0688efa95"],"maier2025b":["ab7787bb0688efa95_s2","ab7787bb0688efa95"],"maier2025c":["ab7787bb0688efa95_s3","ab7787bb0688efa95"],"maier2025d":["ab7787bb0688efa95_s4","ab7787bb0688efa95"],"maier2025e":["ab7787bb0688efa95_s5","ab7787bb0688efa95"],"marienhagen2025a":["ae00c17dc7e148cca_s1","ae00c17dc7e148cca"],"marks2022a":["e444ce79433e53afa_s3","e444ce79433e53afa"],"marks2022b":["e444ce79433e53afa_s4","e444ce79433e53afa"],"marks2022c":["e444ce79433e53afa_s6","e444ce79433e53afa"],"martinezsaito2019a":["ae1da3ab45c809053_s1","ae1da3ab45c809053"],"martinezsaito2022a":["d9f8cee5888f34591_s1","d9f8cee5888f34591"],"martins2022a":["a064d64d158284c23_s1","a064d64d158284c23"],"mauter2026a":["7ca91b5ba17a493d7_s1","7ca91b5ba17a493d7"],"mauter2026b":["7ca91b5ba17a493d7_s2","7ca91b5ba17a493d7"],"mcelreath2005a":["a066703107fbc2fe0_s1","a066703107fbc2fe0"],"mcelreath2005b":["a066703107fbc2fe0_s2","a066703107fbc2fe0"],"mcelreath2005c":["a066703107fbc2fe0_s3","a066703107fbc2fe0"],"mcelreath2008a":["5023473d8175b19a0_s1","5023473d8175b19a0"],"meffert2015a":["a5827b540b620ffdf_s1","a5827b540b620ffdf"],"mennella2022a":["afa409a62ca362e0f_s1","afa409a62ca362e0f"],"mikus2023a":["70fb01c0c1e0b34f0_s1","70fb01c0c1e0b34f0"],"mistry2019a":["a8f29ea7bd21570f4_s2","a8f29ea7bd21570f4"],"molins2025a":["a14d9513d093ee897_s1","a14d9513d093ee897"],"molins2026a":["65eadc352ef9b799a_s1","65eadc352ef9b799a"],"morgan2026a":["8993fb5b73c637e87_s2","8993fb5b73c637e87"],"morishita2025a":["af7418c99b2e431f9_s1","af7418c99b2e431f9"],"moutoussis2016a":["a1a7bf1b4dc8e94bb_s1","a1a7bf1b4dc8e94bb"],"moutoussis2024a":["ade9c058c35e6948e_s1","ade9c058c35e6948e"],"mullerpinzler2019a":["a3eee84fe04f1d7f6_s1","a3eee84fe04f1d7f6"],"mullerpinzler2019b":["a3eee84fe04f1d7f6_s2","a3eee84fe04f1d7f6"],"mullerpinzler2019c":["a3eee84fe04f1d7f6_s3","a3eee84fe04f1d7f6"],"mullerpinzler2022a":["aa9af9e1a3bf50f6f_s1","aa9af9e1a3bf50f6f"],"na2021a":["a2188d678b95a3af7_s1","a2188d678b95a3af7"],"na2021b":["a3ab5b69538196322_s2","a3ab5b69538196322"],"nafcha2024a":["c6c76e8d9dd672b1a_s1","c6c76e8d9dd672b1a"],"naito2022a":["a753ce0a16a71460a_s1","a753ce0a16a71460a"],"najar2020a":["a9c7e220f549232d0_s1","a9c7e220f549232d0"],"najar2020b":["a9c7e220f549232d0_s2","a9c7e220f549232d0"],"namba2024a":["a35d4c61245866a1e_s1","a35d4c61245866a1e"],"navidi2023a":["af0d22b397299194d_s1","af0d22b397299194d"],"neu2025a":["e9325c477171da17d_s1","e9325c477171da17d"],"nong2024a":["a95ecd2364102e984_s1","a95ecd2364102e984"],"oconnell2022a":["a99e972647ad3bec8_s1","a99e972647ad3bec8"],"oguchi2023a":["ac75a46c48f334d60_s1","ac75a46c48f334d60"],"onishi2016a":["a3cd58a7f769db5a7_s1","a3cd58a7f769db5a7"],"ortmann2023a":["d1ed56fa43a5e38e7_s1","d1ed56fa43a5e38e7"],"ota2026a":["af3d5bb6cd8d9479a_s1","af3d5bb6cd8d9479a"],"pan2023a":["ad9c35b8c64437b99_s1","ad9c35b8c64437b99"],"park2019a":["69641b3c5219ae8e0_s1","69641b3c5219ae8e0"],"park2026a":["c879c6f03ab4bd26a_s1","c879c6f03ab4bd26a"],"parnamets2020a":["a0ce362f529aa5f00_s1","a0ce362f529aa5f00"],"patil2020a":["ac3893746e8a09725_s1","ac3893746e8a09725"],"patil2020b":["ac3893746e8a09725_s2","ac3893746e8a09725"],"patil2020c":["ac3893746e8a09725_s3","ac3893746e8a09725"],"patil2020d":["ac3893746e8a09725_s4","ac3893746e8a09725"],"peng2024a":["a0241e9efa127ca2c_s1","a0241e9efa127ca2c"],"pereg2024a":["36b36cce985333aa7_s1","36b36cce985333aa7"],"petrovic2008a":["9aab63dcf427aed24_s1","9aab63dcf427aed24"],"philippe2024a":["03263fb86040dc999_s1","03263fb86040dc999"],"pisauro2022a":["a1b888b8698de3495_s1","a1b888b8698de3495"],"radell2016a":["ac0d19c94aa17f8df_s1","ac0d19c94aa17f8df"],"radenbach2015a":["af018a421470a9ad4_s1","af018a421470a9ad4"],"radkani2025a":["bf01c1ab005ae1a9b_s4","bf01c1ab005ae1a9b"],"realpegomez2018a":["a2c08d3018fe4637d_s1","a2c08d3018fe4637d"],"rebholz2023a":["231514c7371a9ca2c_s1","231514c7371a9ca2c"],"reiter2021a":["a7a46fe1cb9c1429d_s1","a7a46fe1cb9c1429d"],"reiter2021b":["aeaf67e5f3994f403_s1","aeaf67e5f3994f403"],"reiter2023a":["affc7fc8a336dfed4_s1","affc7fc8a336dfed4"],"rhoads2025a":["a119de5d9eabacce5_s1","a119de5d9eabacce5"],"rhoads2025b":["a119de5d9eabacce5_s2","a119de5d9eabacce5"],"rodriguezburitica2019a":["a0a3915bf66efa3e5_s1","a0a3915bf66efa3e5"],"rodriguezburitica2024a":["a6404fb3831ef9006_s1","a6404fb3831ef9006"],"rojekgiffin2023a":["82a80169a19f559d3_s2","82a80169a19f559d3"],"rojekgiffin2023b":["82a80169a19f559d3_s3","82a80169a19f559d3"],"rojekgiffin2023c":["82a80169a19f559d3_s4","82a80169a19f559d3"],"rojekgiffin2023d":["82a80169a19f559d3_s5","82a80169a19f559d3"],"rosenblau2018a":["a635c02bbe34f52fb_s1","a635c02bbe34f52fb"],"rosenblau2021a":["a8cdfbc3ac27cf4e3_s1","a8cdfbc3ac27cf4e3"],"rosenthal2019a":["af233726c38e0f373_s1","af233726c38e0f373"],"rosler2025a":["a0af831aedaa9655c_s1","a0af831aedaa9655c"],"rosler2025b":["a0af831aedaa9655c_s2","a0af831aedaa9655c"],"rossigoldthorpe2021a":["a9762e050e082aeee_s1","a9762e050e082aeee"],"rossigoldthorpe2021b":["a9762e050e082aeee_s2","a9762e050e082aeee"],"rybicki2022a":["3b9a054a8b2343562_s1","3b9a054a8b2343562"],"rybicki2022b":["aa28098964fa29f4a_s1","aa28098964fa29f4a"],"rybicki2022c":["aa28098964fa29f4a_s2","aa28098964fa29f4a"],"safra2019a":["af5870f714142a70a_s1","af5870f714142a70a"],"saulin2024a":["ab0cb8b2ffd8b28e9_s1","ab0cb8b2ffd8b28e9"],"saulin2024b":["ab0cb8b2ffd8b28e9_s2","ab0cb8b2ffd8b28e9"],"schmid2025a":["a161e0ddcef2f9a88_s1","a161e0ddcef2f9a88"],"schreiber2023a":["acc0853d58c451c9c_s1","acc0853d58c451c9c"],"schreiber2023b":["acc0853d58c451c9c_s2","acc0853d58c451c9c"],"schroder2025a":["a9586876f56b22b88_s1","a9586876f56b22b88"],"schulreich2026a":["ac9fbcd5d14409f4f_s1","ac9fbcd5d14409f4f"],"schultner2024a":["a77cf800f1d2cd07a_s1","a77cf800f1d2cd07a"],"schultner2024b":["a77cf800f1d2cd07a_s2","a77cf800f1d2cd07a"],"schultner2024c":["a77cf800f1d2cd07a_s3","a77cf800f1d2cd07a"],"schultner2024d":["a77cf800f1d2cd07a_s4","a77cf800f1d2cd07a"],"schultner2024e":["a77cf800f1d2cd07a_s6","a77cf800f1d2cd07a"],"schultner2024f":["a77cf800f1d2cd07a_s7","a77cf800f1d2cd07a"],"schultner2024g":["a89810dc3e613b00c_s1","a89810dc3e613b00c"],"schultner2024h":["a89810dc3e613b00c_s2","a89810dc3e613b00c"],"schultner2024i":["a89810dc3e613b00c_s3","a89810dc3e613b00c"],"schultner2024j":["a89810dc3e613b00c_s4","a89810dc3e613b00c"],"schultner2024k":["a89810dc3e613b00c_s5","a89810dc3e613b00c"],"schultner2024l":["a89810dc3e613b00c_s6","a89810dc3e613b00c"],"schultner2025a":["a2f1bdf3bb71d19ad_s1","a2f1bdf3bb71d19ad"],"schultner2025b":["a2f1bdf3bb71d19ad_s2","a2f1bdf3bb71d19ad"],"schultner2025c":["a2f1bdf3bb71d19ad_s3","a2f1bdf3bb71d19ad"],"schultner2025d":["a2f1bdf3bb71d19ad_s4","a2f1bdf3bb71d19ad"],"schultner2025e":["a2f1bdf3bb71d19ad_s5","a2f1bdf3bb71d19ad"],"schultner2025f":["a2f1bdf3bb71d19ad_s6","a2f1bdf3bb71d19ad"],"schulz2025a":["a810046b519d4623e_s1","a810046b519d4623e"],"schulz2025b":["a810046b519d4623e_s2","a810046b519d4623e"],"schulze2015a":["a6de40ea666d052f4_s1","a6de40ea666d052f4"],"schulze2015b":["a6de40ea666d052f4_s2","a6de40ea666d052f4"],"seaman2023a":["ae1b2a9ecf9194340_s1","ae1b2a9ecf9194340"],"seidfatemi2015a":["af2ad2f27c098206e_s1","af2ad2f27c098206e"],"selbing2014a":["aaf5da550579ef6f7_s1","aaf5da550579ef6f7"],"selbing2017a":["5fcf1013185a7b80c_s1","5fcf1013185a7b80c"],"selbing2025a":["7c1b3503e74bc8ae2_s1","7c1b3503e74bc8ae2"],"sevgi2020a":["a5c364d5139293d80_s1","a5c364d5139293d80"],"shafto2008a":["a2effa7d6a769e079_s2","a2effa7d6a769e079"],"shafto2014a":["ade766e02a2dd4206_s1","ade766e02a2dd4206"],"shafto2014b":["ade766e02a2dd4206_s2","ade766e02a2dd4206"],"shafto2014c":["ade766e02a2dd4206_s3","ade766e02a2dd4206"],"shakeri2026a":["7a275d851894a5b25_s1","7a275d851894a5b25"],"shin2014a":["7e98564779e6ab4db_s2","7e98564779e6ab4db"],"shin2019a":["a4c798581c32b3068_s1","a4c798581c32b3068"],"siegel2018a":["aa975564adbb29669_s1","aa975564adbb29669"],"siegel2018b":["aa975564adbb29669_s2","aa975564adbb29669"],"siegel2018c":["aa975564adbb29669_s3","aa975564adbb29669"],"siegel2018d":["aa975564adbb29669_s4","aa975564adbb29669"],"siegel2018e":["aa975564adbb29669_s5","aa975564adbb29669"],"siegel2018f":["aa975564adbb29669_s6","aa975564adbb29669"],"siegel2018g":["aa975564adbb29669_s7","aa975564adbb29669"],"siegel2019a":["ae7c3b95a8b8f7d2a_s1","ae7c3b95a8b8f7d2a"],"siegel2020a":["a8996ce4e0b44ae3c_s1","a8996ce4e0b44ae3c"],"sladky2026a":["ec721bb541b821be6_s1","ec721bb541b821be6"],"sohail2026a":["4db0b92dfea43e4a7_s1","4db0b92dfea43e4a7"],"son2021a":["a04b0629986060d45_s2","a04b0629986060d45"],"son2021b":["a04b0629986060d45_s3","a04b0629986060d45"],"son2023a":["ad6a9b35452058a43_s1","ad6a9b35452058a43"],"son2023b":["ad6a9b35452058a43_s2","ad6a9b35452058a43"],"son2023c":["ad6a9b35452058a43_s3","ad6a9b35452058a43"],"son2023d":["ad6a9b35452058a43_s4","ad6a9b35452058a43"],"son2023e":["ad6a9b35452058a43_s5","ad6a9b35452058a43"],"son2024a":["808f7b513e23cf70e_s1","808f7b513e23cf70e"],"son2024b":["808f7b513e23cf70e_s2","808f7b513e23cf70e"],"son2024c":["808f7b513e23cf70e_s3","808f7b513e23cf70e"],"spiering2025a":["a8a76a4289879e5d9_s1","a8a76a4289879e5d9"],"spiers2017a":["a0285b6780492e31c_s1","a0285b6780492e31c"],"stanley2016a":["a48b47874f742ff5e_s1","a48b47874f742ff5e"],"stanley2025a":["403260e7c8702aba1_s1","403260e7c8702aba1"],"stanley2025b":["403260e7c8702aba1_s2","403260e7c8702aba1"],"stefanics2019a":["a6546b339f2c30246_s1","a6546b339f2c30246"],"stoddard2023a":["a51c8ed5a90786abc_s1","a51c8ed5a90786abc"],"story2024a":["a5025a357ec0cf23b_s1","a5025a357ec0cf23b"],"story2024b":["ab9bdfac589e098a5_s1","ab9bdfac589e098a5"],"su2025a":["ad3752120fcff1c97_s1","ad3752120fcff1c97"],"su2025b":["ad3752120fcff1c97_s2","ad3752120fcff1c97"],"sul2015a":["a30fdbe97c54f68e0_s1","a30fdbe97c54f68e0"],"suthaharan2023a":["a045db0b5ed502025_s1","a045db0b5ed502025"],"suzuki2012a":["47134f0e37d266965_s1","47134f0e37d266965"],"suzuki2012b":["47134f0e37d266965_s2","47134f0e37d266965"],"suzuki2015a":["a84b2ae0f3b82710b_s1","a84b2ae0f3b82710b"],"suzuki2016a":["a4e38a51c7a61c0bf_s1","a4e38a51c7a61c0bf"],"tahmasebi2025a":["0233244650bf4d58e_s1","0233244650bf4d58e"],"tarantola2017a":["a8f9db013045d1900_s1","a8f9db013045d1900"],"teo2022a":["aa57d04b1f68bf618_s1","aa57d04b1f68bf618"],"teo2022b":["aa57d04b1f68bf618_s2","aa57d04b1f68bf618"],"teo2022c":["aa57d04b1f68bf618_s3","aa57d04b1f68bf618"],"teoh2026a":["0d734aa2b51d5ffc5_s1","0d734aa2b51d5ffc5"],"teoh2026b":["0d734aa2b51d5ffc5_s4","0d734aa2b51d5ffc5"],"thomas2021a":["f5d1652fe9615a6c2_s5","f5d1652fe9615a6c2"],"thomas2021b":["f5d1652fe9615a6c2_s6","f5d1652fe9615a6c2"],"thomas2022a":["a19d005cbfacf5616_s1","a19d005cbfacf5616"],"thomas2022b":["a19d005cbfacf5616_s2","a19d005cbfacf5616"],"thomas2022c":["a19d005cbfacf5616_s3","a19d005cbfacf5616"],"thompson2017a":["a4d0cf163e6e71f5b_s1","a4d0cf163e6e71f5b"],"tomova2022a":["a31e49169e6cf1741_s1","a31e49169e6cf1741"],"topel2024a":["aececc2e97bdbec2b_s1","aececc2e97bdbec2b"],"toyokawa2018a":["a6e7df7b5f83f3b8c_s1","a6e7df7b5f83f3b8c"],"toyokawa2022a":["a2c8888de29cb7729_s1","a2c8888de29cb7729"],"traast2024a":["a91b86671d398f473_s1","a91b86671d398f473"],"traast2024b":["a91b86671d398f473_s2","a91b86671d398f473"],"traast2025a":["65f3a39273d83569b_s1","65f3a39273d83569b"],"traast2025b":["65f3a39273d83569b_s2","65f3a39273d83569b"],"traast2025c":["65f3a39273d83569b_s3","65f3a39273d83569b"],"trudel2023a":["3b6baa568b6daee44_s1","3b6baa568b6daee44"],"turner2025a":["a1a5092dd3224df6e_s1","a1a5092dd3224df6e"],"vahedi2025a":["a6f1e0378e031c979_s1","a6f1e0378e031c979"],"vanbaar2022a":["d7924927d1a13ebe0_s1","d7924927d1a13ebe0"],"vanbaar2022b":["d7924927d1a13ebe0_s2","d7924927d1a13ebe0"],"vanbaar2022c":["d7924927d1a13ebe0_s3","d7924927d1a13ebe0"],"vandenbos2013a":["aa7d5ff60fbdb2268_s1","aa7d5ff60fbdb2268"],"vandenbos2013b":["aa7d5ff60fbdb2268_s2","aa7d5ff60fbdb2268"],"vanschie2023a":["afacb782a99839f93_s1","afacb782a99839f93"],"vanyukov2019a":["ab33ea9da5f1f13b6_s1","ab33ea9da5f1f13b6"],"vanyukov2019b":["ab33ea9da5f1f13b6_s2","ab33ea9da5f1f13b6"],"vanyukov2019c":["ab33ea9da5f1f13b6_s3","ab33ea9da5f1f13b6"],"velez2019a":["a29f8f737795fdfad_s1","a29f8f737795fdfad"],"velez2019b":["a29f8f737795fdfad_s2","a29f8f737795fdfad"],"velez2019c":["a29f8f737795fdfad_s3","a29f8f737795fdfad"],"velez2023a":["cee01ff3d67bf3513_s1","cee01ff3d67bf3513"],"vicente2023a":["08842a5041099adcc_s1","08842a5041099adcc"],"vidalperez2025a":["aacdf803808aa7093_s1","aacdf803808aa7093"],"vidalperez2025b":["aacdf803808aa7093_s2","aacdf803808aa7093"],"wadhera2021a":["a95587b4f9d0dd433_s1","a95587b4f9d0dd433"],"waite2024a":["a391be02b620399e0_s1","a391be02b620399e0"],"wang2023a":["a972fcd80ff0bfd61_s1","a972fcd80ff0bfd61"],"wang2023b":["ae3764f1ded3fe415_s1","ae3764f1ded3fe415"],"wang2023c":["ae3764f1ded3fe415_s2","ae3764f1ded3fe415"],"wang2026a":["0045a962548ae197a_s1","0045a962548ae197a"],"wang2026b":["097ba6d0b5a0df4ba_s1","097ba6d0b5a0df4ba"],"wang2026c":["097ba6d0b5a0df4ba_s2","097ba6d0b5a0df4ba"],"wang2026d":["407cae5b025d530cb_s1","407cae5b025d530cb"],"wang2026e":["620d35d05a154fcae_s1","620d35d05a154fcae"],"watanabe2013a":["a2174e45d82a22e2a_s1","a2174e45d82a22e2a"],"westhoff2020a":["ab89196503af91f3e_s1","ab89196503af91f3e"],"westhoff2020b":["ab89196503af91f3e_s2","ab89196503af91f3e"],"westhoff2021a":["ad11fe61eb364c4c2_s1","ad11fe61eb364c4c2"],"wieland2023a":["afafb165757dcce50_s1","afafb165757dcce50"],"will2017a":["af767ae2e8dab68a9_s1","af767ae2e8dab68a9"],"will2020a":["ae1201f6829a1fb8d_s1","ae1201f6829a1fb8d"],"wise2023a":["54edd87fae6bf3554_s1","54edd87fae6bf3554"],"witt2024a":["c72bb99a740600288_s1","c72bb99a740600288"],"witt2024b":["c72bb99a740600288_s2","c72bb99a740600288"],"witt2024c":["c72bb99a740600288_s3","c72bb99a740600288"],"wittmann2016a":["aaa5af466851f84e7_s1","aaa5af466851f84e7"],"wittmann2021a":["a26945158028580df_s1","a26945158028580df"],"wu2024a":["a96ed8bf28c49c43c_s1","a96ed8bf28c49c43c"],"wu2024b":["a96ed8bf28c49c43c_s2","a96ed8bf28c49c43c"],"wu2024c":["ad52c397133e84328_s1","ad52c397133e84328"],"wu2024d":["ad52c397133e84328_s2","ad52c397133e84328"],"wu2025a":["a092feb2d1b67b42c_s1","a092feb2d1b67b42c"],"wu2025b":["acbea0624bed943d3_s1","acbea0624bed943d3"],"wu2025c":["af8c1761628990bdb_s1","af8c1761628990bdb"],"xiang2012a":["a71954caf3dc912b6_s1","a71954caf3dc912b6"],"xiang2013a":["1c07b4d817f86b328_s1","1c07b4d817f86b328"],"xu2023a":["a8209482cdec5baea_s1","a8209482cdec5baea"],"yang2013a":["ad82ebc97cc3bb9e3_s1","ad82ebc97cc3bb9e3"],"yang2013b":["ad82ebc97cc3bb9e3_s2","ad82ebc97cc3bb9e3"],"yang2013c":["ad82ebc97cc3bb9e3_s3","ad82ebc97cc3bb9e3"],"yazdanpanah2026a":["f21c3b8178203a262_s1","f21c3b8178203a262"],"yazdanpanah2026b":["f21c3b8178203a262_s2","f21c3b8178203a262"],"yazdanpanah2026c":["f21c3b8178203a262_s3","f21c3b8178203a262"],"yazin2026a":["f453aa066d518c276_s1","f453aa066d518c276"],"yi2021a":["ad3f3eebeed3451ab_s1","ad3f3eebeed3451ab"],"yifrah2021a":["a68ddc721d9a6e4ec_s1","a68ddc721d9a6e4ec"],"yifrah2025a":["a7252eee21ec96c61_s1","a7252eee21ec96c61"],"ying2025a":["a2aa67f2e9f38a8a5_s1","a2aa67f2e9f38a8a5"],"yoon2018a":["aa29ab1115d964d7c_s1","aa29ab1115d964d7c"],"yoshida2010a":["a8b11e1958a9bf87b_s1","a8b11e1958a9bf87b"],"youngblood2026a":["ca27649d1caacbfb7_s1","ca27649d1caacbfb7"],"zaki2016a":["a4386e36047c2a720_s1","a4386e36047c2a720"],"zaragozajimenez2023a":["a81bf6f05519ac865_s1","a81bf6f05519ac865"],"zbozinek2026a":["5dc50bda404210039_s1","5dc50bda404210039"],"zhang2018a":["ad89fe63f862d25cb_s2","ad89fe63f862d25cb"],"zhang2020a":["aa2845674ac4d1137_s1","aa2845674ac4d1137"],"zhang2022a":["a3c64dbb044e603a3_s1","a3c64dbb044e603a3"],"zhang2024a":["a1e22fa6e997143f8_s1","a1e22fa6e997143f8"],"zhang2025a":["a00e7bc280f881edb_s1","a00e7bc280f881edb"],"zhang2025b":["a00e7bc280f881edb_s2","a00e7bc280f881edb"],"zhang2025c":["af12ee4644ba6ae69_s1","af12ee4644ba6ae69"],"zhang2026a":["14cebe83ffb252c25_s4","14cebe83ffb252c25"],"zhang2026b":["2fa91897f41605cdd_s1","2fa91897f41605cdd"],"zhang2026c":["ada69fb74f523c44c_s1","ada69fb74f523c44c"],"zhang2026d":["ada69fb74f523c44c_s2","ada69fb74f523c44c"],"zhang2026e":["ada69fb74f523c44c_s3","ada69fb74f523c44c"],"zhang2026f":["ed92e4b7018ea35fa_s1","ed92e4b7018ea35fa"],"zhang2026g":["ed92e4b7018ea35fa_s2","ed92e4b7018ea35fa"],"zhao2023a":["a10a4b2c7e36e888a_s1","a10a4b2c7e36e888a"],"zhou2022a":["6ca6e7c7284a4967a_s1","6ca6e7c7284a4967a"],"zhou2024a":["ac53f156a8e951830_s1","ac53f156a8e951830"],"zhou2024b":["ac53f156a8e951830_s2","ac53f156a8e951830"],"zhou2024c":["ac53f156a8e951830_s3","ac53f156a8e951830"],"zhou2024d":["ac53f156a8e951830_s4","ac53f156a8e951830"],"zhou2025a":["a7cc156a3678a43c8_s1","a7cc156a3678a43c8"],"zhou2025b":["a7cc156a3678a43c8_s2","a7cc156a3678a43c8"],"zhu2011a":["f69d7cd77274d0570_s3","f69d7cd77274d0570"],"zhu2012a":["a30530da465ff788c_s1","a30530da465ff788c"],"zhu2019a":["a64cfcd55a5c3f4aa_s1","a64cfcd55a5c3f4aa"]};/*PAPER_SLUGS_END*/
+const PAPER_SLUG_BY_STUDY = {};
+const PAPER_SLUG_BY_PAPER = {};
+(function () {
+  const num = sid => { const m = /_s(\d+)$/.exec(sid || ''); return m ? +m[1] : 0; };
+  const best = {};
+  Object.keys(PAPER_SLUGS).forEach(sl => {
+    const sid = PAPER_SLUGS[sl][0], pid = PAPER_SLUGS[sl][1];
+    PAPER_SLUG_BY_STUDY[sid] = sl;
+    if (!(pid in best) || num(sid) < best[pid]) { best[pid] = num(sid); PAPER_SLUG_BY_PAPER[pid] = sl; }
+  });
+})();
+// a slug, a study_id or a paper_id (the older #paper/<paper_id> links) all resolve to a slug
+function resolvePaperSlug(id) {
+  if (!id) return '';
+  if (PAPER_SLUGS[id]) return id;
+  return PAPER_SLUG_BY_STUDY[id] || PAPER_SLUG_BY_PAPER[id] || '';
 }
+
+// ---- verification: two flags per study, false unless the record sets them
+function vflag(v) { return v === true || String(v).toLowerCase() === 'true' || v === 1; }
+function verificationBadges(studies) {
+  const arr = Array.isArray(studies) ? studies : [studies];
+  const ra = arr.length > 0 && arr.every(s => s && vflag(s.ra_verified));
+  const au = arr.length > 0 && arr.every(s => s && vflag(s.author_verified));
+  const b = (on, label, tipOn, tipOff) =>
+    `<span class="vbadge ${on ? 'on' : 'off'}" title="${on ? tipOn : tipOff}"><span class="vmark" aria-hidden="true">${on ? '&#10003;' : ''}</span>${label}</span>`;
+  return `<span class="vbadges">`
+    + b(ra, 'RA verified', 'A research assistant has checked this extraction against the paper.', 'Not yet checked by a research assistant.')
+    + b(au, 'Author verified', 'An author of the paper has checked this extraction.', 'Not yet checked by an author of the paper.')
+    + `</span>`;
+}
+
+// ---- the short paper card
+const PC_GREEK = { alpha: 'α', beta: 'β', gamma: 'γ', delta: 'δ', epsilon: 'ε', zeta: 'ζ', eta: 'η', theta: 'θ', kappa: 'κ',
+  lambda: 'λ', mu: 'μ', nu: 'ν', xi: 'ξ', pi: 'π', rho: 'ρ', sigma: 'σ', tau: 'τ', phi: 'φ', chi: 'χ', psi: 'ψ', omega: 'ω' };
+function pcGreek(t) { return String(t || '').replace(/\b(alpha|beta|gamma|delta|epsilon|zeta|eta|theta|kappa|lambda|mu|nu|xi|pi|rho|sigma|tau|phi|chi|psi|omega)\b/g, m => PC_GREEK[m]); }
+function pcClean(t) {
+  return String(t || '').replace(/\s*-{3,}\s*[\s\S]*$/, '').replace(/\s+/g, ' ').trim();
+}
+// cut at a word boundary, never inside an inline formula
+function pcCut(t, n) {
+  t = pcClean(t);
+  if (t.length <= n) return t;
+  let c = t.slice(0, n);
+  const dollars = (c.match(/(^|[^\\])\$/g) || []).length;
+  if (dollars % 2) c = c.slice(0, c.lastIndexOf('$'));
+  return c.replace(/\s+\S*$/, '').replace(/[\s,;:.(\-]+$/, '') + '…';
+}
+function pcSentences(t, n) {
+  t = pcClean(t);
+  const parts = t.match(/[^.!?]+(?:[.!?]+(?=\s|$)|$)/g) || [t];
+  let out = '';
+  for (const p of parts) {
+    if (out && (out + p).length > n) break;
+    out += p;
+    if (out.length > 90) break;
+  }
+  return pcCut(out.trim(), n);
+}
+// prose around inline math: escape it, and wrap each $...\...$ span for KaTeX
+function pcMathHtml(t) {
+  const s = String(t || '');
+  let html = '', last = 0;
+  const re = /(^|[^\\])\$([^$\n]*\\[^$\n]*)\$/g;
+  let m;
+  while ((m = re.exec(s)) !== null) {
+    const start = m.index + m[1].length;
+    html += escHtml(s.slice(last, start));
+    html += `<span class="tex" data-tex="${escHtml(m[2])}">${escHtml('$' + m[2] + '$')}</span>`;
+    last = start + m[2].length + 2;
+  }
+  return html + escHtml(s.slice(last));
+}
+// an equation conversion is typeset only when it reads as mathematics; some carry prose
+function pcTexRenderable(tex) {
+  const t = String(tex || '').trim();
+  if (!t || t.length > 400) return false;
+  if (/\\prime s|Appendix|Eqs?\./.test(t)) return false;
+  const bare = t.replace(/\\[A-Za-z]+/g, ' ').replace(/[_^]\{[^{}]*\}/g, ' ');
+  return !/[A-Za-z]{5,}/.test(bare);
+}
+function pcLoopText(t, n) {
+  let v = pcClean(t).replace(/\s*\b(Source|Target)( type)?\s*:\s*[^.]*\.?\s*$/i, '').replace(/[.;,\s]+$/, '');
+  return pcCut(v, n);
+}
+function pcFitText(t) {
+  const v = pcClean(t).split(/\s[(\u2014\u2013]|\s-\s|;|\(/)[0].replace(/[.;,\s]+$/, '');
+  return pcCut(v, 70);
+}
+function pcTheta(s) {
+  let p = pcGreek(pcClean(s.NEW_p12_winner_params_list));
+  if (p.length > 90) {
+    const items = p.split(/,\s*(?![^()]*\))/);
+    const out = [];
+    for (const it of items) { if (out.length && (out.join(', ') + ', ' + it).length > 80) break; out.push(it); }
+    p = out.join(', ') + (items.length > out.length ? `, and ${items.length - out.length} more` : '');
+  }
+  return p;
+}
+let PC_ALL_BY_PAPER = null;
+function pcStudiesOfPaper(pid) {
+  if (!PC_ALL_BY_PAPER) {
+    PC_ALL_BY_PAPER = new Map();
+    STUDIES.forEach(s => { if (!PC_ALL_BY_PAPER.has(s.paper_id)) PC_ALL_BY_PAPER.set(s.paper_id, []); PC_ALL_BY_PAPER.get(s.paper_id).push(s); });
+    const num = sid => { const m = /_s(\d+)$/.exec(sid || ''); return m ? +m[1] : 0; };
+    PC_ALL_BY_PAPER.forEach(arr => arr.sort((a, b) => num(a.study_id) - num(b.study_id)));
+  }
+  return PC_ALL_BY_PAPER.get(pid) || [];
+}
+
+function paperCard(p) {
+  const all = pcStudiesOfPaper(p.paper_id);
+  const s = p._studies[0];
+  const doi = p.doi && String(p.doi).startsWith('10.')
+    ? `<a href="https://doi.org/${escapeHtml(p.doi)}" target="_blank">DOI</a>` : '';
+  const nStudies = all.length > 1 ? `<span class="nstudies">${all.length} studies</span>` : '';
+  const slug = PAPER_SLUG_BY_STUDY[s.study_id] || PAPER_SLUG_BY_PAPER[p.paper_id] || '';
+  const titleHtml = p.title
+    ? (slug ? `<a href="#paper/${slug}">${escapeHtml(p.title)}</a>` : escapeHtml(p.title)) : '';
+
+  const summarySrc = s.takeaway || s.research_question || s.study_focus || '';
+  const summaryLlm = !!(s.takeaway || s.research_question || s.study_focus);
+  const summary = pcSentences(summarySrc, 260);
+  const task = pcCut(s.task_description, 300);
+
+  let wm = pcClean(s.winning_model);
+  if (wm.length > 200) wm = pcSentences(wm, 220);
+  const tex = String(s.NEW_mf_update_equation_tex || '').trim();
+  const eq = (tex && tex.length <= 200 && pcTexRenderable(tex))
+    ? `<div class="pc-eq">Update rule: <span class="tex" data-tex="${escapeHtml(tex)}" data-raw="${escapeHtml(pcClean(s.NEW_mf_update_equation || tex))}">${escapeHtml(tex)}</span></div>` : '';
+
+  const fam = s.NEW_mf_family || shortLabel(s.model_family, 42);
+  const theta = pcTheta(s);
+  const social = pcClean(s.social_param_name);
+  const loop = [
+    ['Learns from (X)', pcLoopText(s.learning_from, 100)],
+    ['Learns about (target)', pcLoopText(s.learning_about, 100)],
+    ['Model (f)', fam],
+    ['Parameters (θ)', theta + (social ? (theta ? '; social: ' : 'social: ') + social : '')],
+    ['Fit to (Y)', pcFitText(s.data_type_fit_to)],
+  ].filter(r => r[1]).map(r => `<span class="pc-li"><b>${r[0]}:</b> ${pcMathHtml(r[1])}</span>`).join('<span class="pc-sep"> · </span>');
+
+  const detailLabel = 'More details (effect sizes, MNI coordinates, model comparison)';
+  let more = '';
+  if (all.length > 1) {
+    more = `${detailLabel}: ` + all.map((st, i) => {
+      const sl = PAPER_SLUG_BY_STUDY[st.study_id];
+      return sl ? `<a href="#paper/${sl}">Study ${i + 1}</a>` : `Study ${i + 1}`;
+    }).join(' · ');
+  } else if (slug) {
+    more = `<a href="#paper/${slug}">${detailLabel}</a>`;
+  }
+  const studyNote = all.length > 1 ? `<span class="pc-note">Showing study 1 of ${all.length}.</span> ` : '';
+
+  return `
+    <div class="card pcard" data-pid="${escapeHtml(p.paper_id)}">
+      <div class="head">
+        <span class="citation">${escapeHtml(p.citation_short || '(no citation)')}${nStudies}</span>
+        <span style="color: var(--text-muted); font-size: 0.85rem;">${escapeHtml(p.year || '')}</span>
+        ${doi}
+        ${verificationBadges(all.length ? all : p._studies)}
+      </div>
+      ${titleHtml ? `<div class="paper-title">${titleHtml}</div>` : ''}
+      ${summary ? `<div class="pc-row"><span class="pc-lab">Summary</span>${pcMathHtml(summary)}${summaryLlm ? ' <span class="prov prov-ours" title="Written for this review by a language model">LLM generated</span>' : ''}</div>` : ''}
+      ${task ? `<div class="pc-row"><span class="pc-lab">Task</span>${pcMathHtml(task)}</div>` : ''}
+      ${wm ? `<div class="pc-row"><span class="pc-lab">Model</span>${studyNote}${pcMathHtml(wm)}${eq}</div>` : ''}
+      ${loop ? `<div class="pc-loop"><span class="pc-lab">Agent loop, Y = f(X; θ)</span> ${loop}</div>` : ''}
+      ${more ? `<div class="pc-more">${more}</div>` : ''}
+    </div>
+  `;
+}
+
+// typeset the .tex spans of a container; a span KaTeX cannot parse keeps its plain text
+function typesetTex(root, tries) {
+  if (!root) return;
+  const spans = root.querySelectorAll('.tex[data-tex]');
+  if (!spans.length) return;
+  if (!window.katex) {
+    if ((tries || 0) < 40) setTimeout(() => typesetTex(root, (tries || 0) + 1), 250);
+    return;
+  }
+  spans.forEach(el => {
+    const tex = el.getAttribute('data-tex');
+    el.removeAttribute('data-tex');
+    try { window.katex.render(tex, el, { throwOnError: true, displayMode: false }); }
+    catch (e) { el.textContent = el.getAttribute('data-raw') || el.textContent; el.classList.add('tex-plain'); }
+  });
+}
+
+// ---- results by year: a histogram of the studies that pass every filter except the year range.
+// Drag across the bars to set a range; click a bar to pick one year; click it again to clear.
+function setYearRange(lo, hi) {
+  FILTER_STATE.yearMin = lo; FILTER_STATE.yearMax = hi;
+  const a = document.getElementById('year-min'), b = document.getElementById('year-max');
+  if (a) a.value = lo === null ? '' : lo;
+  if (b) b.value = hi === null ? '' : hi;
+  renderStudies();
+}
+function renderYearHist() {
+  const host = document.getElementById('year-hist');
+  if (!host || typeof d3 === 'undefined' || !STUDIES.length) return;
+  const y0 = FILTER_STATE.yearMin, y1 = FILTER_STATE.yearMax;
+  let rows = [];
+  FILTER_STATE.yearMin = null; FILTER_STATE.yearMax = null;
+  try { rows = STUDIES.filter(s => passesFilters(s) && (FILTER_STATE.idSet.size === 0 || FILTER_STATE.idSet.has(s.study_id))); }
+  finally { FILTER_STATE.yearMin = y0; FILTER_STATE.yearMax = y1; }
+  const yr = s => parseInt(String(s.year), 10) || 0;
+  const allYears = STUDIES.map(yr).filter(Boolean);
+  const lo = Math.min(...allYears), hi = Math.max(...allYears);
+  const years = d3.range(lo, hi + 1);
+  const counts = new Map(years.map(y => [y, 0]));
+  rows.forEach(s => { const y = yr(s); if (counts.has(y)) counts.set(y, counts.get(y) + 1); });
+  const W = 270, H = 78, PB = 14;
+  const x = d3.scaleBand().domain(years).range([0, W]).paddingInner(0.15);
+  const ymax = Math.max(1, ...counts.values());
+  const y = d3.scaleLinear().domain([0, ymax]).range([H - PB, 2]);
+  host.innerHTML = '';
+  const svg = d3.select(host).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img')
+    .attr('aria-label', 'Number of studies per year for the current filters');
+  const inRange = yy => (y0 === null || yy >= y0) && (y1 === null || yy <= y1);
+  const anyRange = y0 !== null || y1 !== null;
+  svg.append('g').selectAll('rect').data(years).enter().append('rect')
+    .attr('x', d => x(d)).attr('width', x.bandwidth())
+    .attr('y', d => y(counts.get(d))).attr('height', d => (H - PB) - y(counts.get(d)))
+    .attr('fill', d => (!anyRange || inRange(d)) ? 'var(--deep-green)' : 'var(--gray-light)')
+    .append('title').text(d => `${d}: ${counts.get(d)} ${counts.get(d) === 1 ? 'study' : 'studies'}`);
+  svg.append('line').attr('x1', 0).attr('x2', W).attr('y1', H - PB + 0.5).attr('y2', H - PB + 0.5).attr('stroke', 'var(--border)');
+  const lab = (t, xx, anchor) => svg.append('text').attr('x', xx).attr('y', H - 2).attr('font-size', 9)
+    .attr('fill', 'var(--text-muted)').attr('text-anchor', anchor).text(t);
+  lab(lo, 0, 'start'); lab(hi, W, 'end');
+  const yearAt = px => {
+    let best = years[0], bd = Infinity;
+    years.forEach(yy => { const c = x(yy) + x.bandwidth() / 2; const d = Math.abs(c - px); if (d < bd) { bd = d; best = yy; } });
+    return best;
+  };
+  const brush = d3.brushX().extent([[0, 0], [W, H - PB]]).on('end', ev => {
+    if (!ev.sourceEvent) return;
+    if (!ev.selection) {
+      const pt = d3.pointer(ev.sourceEvent, svg.node());
+      const yy = yearAt(pt[0]);
+      if (y0 === yy && y1 === yy) setYearRange(null, null); else setYearRange(yy, yy);
+      return;
+    }
+    const sel = years.filter(yy => { const c = x(yy) + x.bandwidth() / 2; return c >= ev.selection[0] && c <= ev.selection[1]; });
+    if (!sel.length) return;
+    setYearRange(sel[0], sel[sel.length - 1]);
+  });
+  svg.append('g').attr('class', 'year-brush').call(brush);
+  const st = document.getElementById('year-hist-state');
+  if (st) {
+    st.innerHTML = anyRange
+      ? `${y0 === null ? lo : y0}&ndash;${y1 === null ? hi : y1} · <a href="#" id="year-hist-clear">clear</a>`
+      : `${rows.length} studies, ${lo}&ndash;${hi}`;
+    const c = document.getElementById('year-hist-clear');
+    if (c) c.addEventListener('click', e => { e.preventDefault(); setYearRange(null, null); });
+  }
+}
+
+// ---- the per-study page at #paper/<slug>: papers/<slug>.md rendered with marked and KaTeX
+let PAPER_PAGE_CUR = '';
+function loadMarked() {
+  if (window.marked && window.marked.parse) return Promise.resolve();
+  if (loadMarked._p) return loadMarked._p;
+  loadMarked._p = new Promise((resolve, reject) => {
+    const sc = document.createElement('script');
+    sc.src = 'https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js';
+    sc.onload = () => resolve();
+    sc.onerror = () => { loadMarked._p = null; reject(new Error('marked did not load')); };
+    document.head.appendChild(sc);
+  });
+  return loadMarked._p;
+}
+function renderPaperMarkdown(md) {
+  // mathematics is lifted out before marked runs, so underscores and backslashes reach KaTeX unchanged
+  const math = [];
+  const keep = (t, display) => { math.push({ t, display }); return '@@MATH' + (math.length - 1) + '@@'; };
+  let src = md.replace(/\$\$([\s\S]+?)\$\$/g, (m, t) => keep(t.trim(), true));
+  src = src.replace(/(^|[^\\])\$([^$\n]*\\[^$\n]*)\$/g, (m, pre, t) => pre + keep(t, false));
+  let html = window.marked.parse(src, { gfm: true, breaks: false });
+  html = html.replace(/@@MATH(\d+)@@/g, (m, i) => {
+    const e = math[+i];
+    return e.display ? '<div class="md-math">\\[' + escHtml(e.t) + '\\]</div>' : '<span class="md-math">\\(' + escHtml(e.t) + '\\)</span>';
+  });
+  return html;
+}
+function openPaperPage(id) {
+  const host = document.getElementById('paper-page-body');
+  if (!host) return;
+  const slug = resolvePaperSlug(id);
+  if (!slug) {
+    PAPER_PAGE_CUR = '';
+    host.innerHTML = '<p>No study matches this link. <a href="#papers">Back to Papers</a></p>';
+    return;
+  }
+  if (slug !== id) { try { history.replaceState({ page: 'paper', slug }, '', '#paper/' + slug); VIEW_STATE = { page: 'paper', mtab: 'network', region: '', slug }; } catch (e) {} }
+  if (PAPER_PAGE_CUR === slug && host.dataset.slug === slug) return;
+  PAPER_PAGE_CUR = slug;
+  host.dataset.slug = '';
+  host.innerHTML = '<p class="loading">Loading…</p>';
+  loadMarked()
+    .then(() => fetch('papers/' + slug + '.md'))
+    .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
+    .then(md => {
+      if (PAPER_PAGE_CUR !== slug) return;
+      host.innerHTML = renderPaperMarkdown(md);
+      host.dataset.slug = slug;
+      // links between the studies of one paper point at sibling .md files; inside the site they are routes
+      host.querySelectorAll('a[href]').forEach(a => {
+        const h = a.getAttribute('href');
+        const m = /^([a-z]+(?:\d{4}|nd)[a-z]+)\.md$/.exec(h);
+        if (m) a.setAttribute('href', '#paper/' + m[1]);
+        else if (/^\.\.\/index\.html#paper\//.test(h)) {
+          const prev = a.previousSibling;
+          if (prev && prev.nodeType === 3) prev.textContent = prev.textContent.replace(/\s*·\s*$/, '');
+          a.remove();
+        } else if (/^https?:/.test(h)) a.setAttribute('target', '_blank');
+      });
+      host.querySelectorAll('img[src^="../"]').forEach(im => im.setAttribute('src', im.getAttribute('src').slice(3)));
+      // the verification line becomes the two badges
+      host.querySelectorAll('p').forEach(p => {
+        if (/^Verification:/.test(p.textContent)) {
+          const t = p.textContent;
+          p.innerHTML = verificationBadges({ ra_verified: /RA verified: yes/.test(t), author_verified: /Author verified: yes/.test(t) });
+        }
+      });
+      if (window.renderMathInElement) {
+        try {
+          window.renderMathInElement(host, { delimiters: [{ left: '\\[', right: '\\]', display: true }, { left: '\\(', right: '\\)', display: false }], throwOnError: false });
+        } catch (e) { console.warn('katex:', e); }
+      }
+    })
+    .catch(err => {
+      if (PAPER_PAGE_CUR !== slug) return;
+      // opened from a local file, or offline: fetch() cannot read papers/*.md, so show the embedded record
+      const sid = PAPER_SLUGS[slug][0], pid = PAPER_SLUGS[slug][1];
+      host.dataset.slug = slug;
+      host.innerHTML = `<p>The page file <code>papers/${slug}.md</code> could not be loaded (${escHtml(err.message)}). This happens when the site is opened from a local file. The same record from the data embedded in the site is shown in a window instead. <a href="#" id="paper-fallback-open">Show it again</a>.</p>`;
+      const open = () => { if (typeof STUDIES !== 'undefined' && STUDIES.length) openPaperModal(pid); else setTimeout(open, 250); };
+      const a = document.getElementById('paper-fallback-open');
+      if (a) a.addEventListener('click', e => { e.preventDefault(); open(); });
+      open();
+    });
+}
+// PAPERPAGEEND
 
 
 // Keywords arrive as a ';'-delimited STRING in the published data, not an array. Three call
@@ -7059,8 +7434,7 @@ function openPaperModal(paperId) {
   const codeLink = (head.code_url || '').match(/^https?:\/\//)
     ? `<a href="${escHtml(head.code_url)}" target="_blank">code/repo</a>`
     : '';
-  const verified = isHumanVerified(head);
-  const reviewTag = `<span title="${verified ? 'A human reviewer has checked this paper’s eligibility and category extraction.' : 'This paper’s AI extraction has not yet been human-verified; please double-check against the original article.'}" style="color:var(--text-muted);font-size:0.8rem;border-bottom:1px dotted var(--text-muted);cursor:help;">${verified ? '✓ human-verified' : 'AI-extracted · not yet human-verified'}</span>`;
+  const reviewTag = verificationBadges(paperStudies);
   const flaggedText = (head.flagged_fields || '').trim();
   const nFlags = flaggedText ? flaggedText.split('\n').filter(l => l.trim()).length : 0;
   const confTag = nFlags > 0
@@ -7113,7 +7487,7 @@ function renderSpecProfile(s) {
   const loc = (s.spec_locus && s.spec_locus !== '?') ? ` &middot; <span style="color:#555">${escHtml(s.spec_locus)}</span>` : '';
   return `<div class="spec-profile">
     <div class="spec-title">Social-specificity profile</div>
-    <div class="spec-explain">How specifically <em>social</em> this study is at each of Marr's three levels (auto-coded):
+    <div class="spec-explain">How specifically <em>social</em> this study is at each of Marr's three levels (LLM generated):
       <b>Computational</b> asks whether the source, target, and context are social (filled dot = social, half = partly or depends, open = not social);
       <b>Algorithmic</b> asks whether the model uses a general mechanism, a social <em>parameter</em>, or a distinct social <em>structure</em>;
       <b>Neural</b> asks whether social signals are carried by shared, dedicated, or dissociated brain systems.</div>
@@ -7237,7 +7611,7 @@ function renderStudyBody(s) {
       rows += `<tr><th>Family, as the paper names it <span class="prov prov-author" title="Taken from the paper">from the paper</span></th><td>${escHtml(s.model_family)}</td></tr>`;
     if (s.model_class) rows += `<tr><th>Class</th><td>${escHtml(cleanField(s.model_class))}</td></tr>`;
     if (s.model_mb_mf) rows += `<tr><th>MB / MF / Bayesian</th><td>${escHtml(s.model_mb_mf)}</td></tr>`;
-    if (s.NEW_learning_algorithm_class) rows += `<tr><th>Learning algorithm class <span class="prov prov-ours" title="Assigned for this review (2026-09-17 vocabulary)">LLM-coded</span></th><td>${escHtml(s.NEW_learning_algorithm_class)}${s.NEW_learning_algorithm_hybrid_of ? ' (' + escHtml(s.NEW_learning_algorithm_hybrid_of) + ')' : ''}</td></tr>`;
+    if (s.NEW_learning_algorithm_class) rows += `<tr><th>Learning algorithm class <span class="prov prov-ours" title="Assigned for this review (2026-09-17 vocabulary)">LLM generated</span></th><td>${escHtml(s.NEW_learning_algorithm_class)}${s.NEW_learning_algorithm_hybrid_of ? ' (' + escHtml(s.NEW_learning_algorithm_hybrid_of) + ')' : ''}</td></tr>`;
     if (params) {
       let plines = params.split(/(?:^|\n)\s*[-•*]\s+/).map(x => x.trim()).filter(Boolean);
       if (plines.length <= 1) plines = params.split(/\n+/).map(x => x.trim()).filter(Boolean);
@@ -7325,13 +7699,13 @@ function renderStudyBody(s) {
     <div class="modal-section">
     <h3>Computational level</h3>
     <table class="detail">
-      <tr><th>Study focus <span class="prov prov-ours" title="Written or categorized for this review">LLM-coded</span></th><td>${cell(s.study_focus)}</td></tr>
-      <tr><th>Research question <span class="prov prov-ours" title="Written or categorized for this review">LLM-coded</span></th><td>${cell(s.research_question)}</td></tr>
-      ${s.takeaway ? `<tr><th>Takeaway <span class="prov prov-ours" title="Written or categorized for this review">LLM-coded</span></th><td>${cell(s.takeaway)}</td></tr>` : ''}
+      <tr><th>Study focus <span class="prov prov-ours" title="Written or categorized for this review">LLM generated</span></th><td>${cell(s.study_focus)}</td></tr>
+      <tr><th>Research question <span class="prov prov-ours" title="Written or categorized for this review">LLM generated</span></th><td>${cell(s.research_question)}</td></tr>
+      ${s.takeaway ? `<tr><th>Takeaway <span class="prov prov-ours" title="Written or categorized for this review">LLM generated</span></th><td>${cell(s.takeaway)}</td></tr>` : ''}
       <tr><th>Task description</th><td>${cell(s.task_description)}</td></tr>
       <tr><th>Players</th><td>${cell(s.players)}</td></tr>
       ${(s.v4_agent_constellation || s.agent_constellation) ? `<tr><th>Agent constellation</th><td><span title="${escHtml(s.agent_constellation_note || '')}">${escHtml(s.v4_agent_constellation || s.agent_constellation)}</span>${s.agent_constellation_confidence && s.agent_constellation_confidence !== 'high' ? ` <span style="color:var(--text-muted);font-size:0.85em;">[${escHtml(s.agent_constellation_confidence)} confidence]</span>` : ''}</td></tr>` : ''}
-      ${s.v4_topic_broad ? `<tr><th>Topic (v4) <span class="prov prov-ours" title="Written or categorized for this review">LLM-coded</span></th><td>${escHtml(s.v4_topic_broad)}${s.v4_topic_mid ? `<div style="color:var(--text-muted);font-size:0.9em;margin-top:0.2rem;">${escHtml(s.v4_topic_mid)}</div>` : ''}${s.v4_topic_confidence && s.v4_topic_confidence !== 'high' ? ` <span style="color:var(--text-muted);font-size:0.85em;">[${escHtml(s.v4_topic_confidence)} confidence]</span>` : ''}</td></tr>` : ''}
+      ${s.v4_topic_broad ? `<tr><th>Topic (v4) <span class="prov prov-ours" title="Written or categorized for this review">LLM generated</span></th><td>${escHtml(s.v4_topic_broad)}${s.v4_topic_mid ? `<div style="color:var(--text-muted);font-size:0.9em;margin-top:0.2rem;">${escHtml(s.v4_topic_mid)}</div>` : ''}${s.v4_topic_confidence && s.v4_topic_confidence !== 'high' ? ` <span style="color:var(--text-muted);font-size:0.85em;">[${escHtml(s.v4_topic_confidence)} confidence]</span>` : ''}</td></tr>` : ''}
       ${(() => {
         const G = {v4_goal_prediction:'Prediction', v4_goal_inference:'Inference', v4_goal_evaluation:'Evaluation',
                    v4_goal_action_policy:'Action / policy', v4_goal_simulation_planning:'Simulation / planning',
@@ -7358,7 +7732,7 @@ function renderStudyBody(s) {
   const eqRow = (label, tex, raw) => {
     if (!tex && !raw) return '';
     const body = tex ? '\\(' + tex + '\\)' : '<code style="font-size:0.88em;">' + escHtml(raw) + '</code>';
-    return `<tr><th>${label} <span class="prov prov-ours" title="Read off the paper for this review">LLM-coded</span></th><td style="overflow-x:auto; max-width:100%;">${body}</td></tr>`;
+    return `<tr><th>${label} <span class="prov prov-ours" title="Read off the paper for this review">LLM generated</span></th><td style="overflow-x:auto; max-width:100%;">${body}</td></tr>`;
   };
   const eqs = eqRow('Update rule', s.NEW_mf_update_equation_tex, s.NEW_mf_update_equation)
             + eqRow('Social term', s.NEW_mf_social_term_equation_tex, s.NEW_mf_social_term_equation);
@@ -7379,7 +7753,7 @@ function renderStudyBody(s) {
       <tr><th>Analysis type</th><td>${cell(s.analysis_type)}</td></tr>
       <tr><th>Contrasts</th><td>${bulletCell(s.contrast)}</td></tr>
       <tr><th>Key regions</th><td>${cell(s.key_regions_abbrev || s.key_regions)}</td></tr>
-      ${(s.NEW_regions_atlas_list || []).length ? `<tr><th>Regions (atlas) <span class="prov prov-ours" title="Coarse parcels of the reported peak coordinates (AAL with a Harvard-Oxford fallback)">LLM-coded</span></th><td>${escHtml(s.NEW_regions_atlas_list.join(', '))}</td></tr>` : ''}
+      ${(s.NEW_regions_atlas_list || []).length ? `<tr><th>Regions (atlas) <span class="prov prov-ours" title="Coarse parcels of the reported peak coordinates (AAL with a Harvard-Oxford fallback)">LLM generated</span></th><td>${escHtml(s.NEW_regions_atlas_list.join(', '))}</td></tr>` : ''}
       <tr><th>Peak coordinates (MNI)</th><td>${renderCoordTable(s.coordinates_peak)}</td></tr>
     </table>
     </div>
@@ -7406,7 +7780,7 @@ function renderStudyBody(s) {
   const quality = `
     <div class="modal-section">
     <h3>Study methodology, limitations &amp; future directions</h3>
-    <div class="prov-legend"><span class="prov prov-author" title="Taken from the paper">from the paper</span> taken from the paper. <span class="prov prov-ours" title="Written or categorized for this review">LLM-coded</span> written or categorized for this review. Unlabeled rows are extracted fact, such as a sample size or a method.</div>
+    <div class="prov-legend"><span class="prov prov-author" title="Taken from the paper">from the paper</span> taken from the paper. <span class="prov prov-ours" title="Written or categorized for this review">LLM generated</span> written or categorized for this review by a language model. Unlabeled rows are extracted fact, such as a sample size or a method.</div>
     <table class="detail">
       ${s.NEW_design ? `<tr><th>Study design</th><td>${escHtml(s.NEW_design)}${s.NEW_manipulation ? ' <span style="color:var(--text-muted);">— ' + escHtml(s.NEW_manipulation) + '</span>' : ''}</td></tr>` : ''}
       ${s.NEW_intervention === 'yes' ? `<tr><th>Intervention</th><td>${escHtml(s.NEW_intervention_type || 'yes')}</td></tr>` : ''}
