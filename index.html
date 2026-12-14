@@ -507,7 +507,7 @@ circle[data-cs]:hover, rect[data-cs]:hover { stroke: var(--deep-green); stroke-w
 #page-home .hero-net h1 { font-size: clamp(2rem, 3.4vw, 3rem); max-width: 20ch; }
 #page-home .hero-net .hero-sub { font-size: 1.12rem; max-width: 46ch; }
 #page-home .hero-net .hero-net-scrim {
-  background: linear-gradient(90deg, var(--cream) 30%, rgba(250,247,242,0.88) 50%, rgba(250,247,242,0.25) 72%, rgba(250,247,242,0) 88%);
+  background: linear-gradient(90deg, var(--cream) 38%, rgba(250,247,242,0.92) 52%, rgba(250,247,242,0.3) 72%, rgba(250,247,242,0) 88%);
 }
 @media (max-width: 860px) {
   #page-home .hero-net { min-height: auto; }
@@ -741,6 +741,12 @@ details.notes-fold[open] > summary { border-bottom: 1px solid var(--border); mar
 .sub-compact .invalid { border-color: #b4441d !important; }
 .pc-fix { font-size: 0.84rem; margin-left: 0.8rem; }
 .paper-fix { font-size: 0.88rem; margin: 0 0 0.6rem; }
+.frontier-group { border-bottom: 1px solid var(--border); }
+.frontier-group summary { cursor: pointer; padding: 0.45rem 0.2rem; font-size: 0.95rem; color: var(--deep-green); }
+.frontier-group .fg-dot { display: inline-block; width: 10px; height: 10px; border-radius: 5px; margin-right: 0.45rem; }
+.frontier-group .fg-n { color: var(--text-muted); font-size: 0.84rem; margin-left: 0.3rem; }
+.pp-note { font-size: 0.8rem; margin: 0.2rem 0 1rem; }
+.pp-info { color: var(--text-muted); border-bottom: 1px dotted var(--text-muted); cursor: help; }
 </style>
 </head>
 <body>
@@ -756,7 +762,9 @@ details.notes-fold[open] > summary { border-bottom: 1px solid var(--border); mar
       <a href="#" class="nav-sub" data-mtab="time"    style="padding: 0.3rem 0.4rem; color: white; border-bottom: 0;">Timeline</a>
       <a href="#" class="nav-sub" data-mtab="tasks"   style="padding: 0.3rem 0.4rem; color: white; border-bottom: 0;">Paradigms</a>
       <a href="#" class="nav-sub" data-mtab="models"  style="padding: 0.3rem 0.4rem; color: white; border-bottom: 0;">Models &amp; parameters</a>
+      <a href="#" class="nav-sub" data-mtab="nulls"   style="padding: 0.3rem 0.4rem; color: white; border-bottom: 0;">Null findings</a>
       <a href="#" class="nav-sub" data-mtab="frontier" style="padding: 0.3rem 0.4rem; color: white; border-bottom: 0;">Research frontier</a>
+      <a href="#" class="nav-sub" data-mtab="summary" style="padding: 0.3rem 0.4rem; color: white; border-bottom: 0;">Summary figures</a>
       
     </span>
   </span>
@@ -799,8 +807,8 @@ details.notes-fold[open] > summary { border-bottom: 1px solid var(--border); mar
   <div class="hero-numline">
     <b><span class="live-n-studies">699</span></b> studies &nbsp;&middot;&nbsp;
     <b><span class="live-n-papers">459</span></b> papers &nbsp;&middot;&nbsp;
-    <b><span id="stat-fmri">178</span></b> with neuroimaging &nbsp;&middot;&nbsp;
-    <span id="hero-updated">updated 30 September 2026</span>
+    <b><span id="stat-fmri">178</span></b> with fMRI data &nbsp;&middot;&nbsp;
+    <span id="hero-updated">updated 14 December 2026</span>
     <span style="display:none"><span id="stat-studies"></span><span id="stat-papers"></span></span>
   </div>
 </div>
@@ -1239,36 +1247,6 @@ parameters needed for cross-study synthesis.
 </section>
 
 <!-- ================= HIDDEN PAGES (reachable by URL hash, not linked from the nav) ================= -->
-<section class="page" id="page-why">
-<h1>Why this review, and what is in it</h1>
-<div class="prose">
-<div>
-<p>
-Cognitive neuroscience, cultural evolution, developmental and clinical
-psychology, behavioral economics, and computational psychiatry each define
-"social" differently. We keep the term <strong>broad</strong>, broader than
-definitions that require information from another agent: a study counts if
-what it learns <em>from</em>, what it learns <em>about</em>, or the
-<em>setting</em> is social.
-</p>
-<p>
-This <strong>living systematic review</strong> includes studies that (1) used
-computational modeling, (2) used human behavioral data, (3) involved learning
-in a social setting, and (4) involved learning over time, excluding one-shot
-inference or decision. Shared coordinates show which configurations are
-populated, which are empty, and where distinct topics share one computation.
-</p>
-<p>
-The <strong>source, target, and setting</strong> vocabulary emerged once the
-studies were laid out together, as the simplest description of what each
-learns <strong>from, about, and in</strong>.
-</p>
-
-</div>
-<p><a href="#" data-page="vocabulary">Source, Target and Setting Vocabulary</a></p>
-</div>
-</section>
-
 <section class="page" id="page-toolbox">
 <!-- TOOLBOX:start (plan Module 4, 2026-09-22; source: scripts/site_fragments/toolbox.html, embedded by scripts/build_toolbox_data.py --apply) -->
 <h1 id="toolbox">Design toolbox</h1>
@@ -1334,35 +1312,6 @@ parameter is recoverable at the planned trial count for a delta-rule learner in 
   </p>
 </div>
 <!-- TOOLBOX:end -->
-</section>
-
-<section class="page" id="page-marr">
-<h1>Marr's three levels</h1>
-<div class="prose">
-<p>
-The review and the website follow
-<a href="https://en.wikipedia.org/wiki/David_Marr_(neuroscientist)" target="_blank">Marr's
-three levels of analysis</a> (<a href="https://mitpress.mit.edu/9780262514620/vision/" target="_blank">Marr, 1982</a>):
-</p>
-<ul>
-  <li><strong>Computational level:</strong> the problem the agent solves,
-      and why.</li>
-  <li><strong>Algorithmic level:</strong> the process that realizes it:
-      model families (Rescorla–Wagner, Bayesian belief updating, HGF, utility)
-      and their parameters. The <em>source</em> enters the update, the
-      <em>target</em> is updated.</li>
-  <li><strong>Implementation level:</strong> brain regions, contrasts, and
-      MNI peaks. Learning <em>about</em> social structure (medial PFC, TPJ)
-      and learning <em>from</em> a partner's outcome (ventral striatum) can
-      differ in regions under one topic label.</li>
-</ul>
-<p>
-The <a href="#" data-page="papers">Papers</a> tab shows the three levels per
-study. The <a href="#" data-page="maps">Study maps</a> tab adds a brain map, a
-timeline, and topic maps.
-</p>
-
-</div>
 </section>
 
 <section class="page" id="page-readings">
@@ -2452,92 +2401,7 @@ click a question to open its paper.
 <!-- Open questions / empty-cells view moved to the "What is social learning?" tab (below the explorer). -->
 
 
-<div class="maps-pane" id="maps-pane-sandbox" style="display:none;">
-<hr style="border:0; border-top:2px solid var(--deep-green,#2a6e70); opacity:0.25; margin:2rem 0 1.4rem;">
-<h2 style="margin-top: 0;">Simulations</h2>
-<p class="prose" style="color: var(--text-muted);">
-Three interactive tools for the study space, the shared vocabulary and the data.
-Click a heading to expand or collapse a section.
-</p>
 
-<!-- ====== (1) Pooling sandbox ====== -->
-<details class="sandbox-section" open>
-  <summary>1. Pooling sandbox: <em>what does pooling miss when populations differ?</em></summary>
-  <div style="padding: 0.8rem 0;">
-    <p style="font-size: 0.92rem; color: var(--text-muted);">Two synthetic agent populations with different learning rates play a 2-armed bandit. Sliders set the learning rates, mixture, choice noise (β), trials and within-group spread. The page simulates the agents and compares one pooled Rescorla–Wagner fit with separate fits per group, as a graph and a table.</p>
-    <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem; margin-top: 0.6rem;">
-      <label style="display: block;">α₁ (group 1 mean): <span id="pool-a1-val">0.20</span><br>
-        <input id="pool-a1" type="range" min="0.05" max="0.95" step="0.05" value="0.20" style="width:100%;"></label>
-      <label style="display: block;">α₂ (group 2 mean): <span id="pool-a2-val">0.60</span><br>
-        <input id="pool-a2" type="range" min="0.05" max="0.95" step="0.05" value="0.60" style="width:100%;"></label>
-      <label style="display: block;">Mix (% group 1): <span id="pool-mix-val">50</span>%<br>
-        <input id="pool-mix" type="range" min="0" max="100" step="5" value="50" style="width:100%;"></label>
-    </div>
-    <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem; margin-top: 0.6rem;">
-      <label style="display: block;">β (choice noise): <span id="pool-beta-val">4.0</span><br>
-        <input id="pool-beta" type="range" min="1" max="12" step="0.5" value="4" style="width:100%;"></label>
-      <label style="display: block;">Trials / agent: <span id="pool-trials-val">150</span><br>
-        <input id="pool-trials" type="range" min="40" max="400" step="10" value="150" style="width:100%;"></label>
-      <label style="display: block;">Within-group spread (SD): <span id="pool-sd-val">0.10</span><br>
-        <input id="pool-sd" type="range" min="0" max="0.30" step="0.02" value="0.10" style="width:100%;"></label>
-    </div>
-    <button id="pool-run" class="btn btn-primary" style="margin-top: 0.8rem; padding: 0.4rem 0.9rem; font-size: 0.92rem;">▶ Run simulation</button>
-    <span id="pool-status" style="margin-left: 0.8rem; color: var(--text-muted); font-size: 0.88rem;"></span>
-    <div id="pool-output" style="margin-top: 0.9rem;"></div>
-  </div>
-</details>
-
-<!-- ====== (2) Divergence-pair explorer ====== -->
-<details class="sandbox-section">
-  <summary>2. Divergence explorer: <em>compare two topics on framework cell, models, and brain regions</em></summary>
-  <div style="padding: 0.8rem 0;">
-    <p style="font-size: 0.92rem; color: var(--text-muted);">Pick any two topics. The widget shows whether they share a dominant cell of the shared vocabulary, which model families and regions each uses, and the Jaccard similarity of their region sets. High Jaccard: the topics report the same regions. Low Jaccard with a shared cell: the divergence pattern.</p>
-    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 0.6rem;">
-      <label>Topic A:<br><select id="div-topic-a" style="width:100%; padding:0.4rem;"></select></label>
-      <label>Topic B:<br><select id="div-topic-b" style="width:100%; padding:0.4rem;"></select></label>
-    </div>
-    <div id="div-output" style="margin-top: 0.9rem;"></div>
-  </div>
-</details>
-
-<!-- ====== (5) Social-parameter explorer ====== -->
-<details class="sandbox-section">
-  <summary>3. Social-parameter explorer: <em>how do fitted social parameters distribute across studies?</em></summary>
-  <div style="padding: 0.8rem 0;">
-    <p style="font-size: 0.92rem; color: var(--text-muted);">
-    Each dot is one study's reported value for a parameter. Parameters are
-    grouped by <strong>function</strong> (α, η and "a" all count as a learning
-    rate), so 170+ symbols reduce to a few categories. Hover a dot for the
-    citation and symbol, click to open the paper. Group or color by study
-    attribute, or filter to one category. The <em>Study maps → Models &amp;
-    parameters</em> tab gives the full social versus non-social breakdown.
-    </p>
-    <div style="display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin-top: 0.6rem; font-size: 0.92rem;">
-      <label style="color: var(--text-muted);">Color/group by:</label>
-      <span class="pill param-grp active" data-grp="category">Parameter category</span>
-      <span class="pill param-grp" data-grp="is_social">Social vs non-social</span>
-      <span class="pill param-grp" data-grp="population">Population</span>
-      <span class="pill param-grp" data-grp="topic">Topic</span>
-      <span class="pill param-grp" data-grp="family">Model family</span>
-      <span class="pill param-grp" data-grp="paradigm">Paradigm</span>
-      <span style="flex:1;"></span>
-      <label style="color: var(--text-muted);">Parameter category:</label>
-      <select id="param-name-filter" style="padding: 0.3rem 0.5rem; font-size: 0.9rem;">
-        <option value="__all__">All categories</option>
-      </select>
-    </div>
-    <div id="param-stats" style="font-size: 0.88rem; color: var(--text-muted); margin: 0.5rem 0 0.4rem;"></div>
-    <div id="param-plot" style="margin-top: 0.4rem;"></div>
-    <div id="param-legend" style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.6rem; font-size: 0.85rem;"></div>
-    <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 0.7rem;">
-    This view is descriptive: values come from heterogeneous tasks, fitting
-    procedures and parameter conventions, and differences across populations
-    or topics may reflect any of these. Use it to generate hypotheses.
-    </p>
-  </div>
-</details>
-
-</div><!--/maps-pane-sandbox-->
 
 <!-- Selected readings sub-tab removed from Study maps (now on the "What is social learning?" tab). -->
 
@@ -2591,6 +2455,7 @@ Click a heading to expand or collapse a section.
 </div>
 <p class="sub-note">The email goes to <a href="mailto:compsocialreview@gmail.com">compsocialreview@gmail.com</a>. Without a mail program, copy the text and send it from any email account.</p>
 </div>
+<p class="sub-note">Planning a study? The <a href="#toolbox" data-page="toolbox">design toolbox</a> lists the included studies that share a planned design.</p>
 </section>
 
 <!-- ================= ABOUT ================= -->
@@ -2602,7 +2467,7 @@ This living systematic review covers computational models of social learning:
 published and gray-literature studies that fit a computational model to human
 behavioral data from a social learning setting, with learning unfolding over
 time. After deduplication the study space holds <strong><span class="live-n-papers">459</span> papers</strong>
-with <strong><span class="live-n-studies">699</span> studies</strong>, <span class="live-n-neural">210</span> with neural data. Each study is coded across
+with <strong><span class="live-n-studies">699</span> studies</strong>, <span class="live-n-fmri">178</span> with fMRI data. Each study is coded across
 <a href="https://en.wikipedia.org/wiki/David_Marr_(neuroscientist)" target="_blank">Marr's
 three levels of analysis</a> (computational, algorithmic, implementation) and
 by a shared <strong>source, target, and setting</strong> vocabulary, which
@@ -2827,8 +2692,7 @@ To suggest a resource, email
   <a href="#" data-page="submit">Submit</a> tab or email
   <a href="mailto:compsocialreview@gmail.com">compsocialreview@gmail.com</a>.
 </div>
-Living systematic review · snapshot through batch 11 · maintained by the
-review team. <span style="opacity: 0.65;" title="Paper coming soon">Paper (PDF · coming soon)</span>
+Living systematic review · maintained by the review team.
 </footer>
 
 <script>
@@ -2926,7 +2790,8 @@ const FILTER_STATE = {
 // Routing (single-page)
 // ==========================================================
 // Retired page names and where they now lead (2026-12-14)
-const PAGE_ALIAS = { framework: 'vocabulary', 'what-is-social-learning': 'vocabulary', walk: 'walkthrough', video: 'film' };
+const PAGE_ALIAS = { framework: 'vocabulary', 'what-is-social-learning': 'vocabulary', walk: 'walkthrough', video: 'film',
+  why: 'about', marr: 'about' };   // #why and #marr were removed 2026-12-14
 function showPage(name, push=true) {
   if (name === 'home2') name = 'home';   // the second home page was retired 2026-10-22
   name = PAGE_ALIAS[name] || name;        // retired routes (2026-12-14)
@@ -2954,6 +2819,7 @@ function showPage(name, push=true) {
   if (name === 'readings') { try { renderFrameworkReadings(); } catch (e) {} }
   if (name === 'film') { setTimeout(() => { try { renderStory(); } catch (e) {} }, 50); }
   if (name === 'toolbox') { setTimeout(() => { try { initToolbox(); } catch (e) { console.error('toolbox:', e); } }, 50); }
+  if (name === 'home') setTimeout(() => { try { heroLabelFit(); } catch (e) {} }, 30);
   if (push && name === 'paper') return;
   if (push) pushViewState({page: name});
 }
@@ -2979,6 +2845,7 @@ function parseViewHash(h) {
   const v = { page: parts[0] || 'home', mtab: 'network', region: '' };
   if (PAGE_ALIAS[v.page]) v.page = PAGE_ALIAS[v.page];
   if (v.page === 'maps' && parts[1] === 'tasks' && parts[2] === 'toolbox') return { page: 'toolbox', mtab: 'network', region: '' };
+  if (v.page === 'maps' && parts[1] === 'sandbox') return { page: 'about', mtab: 'network', region: '' };   // removed 2026-12-14
   if (v.page === 'paper') v.slug = parts[1] || '';
   if (v.page === 'submit') { v.sub = parts[1] || ''; v.slug = parts[2] || ''; }
   if (v.page === 'maps') { v.mtab = parts[1] || 'network'; const m = (parts[2] || '').match(/^region=(.*)$/); if (m) { try { v.region = decodeURIComponent(m[1]); } catch (e) { v.region = m[1]; } } }
@@ -3097,12 +2964,19 @@ document.addEventListener('click', e => { if (!e.target.closest('#site-search') 
 // ==========================================================
 
 
+// Set at build time to the date of the last data or site update.
+const SITE_UPDATED = '14 December 2026';
 function initStats() {
   document.getElementById('stat-studies').textContent = STUDIES.length;
   try { renderHeroNetwork(); } catch (e) { console.error('hero network:', e); }
   const papers = new Set(STUDIES.map(s => s.paper_id)).size;
   document.getElementById('stat-papers').textContent = papers;
+  // One definition of the imaging count for Home and About (2026-12-14): a study counts when its method
+  // field names fMRI. The broader has_neural flag (219) also takes in EEG, fNIRS, lesion and
+  // intracranial studies, and is used by the Method filter.
   document.getElementById('stat-fmri').textContent = STUDIES.filter(s => /fmri/i.test(s.method || '')).length;
+  const upd = document.getElementById('hero-updated');
+  if (upd) upd.textContent = 'updated ' + SITE_UPDATED;
   // prose counts that must track the data (2026-09-21)
   document.querySelectorAll('.live-n-studies').forEach(e => e.textContent = STUDIES.length);
   document.querySelectorAll('.live-n-papers').forEach(e => e.textContent = papers);
@@ -4422,9 +4296,10 @@ function renderHeroNetwork() {
     const clash = placed.some(q => Math.abs(q.y - ly) < 15 && Math.abs(q.x - p.x) < (q.half + half + 8));
     if (clash) return;
     placed.push({ x: p.x, y: ly, half });
-    out += `<text x="${p.x.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="middle" font-size="11.5" fill="${C.text}" opacity="0.62" font-family="inherit" stroke="#FAF7F2" stroke-width="3" paint-order="stroke">${escHtml(name)}</text>`;
+    out += `<text class="herolabel" x="${p.x.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="middle" font-size="11.5" fill="${C.text}" opacity="0.62" font-family="inherit" stroke="#FAF7F2" stroke-width="3" paint-order="stroke">${escHtml(name)}</text>`;
   });
   host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice">${out}</svg>`;
+  heroLabelFit();
 
   // the same two gestures the flow figure has: hover to trace, click to open those studies
   const tip = document.getElementById('hero-net-tip');
@@ -4462,6 +4337,25 @@ function renderHeroNetwork() {
     });
   });
 }
+
+// The network is drawn in a fixed viewBox that is cropped to the window, so a label's position on screen
+// depends on the window size. Any label whose drawn box comes within 24 px of the title, the subtitle,
+// the buttons or the count line is hidden; it is re-checked when the window is resized or Home is shown.
+function heroLabelFit() {
+  const host = document.getElementById('home-net-viz');
+  const hero = document.getElementById('home-hero');
+  if (!host || !hero || !hero.offsetParent) return;
+  const blocks = [...hero.querySelectorAll('.inner h1, .inner .hero-sub, .inner .cta-row, .hero-numline')]
+    .map(e => e.getBoundingClientRect()).filter(r => r.width > 0);
+  const pad = 24;
+  host.querySelectorAll('text.herolabel').forEach(t => {
+    t.style.display = '';
+    const r = t.getBoundingClientRect();
+    const hit = blocks.some(b => r.left < b.right + pad && r.right > b.left - pad && r.top < b.bottom + pad && r.bottom > b.top - pad);
+    if (hit) t.style.display = 'none';
+  });
+}
+window.addEventListener('resize', () => { clearTimeout(heroLabelFit._t); heroLabelFit._t = setTimeout(heroLabelFit, 120); });
 
 // Colors of the flow figure. The home hero overrides these so the figure sits in the site palette;
 // everywhere else the defaults keep it as it was.
@@ -6814,7 +6708,6 @@ function switchMapsTab(name, push = true) {
   if (name === 'network') setTimeout(() => { try { initNetSideFilters(); } catch (e) { console.error('network filters:', e); } initNetwork(); netRender(); renderAtlas(); }, 50);
   if (name === 'tasks') setTimeout(() => { try { renderTaskDesignSpace(); } catch (e) { console.error('design space:', e); } renderTasksHeatmap(); try { renderDesignPanel(); } catch (e) {} }, 50);
   if (name === 'models') setTimeout(() => { try { initWilka(); } catch (e) { console.error('wilka:', e); } renderModelsPane(); try { renderDomainModelHeatmap(); } catch (e) {} }, 50);
-  if (name === 'sandbox') setTimeout(() => { ensureSandbox(); }, 50);
 
   if (name === 'wilka') setTimeout(() => { try { initWilka(); } catch (e) { console.error('wilka:', e); } }, 60);
   if (name === 'frontier') setTimeout(() => { ensureSandbox(); renderFrontier(); }, 50);
@@ -7188,11 +7081,13 @@ function verificationBadges(studies) {
   const arr = Array.isArray(studies) ? studies : [studies];
   const ra = arr.length > 0 && arr.every(s => s && vflag(s.ra_verified));
   const au = arr.length > 0 && arr.every(s => s && vflag(s.author_verified));
-  const b = (on, label, tipOn, tipOff) =>
-    `<span class="vbadge ${on ? 'on' : 'off'}" title="${on ? tipOn : tipOff}"><span class="vmark" aria-hidden="true">${on ? '&#10003;' : ''}</span>${label}</span>`;
+  // a badge is shown only once the check has been done; an unchecked record shows nothing (2026-12-14)
+  if (!ra && !au) return '';
+  const b = (on, label, tip) => on
+    ? `<span class="vbadge on" title="${tip}"><span class="vmark" aria-hidden="true">&#10003;</span>${label}</span>` : '';
   return `<span class="vbadges">`
-    + b(ra, 'RA verified', 'A research assistant has checked this extraction against the paper.', 'Not yet checked by a research assistant.')
-    + b(au, 'Author verified', 'An author of the paper has checked this extraction.', 'Not yet checked by an author of the paper.')
+    + b(ra, 'RA verified', 'A research assistant has checked this extraction against the paper.')
+    + b(au, 'Author verified', 'An author of the paper has checked this extraction.')
     + `</span>`;
 }
 
@@ -7483,6 +7378,55 @@ function renderPaperMarkdown(md) {
   });
   return html;
 }
+// Study page layout (2026-12-14): the Summary section moves up under the title, the DOI is shown once
+// (in the citation when the citation carries it), and the note on field labels and the count of flagged
+// fields move into one hover note. The .md files keep the full text for reading outside the site.
+function paperPageLayout(host) {
+  const kids = Array.from(host.children);
+  const h1 = kids.find(e => e.tagName === 'H1');
+  const sumH = kids.find(e => e.tagName === 'H2' && e.textContent.trim() === 'Summary');
+  const notes = [];
+  kids.forEach(p => {
+    if (p.tagName !== 'P') return;
+    const t = p.textContent.trim();
+    if (/^Labels:/.test(t) || /^Fields flagged low or medium confidence/.test(t)) { notes.push(t); p.remove(); }
+  });
+  const cite = kids.find(e => e.tagName === 'P' && /doi\.org\//i.test(e.textContent) && !/^\d{4}\b/.test(e.textContent.trim()));
+  if (cite) kids.forEach(p => {
+    if (p.tagName === 'P' && /^\d{4}\b/.test(p.textContent.trim()))
+      p.innerHTML = p.innerHTML.replace(/\s*·\s*<a [^>]*>DOI:[^<]*<\/a>/, '');
+  });
+  let anchor = h1;
+  if (h1 && h1.nextElementSibling && h1.nextElementSibling.tagName === 'P' && h1.nextElementSibling.children.length === 1
+      && h1.nextElementSibling.firstElementChild.tagName === 'STRONG') anchor = h1.nextElementSibling;
+  let metaStart = anchor ? anchor.nextElementSibling : null;
+  if (sumH && anchor) {
+    const block = [sumH];
+    let n = sumH.nextElementSibling;
+    while (n && n.tagName !== 'H2') { block.push(n); n = n.nextElementSibling; }
+    let at = anchor;
+    block.forEach(el => { at.after(el); at = el; });
+    if (metaStart && metaStart !== sumH) {
+      const h = document.createElement('h2');
+      h.textContent = 'Record';
+      metaStart.before(h);
+    }
+  }
+  if (notes.length) {
+    const p = document.createElement('p');
+    p.className = 'pp-note';
+    const sp = document.createElement('span');
+    sp.className = 'pp-info';
+    sp.tabIndex = 0;
+    sp.title = notes.join('\n\n');
+    sp.textContent = 'About the field labels and flags (hover)';
+    p.appendChild(sp);
+    const hs = Array.from(host.children).filter(e => e.tagName === 'H2');
+    const after = hs.find(e => e.textContent.trim() === 'Record');
+    const nextH = after ? hs[hs.indexOf(after) + 1] : null;
+    if (nextH) nextH.before(p); else host.appendChild(p);
+  }
+}
 function openPaperPage(id) {
   const host = document.getElementById('paper-page-body');
   if (!host) return;
@@ -7516,13 +7460,15 @@ function openPaperPage(id) {
         } else if (/^https?:/.test(h)) a.setAttribute('target', '_blank');
       });
       host.querySelectorAll('img[src^="../"]').forEach(im => im.setAttribute('src', im.getAttribute('src').slice(3)));
-      // the verification line becomes the two badges
+      // the verification line becomes a badge for each check that has been done, or is removed
       host.querySelectorAll('p').forEach(p => {
         if (/^Verification:/.test(p.textContent)) {
           const t = p.textContent;
-          p.innerHTML = verificationBadges({ ra_verified: /RA verified: yes/.test(t), author_verified: /Author verified: yes/.test(t) });
+          const vb = verificationBadges({ ra_verified: /RA verified: yes/.test(t), author_verified: /Author verified: yes/.test(t) });
+          if (vb) p.innerHTML = vb; else p.remove();
         }
       });
+      paperPageLayout(host);
       if (window.renderMathInElement) {
         try {
           window.renderMathInElement(host, { delimiters: [{ left: '\\[', right: '\\]', display: true }, { left: '\\(', right: '\\)', display: false }], throwOnError: false });
@@ -8577,195 +8523,10 @@ function loadSandbox() {
   return SANDBOX_DATA;
 }
 
-// ---------------- (1) Pooling sandbox ----------------
-function rwSimulate(alpha, nTrials, beta, rng) {
-  let Q = [0, 0];
-  let choices = [], obs = [];
-  // Stationary task: arm 0 has p=0.8, arm 1 has p=0.2
-  for (let t = 0; t < nTrials; t++) {
-    const p = [Math.exp(beta * Q[0]), Math.exp(beta * Q[1])];
-    const sum = p[0] + p[1];
-    const c = (rng() * sum < p[0]) ? 0 : 1;
-    const r = (rng() < (c === 0 ? 0.8 : 0.2)) ? 1 : 0;
-    Q[c] += alpha * (r - Q[c]);
-    choices.push(c); obs.push(r);
-  }
-  return { choices, obs };
-}
-function rwNegLogLik(alpha, choices, obs, beta) {
-  let Q = [0, 0]; let nll = 0;
-  for (let t = 0; t < choices.length; t++) {
-    const p = [Math.exp(beta * Q[0]), Math.exp(beta * Q[1])];
-    const sum = p[0] + p[1];
-    const pc = p[choices[t]] / sum;
-    nll -= Math.log(Math.max(pc, 1e-12));
-    Q[choices[t]] += alpha * (obs[t] - Q[choices[t]]);
-  }
-  return nll;
-}
-function rwFit(choices, obs, beta) {
-  let bestA = 0.5, bestNll = Infinity;
-  for (let a = 0.01; a <= 1.0; a += 0.02) {
-    const nll = rwNegLogLik(a, choices, obs, beta);
-    if (nll < bestNll) { bestNll = nll; bestA = a; }
-  }
-  return { alpha: bestA, nll: bestNll };
-}
-function mulberry32(seed) {
-  return function() {
-    seed |= 0; seed = (seed + 0x6D2B79F5) | 0;
-    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
-    t ^= t + Math.imul(t ^ (t >>> 7), 61 | t);
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}
-function runPoolingSandbox() {
-  const a1 = parseFloat(document.getElementById('pool-a1').value);
-  const a2 = parseFloat(document.getElementById('pool-a2').value);
-  const mixPct = parseFloat(document.getElementById('pool-mix').value);
-  const nAgentsTotal = 100;
-  const nTrials = parseInt(document.getElementById('pool-trials').value) || 150;
-  const beta = parseFloat(document.getElementById('pool-beta').value) || 4.0;
-  const sd = parseFloat(document.getElementById('pool-sd').value);
-  const spread = (isNaN(sd) ? 0.1 : sd) * 2; // slider is SD; jitter is uniform ±spread/2
-  const nA = Math.round(nAgentsTotal * mixPct / 100);
-  const nB = nAgentsTotal - nA;
-
-  const status = document.getElementById('pool-status');
-  status.textContent = 'Simulating…';
-
-  setTimeout(() => {
-    // Generate per-agent true alphas around the means (truncated normal-ish)
-    const rng = mulberry32(42);
-    const trueA = [];
-    const allChoices = [], allObs = [];
-    const fitted = [];
-    for (let i = 0; i < nA; i++) {
-      const a = Math.max(0.05, Math.min(0.95, a1 + (rng() - 0.5) * spread));
-      trueA.push({ group: 'A', alpha: a });
-      const sim = rwSimulate(a, nTrials, beta, mulberry32(1000+i));
-      allChoices.push(...sim.choices); allObs.push(...sim.obs);
-      fitted.push({ group: 'A', alpha: rwFit(sim.choices, sim.obs, beta).alpha });
-    }
-    for (let i = 0; i < nB; i++) {
-      const a = Math.max(0.05, Math.min(0.95, a2 + (rng() - 0.5) * spread));
-      trueA.push({ group: 'B', alpha: a });
-      const sim = rwSimulate(a, nTrials, beta, mulberry32(2000+i));
-      allChoices.push(...sim.choices); allObs.push(...sim.obs);
-      fitted.push({ group: 'B', alpha: rwFit(sim.choices, sim.obs, beta).alpha });
-    }
-    // Pooled fit (single α on concatenated data)
-    const pooledFit = rwFit(allChoices, allObs, beta);
-    const pooledBic = 2 * pooledFit.nll + Math.log(allChoices.length) * 1;
-    // Two-group fit (separate α per group)
-    const groupAChoices = [], groupAObs = [], groupBChoices = [], groupBObs = [];
-    let idx = 0;
-    for (let i = 0; i < nA; i++) {
-      groupAChoices.push(...allChoices.slice(idx, idx+nTrials));
-      groupAObs.push(...allObs.slice(idx, idx+nTrials));
-      idx += nTrials;
-    }
-    for (let i = 0; i < nB; i++) {
-      groupBChoices.push(...allChoices.slice(idx, idx+nTrials));
-      groupBObs.push(...allObs.slice(idx, idx+nTrials));
-      idx += nTrials;
-    }
-    let twoGroupBic = Math.log(allChoices.length) * 2;
-    if (groupAChoices.length) twoGroupBic += 2 * rwFit(groupAChoices, groupAObs, beta).nll;
-    if (groupBChoices.length) twoGroupBic += 2 * rwFit(groupBChoices, groupBObs, beta).nll;
-
-    // Render: bar chart of true vs fitted vs pooled
-    const meanTrueA = trueA.filter(x=>x.group==='A').reduce((s,x)=>s+x.alpha, 0) / Math.max(nA, 1);
-    const meanTrueB = trueA.filter(x=>x.group==='B').reduce((s,x)=>s+x.alpha, 0) / Math.max(nB, 1);
-    const dBic = pooledBic - twoGroupBic;
-    const verdict = dBic > 10
-      ? `<span style="color: var(--sage-dark); font-weight: 600;">two-group preferred (ΔBIC = ${dBic.toFixed(0)})</span>`
-      : (dBic > 0 ? `<span style="color: var(--text-muted);">two-group slightly preferred (ΔBIC = ${dBic.toFixed(0)})</span>`
-                  : `<span style="color: var(--text-muted);">pooled is fine here (ΔBIC = ${dBic.toFixed(0)})</span>`);
-
-    // Distribution chart: fitted α per agent (colored by group) + pooled / group-mean markers
-    const fitA = fitted.filter(x => x.group === 'A').map(x => x.alpha);
-    const fitB = fitted.filter(x => x.group === 'B').map(x => x.alpha);
-    const mean = arr => arr.length ? arr.reduce((s, v) => s + v, 0) / arr.length : null;
-    const cW = 540, cH = 150, mL = 24, mR = 24, axisY = 108;
-    const X = a => mL + a * (cW - mL - mR);
-    const yA = axisY - 16, yB = axisY - 34;
-    let chartSvg = `<svg viewBox="0 0 ${cW} ${cH}" style="width:100%;max-width:${cW}px;font-family:'Source Sans 3',sans-serif;">`;
-    chartSvg += `<line x1="${mL}" y1="${axisY}" x2="${cW - mR}" y2="${axisY}" stroke="#ccc"/>`;
-    for (let a = 0; a <= 1.0001; a += 0.25) chartSvg += `<text x="${X(a)}" y="${axisY + 16}" text-anchor="middle" font-size="10" fill="#888">${a.toFixed(2)}</text><line x1="${X(a)}" y1="${axisY - 3}" x2="${X(a)}" y2="${axisY + 3}" stroke="#ccc"/>`;
-    chartSvg += `<text x="${cW / 2}" y="${cH - 2}" text-anchor="middle" font-size="10" fill="#888">fitted learning rate α (one dot = one agent)</text>`;
-    fitA.forEach((a, i) => chartSvg += `<circle cx="${X(a).toFixed(1)}" cy="${yA - (i % 4)}" r="3.2" fill="#2E7E63" fill-opacity="0.45"/>`);
-    fitB.forEach((a, i) => chartSvg += `<circle cx="${X(a).toFixed(1)}" cy="${yB - (i % 4)}" r="3.2" fill="#A23B2B" fill-opacity="0.45"/>`);
-    const mA = mean(fitA), mB = mean(fitB);
-    if (mA != null) chartSvg += `<line x1="${X(mA)}" y1="${yA - 12}" x2="${X(mA)}" y2="${axisY}" stroke="#2E7E63" stroke-width="2"/>`;
-    if (mB != null) chartSvg += `<line x1="${X(mB)}" y1="${yB - 12}" x2="${X(mB)}" y2="${axisY}" stroke="#A23B2B" stroke-width="2"/>`;
-    chartSvg += `<line x1="${X(pooledFit.alpha)}" y1="14" x2="${X(pooledFit.alpha)}" y2="${axisY}" stroke="#1E4430" stroke-width="2.2" stroke-dasharray="4 3"/>`;
-    chartSvg += `<text x="${X(pooledFit.alpha)}" y="11" text-anchor="middle" font-size="10" fill="#1E4430">pooled α = ${pooledFit.alpha.toFixed(2)}</text>`;
-    chartSvg += `<text x="${mL}" y="${yB - 14}" font-size="10" fill="#A23B2B">● group B fits</text>`;
-    chartSvg += `<text x="${mL + 90}" y="${yB - 14}" font-size="10" fill="#2E7E63">● group A fits</text>`;
-    chartSvg += `</svg>`;
-
-    document.getElementById('pool-output').innerHTML = `
-      ${chartSvg}
-      <table class="sandbox-output">
-        <tr><th>Group</th><th>True α (mean)</th><th>Pooled fit returns</th></tr>
-        <tr><td><span class="group-a">Group A</span> (n=${nA})</td><td>${meanTrueA.toFixed(2)}</td><td rowspan="2" style="text-align: center; font-size: 1.4rem; font-family: 'Libre Baskerville', serif; color: var(--deep-green); vertical-align: middle;">α = ${pooledFit.alpha.toFixed(2)}</td></tr>
-        <tr><td><span class="group-b">Group B</span> (n=${nB})</td><td>${meanTrueB.toFixed(2)}</td></tr>
-      </table>
-      <div style="margin-top: 0.6rem; padding: 0.6rem 0.8rem; background: var(--cream-dark); border-radius: var(--radius); font-size: 0.92rem;">
-        <strong>Pooled BIC:</strong> ${pooledBic.toFixed(0)} ·
-        <strong>Two-group BIC:</strong> ${twoGroupBic.toFixed(0)} → ${verdict}
-      </div>
-      <p style="margin-top: 0.6rem; font-size: 0.86rem; color: var(--text-muted);">
-        The pooled α is what a meta-analyst fitting one model to combined data would report. When |α₁−α₂| is large, the pooled value sits between the two true means and corresponds to no actual agent.
-      </p>
-    `;
-    status.textContent = '';
-  }, 50);
-}
-
-// ---------------- (2) Divergence explorer ----------------
-function jaccard(setA, setB) {
-  const a = new Set(setA), b = new Set(setB);
-  const inter = [...a].filter(x => b.has(x)).length;
-  const union = new Set([...a, ...b]).size;
-  return union === 0 ? 0 : inter / union;
-}
 function fmtCounter(obj, top=5) {
   return Object.entries(obj).slice(0, top)
     .map(([k, v]) => `<span style="background: var(--cream-dark); padding: 0.15rem 0.5rem; border-radius: 99px; font-size: 0.85rem; margin-right: 0.3rem;">${escHtml(k)} <span style="color: var(--text-muted);">${v}</span></span>`)
     .join('');
-}
-function runDivergence() {
-  const data = loadSandbox();
-  const a = document.getElementById('div-topic-a').value;
-  const b = document.getElementById('div-topic-b').value;
-  if (!a || !b || a === b) {
-    document.getElementById('div-output').innerHTML = '<div class="sandbox-empty">Pick two different topics.</div>';
-    return;
-  }
-  const A = data.topics[a], B = data.topics[b];
-  if (!A || !B) return;
-  const topCellA = Object.keys(A.top_cells)[0] || '—';
-  const topCellB = Object.keys(B.top_cells)[0] || '—';
-  const sharedCell = topCellA === topCellB ? topCellA : null;
-  const regJ = jaccard(Object.keys(A.top_regions), Object.keys(B.top_regions));
-  const modJ = jaccard(Object.keys(A.top_models), Object.keys(B.top_models));
-  document.getElementById('div-output').innerHTML = `
-    <table class="sandbox-output">
-      <tr><th></th><th class="group-a">${escHtml(a)} (n=${A.n_studies})</th><th class="group-b">${escHtml(b)} (n=${B.n_studies})</th></tr>
-      <tr><th>Top source→target cell</th><td>${escHtml(topCellA)} (${Object.values(A.top_cells)[0] || 0})</td><td>${escHtml(topCellB)} (${Object.values(B.top_cells)[0] || 0})</td></tr>
-      <tr><th>Top model families</th><td>${fmtCounter(A.top_models, 4)}</td><td>${fmtCounter(B.top_models, 4)}</td></tr>
-      <tr><th>Top brain regions</th><td>${fmtCounter(A.top_regions, 6)}</td><td>${fmtCounter(B.top_regions, 6)}</td></tr>
-      <tr><th>Top paradigms</th><td>${fmtCounter(A.top_paradigms, 3)}</td><td>${fmtCounter(B.top_paradigms, 3)}</td></tr>
-    </table>
-    <div style="margin-top: 0.6rem; padding: 0.6rem 0.8rem; background: var(--cream-dark); border-radius: var(--radius); font-size: 0.92rem; line-height: 1.5;">
-      <strong>Cell match:</strong> ${sharedCell ? `<span style="color: var(--sage-dark);">same dominant cell (${escHtml(sharedCell)})</span>` : `<span style="color: var(--amber);">different dominant cells</span>`}<br>
-      <strong>Model-family Jaccard:</strong> ${modJ.toFixed(2)} ${modJ < 0.4 ? '<span style="color: var(--amber);">(divergent)</span>' : ''}<br>
-      <strong>Brain-region Jaccard:</strong> ${regJ.toFixed(2)} ${regJ < 0.4 ? '<span style="color: var(--amber);">(divergent)</span>' : (regJ > 0.6 ? '<span style="color: var(--sage-dark);">(convergent)</span>' : '')}
-      ${sharedCell && (regJ < 0.4 || modJ < 0.4) ? '<br><br><em>This is a divergence pair: same framework cell, different methodological signature. Worth interrogating.</em>' : ''}
-    </div>
-  `;
 }
 
 // ---------------- (3) Where does my study land? ----------------
@@ -9620,35 +9381,6 @@ function renderParamPlot() {
   }).join('');
 }
 
-function initParamWidget() {
-  const data = loadParamData();
-  // Populate dropdown with functional categories (not raw symbols)
-  const catCounts = new Map();
-  data.forEach(d => {
-    const n = d.category || 'other / uncategorized';
-    catCounts.set(n, (catCounts.get(n) || 0) + 1);
-  });
-  const cats = [...catCounts.entries()]
-    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
-    .map(e => `<option value="${escHtml(e[0])}">${escHtml(e[0])} (${e[1]})</option>`)
-    .join('');
-  const sel = document.getElementById('param-name-filter');
-  sel.innerHTML = '<option value="__all__">All categories (' + data.length + ')</option>' + cats;
-  sel.addEventListener('change', () => {
-    PARAM_STATE.name = sel.value;
-    renderParamPlot();
-  });
-  document.querySelectorAll('.param-grp').forEach(p => {
-    p.addEventListener('click', () => {
-      document.querySelectorAll('.param-grp').forEach(q => q.classList.remove('active'));
-      p.classList.add('active');
-      PARAM_STATE.grp = p.dataset.grp;
-      renderParamPlot();
-    });
-  });
-  renderParamPlot();
-}
-
 // ====================================================================
 // Research frontier: future-directions bubble map + open-questions bank
 // ====================================================================
@@ -9869,15 +9601,31 @@ function renderFrontierQuestions() {
   if (cnt) cnt.textContent = `${data.length} question${data.length === 1 ? '' : 's'}` +
     (FRONTIER_STATE.theme !== '__all__' ? ` · ${FT_LABEL[FRONTIER_STATE.theme]}` : '');
   if (!data.length) { el.innerHTML = '<div class="sandbox-empty">No questions for this filter.</div>'; return; }
-  const shown = data.slice(0, 400);
-  el.innerHTML = shown.map(d => {
+  // Grouped by theme, each theme a closed disclosure (2026-12-14). A question tagged with several themes
+  // is listed under each of them. A theme filter or a search opens the groups that match.
+  const row = d => {
     const chips = (d.themes || []).map(t =>
       `<span style="display:inline-block;font-size:0.68rem;background:${FT_COLOR[t] || '#999'};color:white;border-radius:8px;padding:0 0.4rem;margin-left:0.3rem;">${escHtml((FT_LABEL[t] || t).split(' ')[0])}</span>`).join('');
     return `<div style="padding:0.4rem 0.2rem;border-bottom:1px solid #eee;font-size:0.9rem;">
         <a href="#" onclick="event.preventDefault();openPaperModal('${d.paper_id}')" style="color:var(--deep-green);font-weight:600;">${escHtml(d.cit)}</a>
-        <span style="color:var(--text);"> — ${escHtml(d.q)}</span>${chips}
+        <span style="color:var(--text);">: ${escHtml(d.q)}</span>${chips}
       </div>`;
-  }).join('') + (data.length > shown.length ? `<div style="font-size:0.8rem;color:var(--text-muted);margin-top:0.4rem;">Showing first ${shown.length} of ${data.length}. Narrow with the theme filter or search.</div>` : '');
+  };
+  const groups = new Map(FRONTIER_THEMES.map(t => [t[0], []]));
+  const other = [];
+  data.forEach(d => {
+    const ts = (d.themes || []).filter(t => groups.has(t));
+    if (!ts.length) other.push(d);
+    ts.forEach(t => groups.get(t).push(d));
+  });
+  const open = FRONTIER_STATE.theme !== '__all__' || !!FRONTIER_STATE.q;
+  const order = [...groups.entries()].filter(e => e[1].length).sort((a, b) => b[1].length - a[1].length);
+  if (other.length) order.push(['__other__', other]);
+  el.innerHTML = order.map(([t, list]) => `<details class="frontier-group"${open ? ' open' : ''}>
+      <summary><span class="fg-dot" style="background:${FT_COLOR[t] || '#999'};"></span>${escHtml(FT_LABEL[t] || 'No theme')}
+        <span class="fg-n">${list.length}</span></summary>
+      ${list.map(row).join('')}
+    </details>`).join('');
 }
 
 // ====================================================================
@@ -10187,31 +9935,6 @@ function renderAtlasGlobal() {
 function ensureSandbox() { if (!ensureSandbox._done) { try { initSandbox(); ensureSandbox._done = true; } catch (e) { console.error('sandbox init:', e); } } }
 function initSandbox() {
   const data = loadSandbox();
-  // Pooling
-  ['pool-a1', 'pool-a2', 'pool-mix', 'pool-beta', 'pool-trials', 'pool-sd'].forEach(id => {
-    const el = document.getElementById(id);
-    if (!el) return;
-    el.addEventListener('input', () => {
-      const valEl = document.getElementById(id + '-val');
-      if (valEl) valEl.textContent = el.value;
-    });
-  });
-  document.getElementById('pool-run').addEventListener('click', runPoolingSandbox);
-
-  // Divergence
-  const topicNames = Object.keys(data.topics).sort();
-  ['div-topic-a', 'div-topic-b'].forEach((id, i) => {
-    const sel = document.getElementById(id);
-    sel.innerHTML = topicNames.map(t => `<option>${escHtml(t)}</option>`).join('');
-    sel.selectedIndex = i === 0 ? 0 : Math.min(1, topicNames.length - 1);
-    sel.addEventListener('change', runDivergence);
-  });
-  // Try a meaningful default pair: Trust vs Competition if both exist
-  const dA = document.getElementById('div-topic-a');
-  const dB = document.getElementById('div-topic-b');
-  if (topicNames.includes('Trust')) dA.value = 'Trust';
-  if (topicNames.includes('Competition')) dB.value = 'Competition';
-
   // Where does my study land?
   ['land-src', 'land-tgt'].forEach((id, i) => {
     const sel = document.getElementById(id);
@@ -10227,16 +9950,8 @@ function initSandbox() {
   trans.addEventListener('change', runTranslation);
 
   // Initial renders
-  runDivergence();
   runStudyLand();
   runTranslation();
-
-  // Param explorer (idempotent: only init once)
-  if (!initSandbox._paramInit) {
-    initSandbox._paramInit = true;
-    try { initParamWidget(); }
-    catch (e) { console.warn('param widget init failed:', e); }
-  }
 }
 
 // Diagnostic banner — shows even if JS errors out before paint.
@@ -11455,171 +11170,6 @@ try {
 }
 </script>
 
-<!-- FONTPREVIEW START -->
-<style>
-/* One rule, any number of faces: the chosen stack is written to a variable on the root element, so adding
-   a face is a line of JavaScript rather than a new CSS block. The override is deliberately blunt, because
-   the site sets font-family in twenty places and a preview that changed one variable would leave most of
-   the page alone. Monospace and KaTeX are re-asserted afterwards so coordinates and equations stay
-   readable, which is what they are for. */
-html[data-fontpreview] body,
-html[data-fontpreview] body *:not(code):not(pre):not(kbd):not(samp) {
-  font-family: var(--fp-face) !important;
-}
-html[data-fontpreview] code, html[data-fontpreview] pre, html[data-fontpreview] kbd, html[data-fontpreview] samp {
-  font-family: ui-monospace, Menlo, Consolas, monospace !important;
-}
-html[data-fontpreview] .katex, html[data-fontpreview] .katex * {
-  font-family: KaTeX_Main, "Times New Roman", serif !important;
-}
-#fontpreview {
-  position: fixed; right: 12px; bottom: 12px; z-index: 9999;
-  background: #fff; color: #14201e; border: 1px solid #cfd8d4; border-radius: 6px;
-  box-shadow: 0 2px 10px rgba(0,0,0,0.10);
-  font: 500 12px/1.35 'Source Sans 3', system-ui, sans-serif;
-  padding: 9px 11px 10px; display: grid; gap: 6px; width: 232px;
-}
-#fontpreview .fp-title { font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: #5c6b67; }
-#fontpreview select {
-  font: inherit; width: 100%; padding: 4px 6px; border-radius: 4px;
-  border: 1px solid #cfd8d4; background: #f7f8f6; color: #14201e;
-}
-#fontpreview .fp-note { font-size: 10.5px; color: #5c6b67; font-weight: 400; min-height: 2.4em; }
-#fontpreview .fp-row { display: flex; gap: 8px; align-items: center; justify-content: space-between; }
-#fontpreview .fp-link { border: 0; background: none; color: #5c6b67; padding: 0; text-decoration: underline;
-  cursor: pointer; font: inherit; font-size: 10.5px; font-weight: 400; }
-@media (max-width: 520px) { #fontpreview { right: 8px; bottom: 8px; width: 186px; } }
-</style>
-<div id="fontpreview" role="group" aria-label="Font preview">
-  <span class="fp-title">Font preview</span>
-  <select id="fp-select" aria-label="Typeface"></select>
-  <span class="fp-note" id="fp-note">Libre Baskerville with Source Sans 3, the site as it is</span>
-  <div class="fp-row">
-    <button type="button" class="fp-link" id="fp-reset">reset</button>
-    <button type="button" class="fp-link" id="fp-hide">hide for this visit</button>
-  </div>
-</div>
-<script>
-(function () {
-  // [label, stack, note, google family string or null]
-  var GROUPS = [
-    ['Already on this machine', [
-      ['Arial', 'Arial, Helvetica, sans-serif', 'On every machine since the 1990s. Nothing to load.', null],
-      ['Helvetica Neue', '"Helvetica Neue", Helvetica, Arial, sans-serif', 'Apple machines only. Elsewhere your browser is showing you Arial.', null],
-      ['Calibri', 'Calibri, "Segoe UI", Candara, system-ui, sans-serif', 'Windows and anywhere with Office. Elsewhere it falls back.', null],
-      ['Georgia', 'Georgia, "Times New Roman", serif', 'Drawn for screens in 1993 and still the best system serif for long prose.', null],
-      ['Verdana', 'Verdana, Geneva, sans-serif', 'Wide and very legible small. Dated in a way no model would pick.', null],
-      ['Times New Roman', '"Times New Roman", Times, serif', 'Reads as a document rather than a product.', null],
-      ['Palatino', 'Palatino, "Palatino Linotype", "Book Antiqua", serif', 'Humanist and warm. Nobody ships this by accident.', null]
-    ]],
-    ['Serifs for reading', [
-      ['Source Serif 4', '"Source Serif 4", Georgia, serif', 'Adobe, open licence. Sits naturally beside Source Sans 3.', 'Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400'],
-      ['Literata', 'Literata, Georgia, serif', 'Commissioned for Google Books and drawn for hours of screen reading.', 'Literata:ital,wght@0,400;0,600;0,700;1,400'],
-      ['Spectral', 'Spectral, Georgia, serif', 'Made for screen by Production Type. Holds small sizes.', 'Spectral:ital,wght@0,400;0,600;0,700;1,400'],
-      ['Newsreader', 'Newsreader, Georgia, serif', 'More voice than the rest, with a sharp italic.', 'Newsreader:ital,wght@0,400;0,600;0,700;1,400'],
-      ['EB Garamond', '"EB Garamond", Georgia, serif', 'A real Garamond. Beautiful large, weak in a filter pill.', 'EB+Garamond:ital,wght@0,400;0,600;0,700;1,400'],
-      ['PT Serif', '"PT Serif", Georgia, serif', 'Sturdy and broad in coverage, including Greek.', 'PT+Serif:ital,wght@0,400;0,700;1,400'],
-      ['Crimson Pro', '"Crimson Pro", Georgia, serif', 'Book serif, economical with space, quiet.', 'Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400'],
-      ['Vollkorn', 'Vollkorn, Georgia, serif', 'Heavier and more idiosyncratic. A choice, not a default.', 'Vollkorn:ital,wght@0,400;0,600;0,700;1,400']
-    ]],
-    ['Sans for interface and data', [
-      ['IBM Plex Sans', '"IBM Plex Sans", system-ui, sans-serif', 'Squared curves give it character, and its mono sibling matches.', 'IBM+Plex+Sans:ital,wght@0,400;0,600;0,700;1,400'],
-      ['Libre Franklin', '"Libre Franklin", system-ui, sans-serif', 'Franklin Gothic lineage. American, editorial.', 'Libre+Franklin:ital,wght@0,400;0,600;0,700;1,400'],
-      ['Public Sans', '"Public Sans", system-ui, sans-serif', 'From the US Web Design System. Deliberately plain.', 'Public+Sans:ital,wght@0,400;0,600;0,700;1,400'],
-      ['Atkinson Hyperlegible', '"Atkinson Hyperlegible", system-ui, sans-serif', 'Braille Institute. Letterforms pulled apart so similar shapes cannot be confused.', 'Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400'],
-      ['Fira Sans', '"Fira Sans", system-ui, sans-serif', 'Mozilla, humanist, reliable for Greek.', 'Fira+Sans:ital,wght@0,400;0,600;0,700;1,400'],
-      ['Work Sans', '"Work Sans", system-ui, sans-serif', 'Quieter than the geometric cluster and still contemporary.', 'Work+Sans:ital,wght@0,400;0,600;0,700;1,400']
-    ]],
-    ['Drawn with a point of view', [
-      ['Instrument Serif', '"Instrument Serif", Georgia, serif', 'High contrast, very tight. The face on half the design portfolios of the last two years.', 'Instrument+Serif:ital@0;1'],
-      ['Fraunces', 'Fraunces, Georgia, serif', 'A soft serif with optical sizing and a wonky axis you can dial up. Nothing neutral about it.', 'Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400'],
-      ['Bricolage Grotesque', '"Bricolage Grotesque", system-ui, sans-serif', 'Deliberately irregular grotesque. Reads as made rather than specified.', 'Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700'],
-      ['Syne', 'Syne, system-ui, sans-serif', 'Drawn for an art centre. Widths jump between weights, which is the point.', 'Syne:wght@400;600;700;800'],
-      ['Gloock', 'Gloock, Georgia, serif', 'A display Didone. Striking in headings, unusable in a filter pill.', 'Gloock'],
-      ['Unbounded', 'Unbounded, system-ui, sans-serif', 'Geometric with very short descenders. Confident and a little strange.', 'Unbounded:wght@400;600;700'],
-      ['Familjen Grotesk', '"Familjen Grotesk", system-ui, sans-serif', 'Swedish, warm, slightly condensed. Quietly distinctive.', 'Familjen+Grotesk:ital,wght@0,400;0,600;0,700;1,400'],
-      ['Redaction', '"Redaction 35", Georgia, serif', 'Drawn for a report on the death penalty, released in degraded versions. Has an argument in it.', 'Redaction+35']
-    ]],
-    ['Fontshare, where designers actually shop', [
-      ['Clash Display', '"Clash Display", system-ui, sans-serif', 'The display sans of the moment. Big, tight, unmistakably a choice.', 'fs:clash-display@400,600,700'],
-      ['General Sans', '"General Sans", system-ui, sans-serif', 'Neutral without being Inter. What people reach for when they want clean but not templated.', 'fs:general-sans@400,500,600,700'],
-      ['Switzer', 'Switzer, system-ui, sans-serif', 'A Swiss grotesque with the corners softened. Reads expensive.', 'fs:switzer@400,500,600,700'],
-      ['Cabinet Grotesk', '"Cabinet Grotesk", system-ui, sans-serif', 'Slightly condensed, slightly odd, very current.', 'fs:cabinet-grotesk@400,500,700,800'],
-      ['Satoshi', 'Satoshi, system-ui, sans-serif', 'Geometric with a low contrast. Everywhere in product design, rare in academia.', 'fs:satoshi@400,500,700'],
-      ['Gambarino', 'Gambarino, Georgia, serif', 'A revival with a real personality. Best at large sizes.', 'fs:gambarino@400'],
-      ['Boska', 'Boska, Georgia, serif', 'High contrast serif with an extremely light weight worth seeing.', 'fs:boska@300,400,700']
-    ]],
-    ['Common on generated sites', [
-      ['Inter', 'Inter, system-ui, sans-serif', 'The single most common choice on a page built by a model.', 'Inter:wght@400;600;700'],
-      ['DM Sans', '"DM Sans", system-ui, sans-serif', 'Neutral and pleasant, and in the same cluster.', 'DM+Sans:ital,wght@0,400;0,500;0,700;1,400'],
-      ['Space Grotesk', '"Space Grotesk", system-ui, sans-serif', 'The default when a page is asked to look technical.', 'Space+Grotesk:wght@400;500;700'],
-      ['Poppins', 'Poppins, system-ui, sans-serif', 'Geometric, near-circular bowls. Reads friendly and templated.', 'Poppins:ital,wght@0,400;0,600;1,400']
-    ]]
-  ];
-
-  var sel = document.getElementById('fp-select');
-  var note = document.getElementById('fp-note');
-  var FACES = {};
-  var opt0 = document.createElement('option');
-  opt0.value = '';
-  opt0.textContent = 'Current (the site as it is)';
-  sel.appendChild(opt0);
-  GROUPS.forEach(function (g) {
-    var og = document.createElement('optgroup');
-    og.label = g[0];
-    g[1].forEach(function (f) {
-      FACES[f[0]] = { stack: f[1], note: f[2], google: f[3] };
-      var o = document.createElement('option');
-      o.value = f[0];
-      o.textContent = f[0];
-      og.appendChild(o);
-    });
-    sel.appendChild(og);
-  });
-
-  // A face is fetched the first time it is asked for, so an ordinary visit downloads nothing extra.
-  // A name beginning 'fs:' comes from Fontshare rather than Google; several of the faces designers
-  // actually use are only published there.
-  function ensure(family) {
-    if (!family) return;
-    var id = 'fp-css-' + family.split(':')[0] + family.slice(0, 3);
-    if (document.getElementById(id)) return;
-    var l = document.createElement('link');
-    l.id = id;
-    l.rel = 'stylesheet';
-    l.href = family.indexOf('fs:') === 0
-      ? 'https://api.fontshare.com/v2/css?f[]=' + family.slice(3) + '&display=swap'
-      : 'https://fonts.googleapis.com/css2?family=' + family + '&display=swap';
-    document.head.appendChild(l);
-  }
-
-  function set(name) {
-    var f = FACES[name];
-    if (!f) {
-      document.documentElement.removeAttribute('data-fontpreview');
-      document.documentElement.style.removeProperty('--fp-face');
-      note.textContent = 'Libre Baskerville with Source Sans 3, the site as it is';
-    } else {
-      ensure(f.google);
-      document.documentElement.style.setProperty('--fp-face', f.stack);
-      document.documentElement.setAttribute('data-fontpreview', 'on');
-      note.textContent = f.note;
-    }
-    if (sel.value !== (name || '')) sel.value = name || '';
-    try { localStorage.setItem('fontpreview', name || ''); } catch (e) {}
-  }
-
-  sel.addEventListener('change', function () { set(sel.value); });
-  document.getElementById('fp-reset').addEventListener('click', function () { set(''); });
-  document.getElementById('fp-hide').addEventListener('click', function () {
-    document.getElementById('fontpreview').remove();
-  });
-  try {
-    var saved = localStorage.getItem('fontpreview');
-    if (saved && FACES[saved]) set(saved);
-  } catch (e) {}
-})();
-</script>
-<!-- FONTPREVIEW END -->
+<script>try { localStorage.removeItem('fontpreview'); } catch (e) {}</script>
 </body>
 </html>
